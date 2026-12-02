@@ -43,12 +43,12 @@
   "exercises": [
     {
       "id": "a2af-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
-      "instructions": "Complete each sentence with an appropriate adverb of frequency.",
+      "instructions": "The second sentence tells you how often. Choose the adverb of frequency that matches it.",
       "items": [
-        { "id": "a2af1", "prompt": "I ___ eat breakfast before I go to work. (100% of the time)", "answers": [["always"]], "explanation": "\"Always\" = 100% of the time." },
-        { "id": "a2af2", "prompt": "She ___ goes to the gym on Mondays. (80-90%)", "answers": [["usually"]], "explanation": "\"Usually\" = most of the time." },
-        { "id": "a2af3", "prompt": "He ___ forgets to do his homework. (10-20%)", "answers": [["rarely"]], "explanation": "\"Rarely\" = a small percentage of the time." },
-        { "id": "a2af4", "prompt": "We ___ visit our grandparents during the holidays. (60-70%)", "answers": [["often"]], "explanation": "\"Often\" = a fairly high percentage of the time." }
+        { "id": "a2af1", "prompt": "I ___ eat breakfast before I go to work. I eat it every single morning.", "options": ["always", "sometimes", "rarely", "never"], "answers": [["always"]], "explanation": "Every single morning, with no exceptions → always." },
+        { "id": "a2af2", "prompt": "She ___ goes to the gym on Mondays. She misses a Monday only when she is sick.", "options": ["always", "usually", "sometimes", "never"], "answers": [["usually"]], "explanation": "Almost every Monday, but not every one → usually." },
+        { "id": "a2af3", "prompt": "He ___ forgets to do his homework. It happens only once or twice a year.", "options": ["always", "often", "rarely", "never"], "answers": [["rarely"]], "explanation": "Only once or twice a year → rarely (almost never)." },
+        { "id": "a2af4", "prompt": "We ___ visit our grandparents. We go to their house a lot, about three times a week.", "options": ["always", "often", "rarely", "never"], "answers": [["often"]], "explanation": "A lot, several times a week → often." }
       ]
     },
     {

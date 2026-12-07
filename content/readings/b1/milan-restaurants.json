@@ -9,7 +9,7 @@
   "source": "cefr/texts/milan-restaurants.docx",
   "provenance": "new",
   "audio": {
-    "duration_label": "3:30"
+    "duration_label": "3:24"
   },
   "grammar": [
     "passive",
@@ -231,7 +231,7 @@
           "prompt": "What is the writer's practical advice?",
           "options": [
             "Book well-reviewed restaurants in advance",
-            "Ignore what a place looks like — the queue outside tells you more than the decoration inside",
+            "Ignore what a place looks like — the line outside tells you more than the decoration inside",
             "Eat where the locals eat at lunchtime"
           ],
           "answerIndex": 1,
@@ -297,7 +297,7 @@
           "id": "fot2",
           "statement": "Cumin and yellow cheese are typical of cooking in Mexico City.",
           "answer": false,
-          "explanation": "False — a cook there “would find them peculiar”. They are Tex-Mex markers."
+          "explanation": "False — a cook there “both of which a cook in Mexico City would find peculiar”. They are Tex-Mex markers."
         },
         {
           "id": "fot3",

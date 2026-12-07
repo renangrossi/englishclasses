@@ -9,7 +9,7 @@
   "source": "cefr/texts/haiti.docx",
   "provenance": "new",
   "audio": {
-    "duration_label": "3:55"
+    "duration_label": "3:35"
   },
   "grammar": [
     "present-perfect",
@@ -238,7 +238,7 @@
             "It indicates the story was rushed"
           ],
           "answerIndex": 0,
-          "explanation": "Careful marking of uncertainty “is telling you something true about the state of the evidence”."
+          "explanation": "Reporters who mark their uncertainty carefully “are telling you something true about the state of the evidence”."
         }
       ]
     },
@@ -258,7 +258,7 @@
           "id": "nwt2",
           "statement": "The writer treats hedging words as a sign of weak journalism.",
           "answer": false,
-          "explanation": "False — “they are not decoration and they are not cowardice”. Only misplaced or stacked hedges are a warning."
+          "explanation": "False — “These are not decoration and they are not cowardice”. Only misplaced or stacked hedges are a warning."
         },
         {
           "id": "nwt3",
@@ -270,7 +270,7 @@
           "id": "nwt4",
           "statement": "A figure with no source is described as evidence.",
           "answer": false,
-          "explanation": "False — “it is not evidence; it is an assertion with digits in it”."
+          "explanation": "False — a figure with no source “is not evidence; it is an assertion with digits in it”."
         },
         {
           "id": "nwt5",

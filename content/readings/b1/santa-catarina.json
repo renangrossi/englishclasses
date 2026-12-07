@@ -216,14 +216,14 @@
           "options": [
             "The weather cleared for the rest of the trip",
             "The rain eased for about an hour and the trip briefly became what the husband had imagined",
-            "They decided to end the holiday early"
+            "They decided to end the vacation early"
           ],
           "answerIndex": 1,
           "explanation": "“Everything he had been imagining in March happened for fifty minutes and then stopped.”"
         },
         {
           "id": "oc8",
-          "prompt": "Why is checking the forecast less often “the clearest sign that the holiday has worked”?",
+          "prompt": "Why is checking the forecast less often “the clearest sign that the vacation has worked”?",
           "options": [
             "Because they have stopped needing the weather to be different",
             "Because the forecast has been unreliable",
@@ -344,7 +344,7 @@
           "id": "oct8",
           "statement": "The writer regrets the trip.",
           "answer": false,
-          "explanation": "False — she says explicitly that the rain is not a complaint, and ends by saying the holiday has worked."
+          "explanation": "False — she says explicitly that the rain is not a complaint, and ends by saying the vacation has worked."
         },
         {
           "id": "oct9",

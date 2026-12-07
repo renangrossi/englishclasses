@@ -76,7 +76,6 @@ rights; the gallery also holds living and recent artists, and none of that is us
 
 | Page | File | Work | Gallery source |
 |---|---|---|---|
-| `a1/george-washington` | `01.jpg` | Washington Crossing the Delaware | `emanuel-leutze-washington-crossing-the-delaware.jpg` |
 | `a1/i-dont-feel-good` | `01.jpg` | The Quack | `albert-anker-the-quack-1897.jpeg` |
 | `a1/jack-works-from-home` | `01.jpg` | Sir Lawrence Alma-Tadema's Library in Townshend House, London | `anna-alma-tadema-sir-lawrence-alma-tademas-library-in-townshend-house-london-1884.jpeg` |
 | `a1/making-dinner` | `01.jpg` | Baking Bread | `anders-leonard-zorn-horneando-pan-1860-1920.jpeg` |
@@ -97,6 +96,7 @@ rights; the gallery also holds living and recent artists, and none of that is us
 | `a2/dream-bistro` | `01.jpg` | A Market Scene in Naples | `vincenzo-caprile-a-market-scene-in-naples.jpeg` |
 | `a2/everyday-service-english` | `01.jpg` | The Principal Market in Münster | `cornelis-springer-1840-1891-the-principal-market-in-munster.jpeg` |
 | `a2/finding-an-apartment` | `01.jpg` | Houses on the Herengracht, Amsterdam | `jan-van-der-heyden-amsterdam-city-view-with-houses-on-the-herengracht-and-the-old-haarlemmersluis-ca-1670.jpeg` |
+| `a2/george-washington` | `01.jpg` | Washington Crossing the Delaware | `emanuel-leutze-washington-crossing-the-delaware.jpg` |
 | `a2/grocery-shopping` | `01.jpg` | Still Life: Three Salmon Steaks | `francisco-goya-still-life-three-salmon-steaks-painted-1746-1828.jpeg` |
 | `a2/hiking-in-the-mountains` | `01.jpg` | The Mountain Pass | `sidney-richard-percy-the-mountain-pass.jpg` |
 | `a2/hiking-in-the-mountains` | `02.jpg` | Landscape at the Lake of Lucerne | `robert-zund-landscape-at-lake-of-lucerne-1827-1909.jpg` |
@@ -127,9 +127,9 @@ rights; the gallery also holds living and recent artists, and none of that is us
 | `b1/investigation-story` | `02.jpg` | A Moonlit Night | `august-piepenhagen-a-moonlit-night.jpg` |
 | `b1/investigation-story` | `03.jpg` | Lost Honor | `eduard-schulz-briesen-lost-honour.jpeg` |
 | `b1/lewis-and-clark-unknown` | `01.jpg` | Among the Sierra Nevada Mountains | `albert-bierstadt-among-the-sierra-nevada-mountains-1868.jpg` |
-| `b1/louisiana-purchase` | `01.jpg` | The Falls of St Anthony | `albert-bierstadt-the-falls-of-st-anthony-1887.jpg` |
+| `b1/louisiana-purchase` | `01.jpg` | The Falls of St. Anthony | `albert-bierstadt-the-falls-of-st-anthony-1887.jpg` |
 | `b1/milan-restaurants` | `01.jpg` | Oregon Trail Campfire | `albert-bierstadt-oregon-trail-campfire-1863.jpeg` |
-| `b1/my-day-in-vienna-to-by-for` | `01.jpg` | St Stephen's Cathedral in Vienna | `rudolf-von-alt-st-stephens-cathedral-in-vienna-1832.jpg` |
+| `b1/my-day-in-vienna-to-by-for` | `01.jpg` | St. Stephen's Cathedral in Vienna | `rudolf-von-alt-st-stephens-cathedral-in-vienna-1832.jpg` |
 | `b1/my-day-in-vienna-to-by-for` | `02.jpg` | The Roman Ruins at Schönbrunn | `ferdinand-georg-waldmuller-the-roman-ruins-at-schonbrunn-1832.jpeg` |
 | `b1/my-life-and-plans` | `01.jpg` | Distracted from His Studies | `jules-girardet-1856-1938-distracted-from-his-studies.jpeg` |
 | `b1/snowy-days` | `01.jpg` | First Snow | `ivan-shishkin-first-snow.jpeg` |
@@ -175,17 +175,12 @@ few used under a licence that requires a credit are listed separately below.
 
 | Page | File | Work | Commons file |
 |---|---|---|---|
-| `a1/abraham-lincoln` | `01.jpg` | Abraham Lincoln, photographed by Alexander Gardner, 1863. | `File:Abraham Lincoln O-80 by Gardner, 1863.jpg` |
-| `a1/abraham-lincoln` | `02.jpg` | The Battle of Gettysburg | `File:Battle of Gettysburg, by Currier and Ives.png` |
-| `a1/george-washington` | `02.jpg` | George Washington* (the Athenaeum portrait) | `File:Gilbert Stuart - George Washington (The Athenaeum Portrait) - Google Art Project.jpg` |
 | `a1/going-to-the-airport` | `01.jpg` | Washington National Airport, 1941 | `File:Terminal waiting room Washington National Airport 1941 LOC fsa.8a36226.jpg` |
 | `a1/greetings-and-names` | `01.jpg` | The soda fountain at People's Drug Store, Washington D.C. | `File:Interior of People's Drug Store, 11th and G Streets, Washington, D.C., with employees behind the counter of soda fountain and customers LCCN2001701747.jpg` |
 | `a1/my-room` | `01.jpg` | A living room on Waverly Place, New York, 1942 | `File:Mrs. Marianna Costanzo in the living room of her apartment on Waverly Place8d11560v.jpg` |
-| `a1/statue-of-liberty` | `01.jpg` | Unveiling the Statue of Liberty | `File:EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg` |
-| `a1/statue-of-liberty` | `02.jpg` | Ellis Island, 1902. | `File:Ellis island 1902.jpg` |
 | `a1/taking-the-train` | `01.jpg` | The waiting room of Chicago Union Station, 1943 | `File:Chicago, Illinois. In the waiting room of the Union Station LOC 3548859587.jpg` |
-| `a1/the-american-flag` | `01.jpg` | The flag of 1777: thirteen stripes and thirteen stars, one for each of the first states. | `File:Flag of the United States (1777-1795).svg` |
-| `a1/the-american-flag` | `02.jpg` | The flag today. Same thirteen stripes, fifty stars. | `File:Flag of the United States.svg` |
+| `a2/abraham-lincoln` | `01.jpg` | Abraham Lincoln, photographed by Alexander Gardner, 1863. | `File:Abraham Lincoln O-80 by Gardner, 1863.jpg` |
+| `a2/abraham-lincoln` | `02.jpg` | The Battle of Gettysburg | `File:Battle of Gettysburg, by Currier and Ives.png` |
 | `a2/at-the-doctors-office` | `01.jpg` | The Doctor | `File:Luke Fildes (1891) The Doctor.png` |
 | `a2/at-the-doctors-office` | `02.jpg` | Stewart's Pharmacy, Seattle | `File:Stewart's Pharmacy interior, ca 1900 (SEATTLE 282).jpg` |
 | `a2/boston-tea-party` | `01.jpg` | The Destruction of Tea at Boston Harbor | `File:Boston Tea Party Currier colored.jpg` |
@@ -195,11 +190,16 @@ few used under a licence that requires a credit are listed separately below.
 | `a2/declaration-of-independence` | `02.jpg` | The document itself, now in Washington, D.C. | `File:United States Declaration of Independence.jpg` |
 | `a2/flying-to-the-us` | `01.jpg` | The first United Airlines service into Allentown, 1935. | `File:1935 - United Airlines begins service to Allentown Airport.jpg` |
 | `a2/flying-to-the-us` | `02.jpg` | Check-in counters at Suvarnabhumi, Bangkok. | `File:VTBS-Thai Airways Check-in counters.JPG` |
+| `a2/george-washington` | `02.jpg` | George Washington* (the Athenaeum portrait) | `File:Gilbert Stuart - George Washington (The Athenaeum Portrait) - Google Art Project.jpg` |
 | `a2/oregon-trail` | `02.jpg` | Emigrants Crossing the Plains | `File:Emigrants Crossing the Plains, or The Oregon Trail (Albert Bierstadt), 1869.jpg` |
 | `a2/sacagawea` | `01.jpg` | Lewis and Clark on the Lower Columbia | `File:Lewis and clark-expedition.jpg` |
 | `a2/saying-and-telling` | `01.jpg` | A Piggly Wiggly store | `File:Interior view of a Piggly Wiggly self-service grocery store showing check out counter with cash registers LCCN92520726.jpg` |
 | `a2/something-wrong-with-the-order` | `01.jpg` | Lunch arriving in a Dominican restaurant. | `File:Dominican Restaurant (Unsplash).jpg` |
 | `a2/st-patricks-day` | `01.jpg` | The Fifth Avenue parade, New York. | `File:New York City St. Patrick's Day Parade DVIDS261048.jpg` |
+| `a2/statue-of-liberty` | `01.jpg` | Unveiling the Statue of Liberty | `File:EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg` |
+| `a2/statue-of-liberty` | `02.jpg` | Ellis Island, 1902. | `File:Ellis island 1902.jpg` |
+| `a2/the-american-flag` | `01.jpg` | The flag of 1777: thirteen stripes and thirteen stars, one for each of the first states. | `File:Flag of the United States (1777-1795).svg` |
+| `a2/the-american-flag` | `02.jpg` | The flag today. Same thirteen stripes, fifty stars. | `File:Flag of the United States.svg` |
 | `a2/when-the-trip-goes-wrong` | `02.jpg` | Baggage claim, Salt Lake City International Airport | `File:SLC Airport baggage claim.JPG` |
 | `b1/a-day-in-the-house` | `02.jpg` | A laundry room in an apartment building. | `File:Laundry room in apartment building.png` |
 | `b1/a-day-in-the-office` | `01.jpg` | Interior with a Woman Standing | `File:Interior with a Woman Standing by Vilhelm Hammershøi, 1913.jpg` |

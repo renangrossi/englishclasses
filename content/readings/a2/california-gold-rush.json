@@ -2,7 +2,7 @@
   "id": "a2-reading-california-gold-rush",
   "level": "A2",
   "slug": "california-gold-rush",
-  "order": 104,
+  "order": 106,
   "topic": "american-history",
   "title": "The California Gold Rush",
   "subtitle": "One man at a river in January 1848, and three hundred thousand people behind him.",
@@ -344,6 +344,6 @@
     "The gold rush was good news for some people and a catastrophe for others. How should a country tell a story like that?"
   ],
   "audio": {
-    "duration_label": "2:03"
+    "duration_label": "1:58"
   }
 }

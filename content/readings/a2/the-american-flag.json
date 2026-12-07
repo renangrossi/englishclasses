@@ -1,12 +1,12 @@
 {
-  "id": "a1-reading-the-american-flag",
-  "level": "A1",
+  "id": "a2-reading-the-american-flag",
+  "level": "A2",
   "slug": "the-american-flag",
-  "order": 103,
+  "order": 109,
   "topic": "american-history",
   "title": "The American Flag",
   "subtitle": "Thirteen stripes, fifty stars, and one teenager who changed the design.",
-  "description": "An A1 reading and listening text on the flag of the United States: what the stripes and stars mean, how the flag changed, and the student who designed the one we see today.",
+  "description": "An A2 reading and listening text on the flag of the United States: what the stripes and stars mean, how the flag changed, and the student who designed the one we see today.",
   "source": "authored for this site; no source document",
   "provenance": "new",
   "grammar": [
@@ -293,6 +293,6 @@
     "Where do you see your country's flag? At school? At sports games?"
   ],
   "audio": {
-    "duration_label": "1:44"
+    "duration_label": "1:36"
   }
 }

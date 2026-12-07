@@ -1,12 +1,12 @@
 {
-  "id": "a1-reading-statue-of-liberty",
-  "level": "A1",
+  "id": "a2-reading-statue-of-liberty",
+  "level": "A2",
   "slug": "statue-of-liberty",
-  "order": 102,
+  "order": 108,
   "topic": "american-history",
   "title": "The Statue of Liberty",
   "subtitle": "A present from France, a long trip in 214 boxes, and the first thing new Americans saw.",
-  "description": "An A1 reading and listening text on the Statue of Liberty: where it came from, how it arrived, and what it meant to people on the ships.",
+  "description": "An A2 reading and listening text on the Statue of Liberty: where it came from, how it arrived, and what it meant to people on the ships.",
   "source": "authored for this site; no source document",
   "provenance": "new",
   "narrator": "female",
@@ -23,7 +23,7 @@
     "In 1885 the statue came to New York in a ship, in 214 big boxes. Workers built it on a small island. It opened in October 1886.",
     "The statue is green now, but it was brown at first. It is made of copper, and copper changes color in the rain and the wind. This takes about thirty years.",
     "After 1892, ships with new people from Europe arrived next to the island. The statue was the first big thing they saw in America.",
-    "Many of these people were poor. They were tired after two or three weeks on the sea. Some of them cried.",
+    "Many of these people were poor. They were tired after one or two weeks at sea. Some of them cried.",
     "There are words on the statue, from a poem by Emma Lazarus: “Give me your tired, your poor...”",
     "Today you can take a boat to the island. You can go inside the statue and look at New York from her head.",
     "More than four million people visit her every year. She is not only a statue now. For many people, she is a word: welcome."
@@ -265,6 +265,6 @@
     "Do you want to visit New York? What do you want to see there?"
   ],
   "audio": {
-    "duration_label": "1:46"
+    "duration_label": "1:38"
   }
 }

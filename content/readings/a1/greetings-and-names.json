@@ -13,17 +13,17 @@
   "narrator": "female",
   "audio": {
     "voice": "en-US-JennyNeural",
-    "duration_label": "1:14"
+    "duration_label": "1:16"
   },
   "grammar": [
     "questions",
     "present-simple"
   ],
   "passage": [
-    "My name is Emma. I live in Chicago with my husband, Jack. We have a small apartment near a park, and I work at a coffee shop on the same street.",
+    "My name is Emma. I live in Chicago with my husband, Jack. We have a small apartment near a park, and I work in the same building — at the coffee shop on the first floor.",
     "This morning a man comes in. I don't know him. He looks tired.",
     "“Good morning,” I say. “What can I get you?”",
-    "“Coffee, please. Black.” He smiles. “I'm Sam. I live upstairs — I moved in yesterday.”",
+    "“Coffee, please. Black.” He smiles. “I'm Sam. I live upstairs — this is my first week here.”",
     "“Nice to meet you, Sam. I'm Emma. Are you from Chicago?”",
     "“No, I'm from Texas. Everything here is new for me — the city, the people, the weather.”",
     "“I'm from Ohio,” I say. “But I live here now. Ten years.”",
@@ -58,11 +58,6 @@
       "term": "to smile",
       "definition": "to make a happy face",
       "match": "smiles"
-    },
-    {
-      "term": "to move in",
-      "definition": "to come to live in a new home",
-      "match": "moved in"
     },
     {
       "term": "upstairs",
@@ -127,12 +122,12 @@
           "id": "g3",
           "prompt": "Why is this the first time Emma sees Sam?",
           "options": [
-            "He came to live in her building yesterday",
+            "He is new in her building",
             "He is on vacation",
             "He works at night"
           ],
           "answerIndex": 0,
-          "explanation": "He says: “I moved in upstairs yesterday.”"
+          "explanation": "He says: “I live upstairs — this is my first week here.”"
         },
         {
           "id": "g4",
@@ -143,7 +138,7 @@
             "In Ohio"
           ],
           "answerIndex": 0,
-          "explanation": "He moved in upstairs — so he lives above Emma."
+          "explanation": "He lives upstairs, and the coffee shop is in Emma's building — so he is her new neighbor."
         },
         {
           "id": "g5",
@@ -161,7 +156,7 @@
           "prompt": "Is Emma from Chicago?",
           "options": [
             "No. She is from Ohio, but she lives in Chicago now",
-            "Yes, she was born there",
+            "Yes, she is from Chicago",
             "No. She is from Texas"
           ],
           "answerIndex": 0,

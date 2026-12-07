@@ -115,18 +115,18 @@
             "In the kitchen"
           ],
           "answerIndex": 0,
-          "explanation": "“Under the window there is an old green sofa.”"
+          "explanation": "“Under it is an old green sofa from my grandmother.”"
         },
         {
           "id": "r3",
           "prompt": "Where does the sofa come from?",
           "options": [
-            "It was her grandmother's",
+            "It is from her grandmother",
             "They buy it new",
             "It comes with the apartment"
           ],
           "answerIndex": 0,
-          "explanation": "“It is from my grandmother.”"
+          "explanation": "“Under it is an old green sofa from my grandmother.”"
         },
         {
           "id": "r4",
@@ -148,7 +148,7 @@
             "Books only"
           ],
           "answerIndex": 0,
-          "explanation": "“Jack works at the desk every day.” He works from home."
+          "explanation": "“Jack works there every day.” He works from home."
         },
         {
           "id": "r6",
@@ -159,7 +159,7 @@
             "Because they live near a bus station"
           ],
           "answerIndex": 0,
-          "explanation": "“From the window we see the street, so in the morning we hear the buses.”"
+          "explanation": "“The window is on the street, so we hear the buses.”"
         }
       ]
     },
@@ -279,7 +279,7 @@
           "id": "rt3",
           "statement": "The floor is cold in the morning.",
           "answer": true,
-          "explanation": "True. “The floor is wood, and in the morning it is cold.”"
+          "explanation": "True. “The floor is wood and cold in the morning.”"
         },
         {
           "id": "rt4",

@@ -9,7 +9,7 @@
   "source": "cefr/texts/animal-solutions.docx",
   "provenance": "new",
   "audio": {
-    "duration_label": "3:07"
+    "duration_label": "2:52"
   },
   "grammar": [
     "passive",
@@ -245,7 +245,7 @@
           "id": "ast6",
           "statement": "The benefit of individual records shows up mainly over years.",
           "answer": true,
-          "explanation": "True — “it is not dramatic on any single day; it accumulates over years”."
+          "explanation": "True — “The difference it makes is not dramatic on any single day; it accumulates over years”."
         }
       ]
     },

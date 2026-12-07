@@ -24,16 +24,16 @@
     "We started with coffee at a small café near Stephansplatz. The barista was Italian, and he made the best cappuccino I have had in a long time — which, in a city that takes its coffee as seriously as Vienna does, is not a small thing to say. We sat by the window for nearly an hour.",
     "Then we walked to the Hofburg, the old imperial palace, where there was a tour in English for visitors at midday. The guide was excellent. She had clearly given the same tour several thousand times and still seemed to find parts of it funny, which I always take as a good sign. We listened to her for an hour and a half and neither of us looked at a phone once.",
     "In the afternoon Anna looked for a present for her mother and settled on a snow globe of the city, which she admitted was ridiculous and bought anyway. She paid for it in cash. We spent the rest of the afternoon walking, mostly without a destination.",
-    "We finished the day at a Heuriger on the edge of the city — a wine tavern where the wine is made by the family that owns it, and where you queue at a counter for cold food and carry it to a table in the garden. It was busy, we found a table anyway, and we stayed until it got cold.",
+    "We finished the day at a Heuriger on the edge of the city — a wine tavern where the wine is made by the family that owns it, and where you line up at a counter for cold food and carry it to a table in the garden. It was busy, we found a table anyway, and we stayed until it got cold.",
     "Anna took the last train back. I walked home from the station, and the whole day had cost almost nothing, which was not the point but was pleasant all the same. It was a perfect day for both of us."
   ],
   "images": [
     {
       "src": "01.jpg",
       "after": 2,
-      "alt": "St Stephen's Cathedral rising over the square in front of it, with people crossing in the morning light",
+      "alt": "St. Stephen's Cathedral rising over the square in front of it, with people crossing in the morning light",
       "source": "rudolf-von-alt-st-stephens-cathedral-in-vienna-1832.jpg",
-      "caption": "*St Stephen's Cathedral in Vienna* — Rudolf von Alt, 1832.",
+      "caption": "*St. Stephen's Cathedral in Vienna* — Rudolf von Alt, 1832.",
       "relation": "depicts"
     },
     {
@@ -85,8 +85,8 @@
       "definition": "a simple place serving drink and food"
     },
     {
-      "term": "to queue",
-      "definition": "to wait in a line"
+      "term": "to line up",
+      "definition": "to wait in a line, one person behind another"
     },
     {
       "term": "anyway",
@@ -164,7 +164,7 @@
             "A wine tavern serving wine made by the family that owns it, with food collected at a counter"
           ],
           "answerIndex": 2,
-          "explanation": "The text defines it in passing, including the practical detail that you queue and carry your own food out."
+          "explanation": "The text defines it in passing, including the practical detail that you line up at a counter and carry your own food out."
         },
         {
           "id": "vi7",

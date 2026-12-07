@@ -21,7 +21,7 @@
     "The calendar is busy for most of the year. The Cape Town International Jazz Festival draws musicians and audiences from across the continent and beyond, and it remains the event most visitors try to plan around. The city also runs a steady program of smaller music, film and food events, so it is worth checking what is on before you fix your dates rather than after.",
     "For art, the obvious stop is the Zeitz Museum of Contemporary Art Africa, built inside a converted grain silo on the waterfront. It shows contemporary work from across Africa and its diaspora, it changes its exhibitions often, and the building itself — the silo's concrete tubes cut open into a central atrium — is worth the entry on its own. For the city's history rather than its art, the District Six Museum is the more important visit: it documents the neighborhood whose residents were forcibly removed under apartheid, and it is largely assembled from what those residents themselves kept.",
     "The food is the thing most visitors underestimate. Cape Town has everything from street vendors to restaurants with long waiting lists, but the dishes worth seeking out are the Cape Malay ones — bobotie, bredie, koeksisters — which come from the cooking of people brought to the Cape as slaves from Southeast Asia and which have been part of the city's food for three centuries. The seafood is excellent and genuinely local. The wine regions begin less than an hour away.",
-    "As for the outdoors, Table Mountain can be walked or ridden. The cable car is quick and the queue is long; Platteklip Gorge, the most direct walking route, is a steep two hours and should not be attempted without water and an eye on the weather, which changes fast and has caught out a great many confident people. Kirstenbosch, on the eastern slope, is the gentler option — a botanical garden of indigenous plants with a walkway that runs through the tree canopy. Both are best done early, before the cloud settles on the summit.",
+    "As for the outdoors, Table Mountain can be walked or ridden. The cable car is quick and the line is long; Platteklip Gorge, the most direct walking route, is a steep two hours and should not be attempted without water and an eye on the weather, which changes fast and has caught out a great many confident people. Kirstenbosch, on the eastern slope, is the gentler option — a botanical garden of indigenous plants with a walkway that runs through the tree canopy. Both are best done early, before the cloud settles on the summit.",
     "One practical note that guidebooks tend to bury: Cape Town is a city of sharp inequality, and ordinary precautions matter. Ask locally which areas are fine to walk in after dark, keep your phone out of sight on the street, and use a taxi app rather than an unmarked car at night. None of this should put anyone off. It is simply the kind of thing that is easier to hear before you arrive than afterwards.",
     "Most visitors who have the time rent a car, and it is the right decision. The peninsula drive south — Hout Bay, Chapman's Peak, Cape Point — is one of the great coastal roads anywhere, and the wine towns inland, Stellenbosch and Franschhoek, are close enough to do in a day. Book the car before you fly; the rates at the airport desk on arrival are rarely the good ones.",
     "What stays with people afterwards is usually not a single sight. It is the combination — a mountain at the end of the street, cold water on one side and wine country on the other, and a city that has been through a great deal and is still working out what it wants to be."
@@ -192,7 +192,7 @@
             "By advising visitors not to walk anywhere"
           ],
           "answerIndex": 0,
-          "explanation": "“None of this should put anyone off… it is easier to hear before you arrive than afterwards.” The tone is practical rather than alarming."
+          "explanation": "“None of this should put anyone off… the kind of thing that is easier to hear before you arrive than afterwards.” The tone is practical rather than alarming."
         },
         {
           "id": "cp7",
@@ -246,7 +246,7 @@
           "id": "cpt4",
           "statement": "The cable car avoids both the climb and the waiting.",
           "answer": false,
-          "explanation": "False — “the cable car is quick and the queue is long”."
+          "explanation": "False — “the cable car is quick and the line is long”."
         },
         {
           "id": "cpt5",
@@ -258,7 +258,7 @@
           "id": "cpt6",
           "statement": "Cape Malay cooking arrived in the city recently.",
           "answer": false,
-          "explanation": "False — it “has been part of the city's food for three centuries”."
+          "explanation": "False — they “have been part of the city's food for three centuries”."
         }
       ]
     },

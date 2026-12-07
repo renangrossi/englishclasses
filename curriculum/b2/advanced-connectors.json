@@ -64,8 +64,8 @@
     {
       "id": "b2ac-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
-        { "id": "b2ac7", "incorrect": "Despite he arrived late, no one minded.", "answer": ["Despite arriving late, no one minded.", "Although he arrived late, no one minded."], "explanation": "\"Despite\" needs a noun/gerund, not a subject + verb clause." },
-        { "id": "b2ac8", "incorrect": "The report was late, nevertheless it was accurate.", "answer": ["The report was late. Nevertheless, it was accurate."], "explanation": "\"Nevertheless\" typically starts its own sentence." }
+        { "id": "b2ac7", "incorrect": "Despite he arrived late, no one minded.", "answer": ["Although he arrived late, no one minded.", "Despite his arriving late, no one minded.", "Despite his late arrival, no one minded.", "Despite the fact that he arrived late, no one minded."], "explanation": "\"Despite\" needs a noun/gerund, not a subject + verb clause." },
+        { "id": "b2ac8", "incorrect": "The report was late, nevertheless it was accurate.", "answer": ["The report was late. Nevertheless, it was accurate.", "The report was late; nevertheless, it was accurate."], "explanation": "\"Nevertheless\" typically starts its own sentence." }
       ]
     }
   ],

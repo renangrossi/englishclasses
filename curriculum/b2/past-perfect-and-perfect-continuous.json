@@ -41,7 +41,7 @@
   },
   "exercises": [
     {
-      "id": "b1ppapc-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
+      "id": "b1ppapc-gapfill", "type": "fill-blank", "instructions": "Complete each sentence with the past perfect (had + past participle) or the past perfect continuous (had been + -ing).", "title": "Fill in the Blanks",
       "items": [
         { "id": "b1ppapc1", "prompt": "She ___ (finish) the report before the meeting.", "answers": [["had finished"]], "explanation": "had + past participle." },
         { "id": "b1ppapc2", "prompt": "He was tired because he ___ (run).", "answers": [["had been running"]], "explanation": "Emphasizing the duration of the activity — past perfect continuous." },
@@ -51,15 +51,15 @@
     {
       "id": "b1ppapc-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
-        { "id": "b1ppapc4", "prompt": "We ___ for six hours before we stopped.", "options": ["had driven", "had been driving", "drove"], "answerIndex": 1, "explanation": "Emphasis on the ongoing duration — past perfect continuous." },
+        { "id": "b1ppapc4", "prompt": "We ___ for six hours before we stopped.", "options": ["had been drive", "had been driving", "have been driving"], "answerIndex": 1, "explanation": "Emphasis on the ongoing duration — past perfect continuous." },
         { "id": "b1ppapc5", "prompt": "I ___ already ___ when they arrived.", "options": ["had / eaten", "have / eaten", "had / eating"], "answerIndex": 0, "explanation": "A completed result before another past event — past perfect (simple)." }
       ]
     },
     {
       "id": "b1ppapc-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
-        { "id": "b1ppapc6", "incorrect": "They had been wait for an hour.", "answer": ["They had been waiting for an hour."], "explanation": "The continuous form needs the -ing verb." },
-        { "id": "b1ppapc7", "incorrect": "She had been finish the report.", "answer": ["She had finished the report."], "explanation": "A completed result needs the past perfect simple, not the continuous, and \"finish\" needs the past participle." }
+        { "id": "b1ppapc6", "incorrect": "They had been wait for an hour.", "answer": ["They had been waiting for an hour.", "They had waited for an hour."], "explanation": "The continuous form needs the -ing verb." },
+        { "id": "b1ppapc7", "incorrect": "She had been finish the report.", "answer": ["She had finished the report.", "She had been finishing the report."], "explanation": "A completed result needs the past perfect simple, not the continuous, and \"finish\" needs the past participle." }
       ]
     }
   ],

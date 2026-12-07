@@ -277,11 +277,11 @@
           "prompt": "Not only the windows but also the door ___ been left open.",
           "options": [
             "have",
-            "had",
+            "has",
             "were"
           ],
           "answerIndex": 1,
-          "explanation": "not only … but also follows the nearer-noun rule too, and \"the door\" is singular."
+          "explanation": "not only … but also follows the nearer-noun rule too, and \"the door\" is singular: has been left open."
         },
         {
           "id": "b2pe16",
@@ -467,7 +467,8 @@
           "id": "b2pe35",
           "incorrect": "Either the keys are in the drawer or in the car.",
           "answer": [
-            "The keys are either in the drawer or in the car."
+            "The keys are either in the drawer or in the car.",
+            "Either the keys are in the drawer or they are in the car."
           ],
           "explanation": "Put the same kind of element on each side of the pair: here two place phrases, so \"either\" moves after \"are\"."
         }

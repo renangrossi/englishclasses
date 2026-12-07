@@ -57,11 +57,11 @@
       "id": "b2ife-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b2ife4", "prompt": "___ has he been so happy.", "options": ["Never", "Rarely he", "Not never"], "answerIndex": 0, "explanation": "\"Never\" starts the inverted structure correctly." },
-        { "id": "b2ife5", "prompt": "Seldom ___ we such an opportunity.", "options": ["we get", "do we get", "get we"], "answerIndex": 1, "explanation": "No auxiliary in the base sentence — add \"do\" and invert." }
+        { "id": "b2ife5", "prompt": "Seldom ___ such an opportunity.", "options": ["we get", "do we get", "get we"], "answerIndex": 1, "explanation": "No auxiliary in the base sentence — add \"do\" and invert." }
       ]
     },
     {
-      "id": "b2ife-correction", "type": "correction", "title": "Correct the Mistakes",
+      "id": "b2ife-correction", "type": "correction", "instructions": "Each sentence begins with a negative or limiting expression. Keep it at the start and correct the word order or the verb.", "title": "Correct the Mistakes",
       "items": [
         { "id": "b2ife6", "incorrect": "Never I have felt so proud.", "answer": ["Never have I felt so proud."], "explanation": "The auxiliary comes before the subject." },
         { "id": "b2ife7", "incorrect": "Rarely he calls his parents.", "answer": ["Rarely does he call his parents."], "explanation": "Add \"does\" since there's no auxiliary in the original sentence." }

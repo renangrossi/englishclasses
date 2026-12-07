@@ -58,7 +58,7 @@
     {
       "id": "b2apv-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
-        { "id": "b2apv5", "prompt": "I hate ___ interrupted while I'm speaking.", "options": ["being", "to be", "get"], "answerIndex": 0, "explanation": "A passive gerund after \"hate\" needs \"being + past participle.\"" },
+        { "id": "b2apv5", "prompt": "I hate ___ interrupted while I'm speaking.", "options": ["being", "be", "get"], "answerIndex": 0, "explanation": "A passive gerund after \"hate\" needs \"being + past participle.\"" },
         { "id": "b2apv6", "prompt": "She ___ promoted after just six months. (informal)", "options": ["was", "got", "did"], "answerIndex": 1, "explanation": "The get-passive is common and natural for this kind of personal news." }
       ]
     },

@@ -81,14 +81,16 @@
       "id": "b1c2-gapfill",
       "type": "fill-blank",
       "title": "Fill in the Blanks",
-      "instructions": "Complete each sentence with much, slightly, the, or as, as appropriate.",
+      "instructions": "Complete each sentence with an intensifier (much, far, a lot, slightly, a bit), the, or as.",
       "items": [
         {
           "id": "b1c21",
           "prompt": "This restaurant is ___ more expensive than the one downtown. (choose: much / slightly / very — pick the one that intensifies a comparative)",
           "answers": [
             [
-              "much"
+              "much",
+              "far",
+              "a lot"
             ]
           ],
           "explanation": "\"Much\" (or far/a lot) intensifies a comparative; \"very\" does not."
@@ -154,7 +156,8 @@
           "incorrect": "This test is very more difficult than the last one.",
           "answer": [
             "This test is much more difficult than the last one.",
-            "This test is a lot more difficult than the last one."
+            "This test is a lot more difficult than the last one.",
+            "This test is far more difficult than the last one."
           ],
           "explanation": "\"Very\" can't intensify a comparative — use much/far/a lot."
         },

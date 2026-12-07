@@ -125,14 +125,14 @@
         },
         {
           "id": "b1cond23-17",
-          "prompt": "Which sentence correctly uses \"were\" for all subjects?",
+          "prompt": "Which sentence uses the standard form of the second conditional?",
           "options": [
             "If I was you, I'd wait.",
             "If I were you, I'd wait.",
             "If I am you, I'd wait."
           ],
           "answerIndex": 1,
-          "explanation": "\"Were\" is used for all subjects in this hypothetical."
+          "explanation": "Standard English uses \"were\" for all subjects in this hypothetical: If I were you... (\"If I was you\" is informal.)"
         },
         {
           "id": "b1cond23-20",

@@ -54,7 +54,7 @@
     {
       "id": "b1pv-mc", "type": "multiple-choice", "title": "Choose the Correct Passive Form",
       "items": [
-        { "id": "b1pv5", "prompt": "The movie ______ directed by Steven Spielberg.", "options": ["is", "was", "has"], "answerIndex": 1, "explanation": "A finished historical fact — simple past passive, \"was.\"" },
+        { "id": "b1pv5", "prompt": "The movie ___ directed by Steven Spielberg in 1993.", "options": ["is", "was", "has"], "answerIndex": 1, "explanation": "A finished historical fact — simple past passive, \"was.\"" },
         { "id": "b1pv6", "prompt": "The car ______ at the moment.", "options": ["is repairing", "is being repaired", "repairs"], "answerIndex": 1, "explanation": "Present continuous passive: is being + past participle." }
       ]
     },

@@ -59,7 +59,7 @@
       "id": "b1mms-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b1mms5", "prompt": "We ___ leave now if we want to catch the bus. (strong necessity)", "options": ["might", "must", "could"], "answerIndex": 1, "explanation": "Strong necessity/obligation — \"must.\"" },
-        { "id": "b1mms6", "prompt": "You ___ apologize to her — it would be the right thing to do. (recommendation)", "options": ["should", "must", "might"], "answerIndex": 0, "explanation": "Recommendation/advice — \"should.\"" }
+        { "id": "b1mms6", "prompt": "You ___ thank her — she helped you a lot. (recommendation)", "options": ["should", "shouldn't", "mustn't"], "answerIndex": 0, "explanation": "Recommendation/advice — \"should.\"" }
       ]
     },
     {

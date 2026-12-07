@@ -54,7 +54,7 @@
       "id": "b1spvpp2-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b1spvpp2-5", "prompt": "\"Have you ever visited Rome?\" \"Yes, I ___ there in 2018.\"", "options": ["have gone", "went", "go"], "answerIndex": 1, "explanation": "Once a specific time is named, switch to the simple past." },
-        { "id": "b1spvpp2-6", "prompt": "How long ___ her?", "options": ["did you know", "have you known", "do you know"], "answerIndex": 1, "explanation": "\"How long\" with an ongoing state up to now needs the present perfect." }
+        { "id": "b1spvpp2-6", "prompt": "You and Anna are still so close! How long ___ her?", "options": ["did you know", "have you known", "do you know"], "answerIndex": 1, "explanation": "\"How long\" with an ongoing state up to now needs the present perfect." }
       ]
     },
     {

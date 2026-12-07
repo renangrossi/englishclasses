@@ -61,7 +61,7 @@
     {
       "id": "a2sp1-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
-        { "id": "a2sp1-6", "prompt": "___ you see the new movie?", "options": ["Do", "Did", "Was"], "answerIndex": 1, "explanation": "Questions with an ordinary verb in the past use \"did.\"" },
+        { "id": "a2sp1-6", "prompt": "___ you see the new movie last night?", "options": ["Do", "Did", "Was"], "answerIndex": 1, "explanation": "Questions with an ordinary verb in the past use \"did.\"" },
         { "id": "a2sp1-7", "prompt": "They ___ not at home last night.", "options": ["did", "was", "were"], "answerIndex": 2, "explanation": "\"They\" needs \"were,\" the past of \"to be,\" not \"did.\"" },
         { "id": "a2sp1-8", "prompt": "I ___ my homework yesterday.", "options": ["finish", "finished", "did finished"], "answerIndex": 1, "explanation": "Simple past affirmative: finish → finished." }
       ]

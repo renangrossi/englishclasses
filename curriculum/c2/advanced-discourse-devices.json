@@ -50,7 +50,7 @@
       {
         "wrong": "The evidence was weak, nevertheless the jury convicted him.",
         "right": "The evidence was weak. Nevertheless, the jury convicted him. (or with a semicolon: ...weak; nevertheless, the jury convicted him.)",
-        "why": "\"Nevertheless\" is a discourse adverb, not a coordinating conjunction — it needs a full stop or semicolon before it, and typically a comma after."
+        "why": "\"Nevertheless\" is a discourse adverb, not a coordinating conjunction — it needs a period or semicolon before it, and typically a comma after."
       },
       {
         "wrong": "The plan worked insofar it addressed the budget.",
@@ -151,7 +151,7 @@
           "answer": [
             "The theory is elegant; nevertheless, it lacks solid evidence."
           ],
-          "explanation": "“Nevertheless” needs a full stop or semicolon before it, and a comma after."
+          "explanation": "“Nevertheless” needs a period or semicolon before it, and a comma after."
         },
         {
           "id": "advanced-discourse-devices-b2",
@@ -206,7 +206,7 @@
           "answer": [
             "The plan is flawed; nevertheless, we should still consider it."
           ],
-          "explanation": "“Nevertheless” is a discourse adverb, not a conjunction — it needs a full stop or semicolon before it."
+          "explanation": "“Nevertheless” is a discourse adverb, not a conjunction — it needs a period or semicolon before it."
         },
         {
           "id": "advanced-discourse-devices-c3",

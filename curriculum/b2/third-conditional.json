@@ -45,7 +45,7 @@
       "id": "b2cond3-gapfill-p1",
       "type": "fill-blank",
       "title": "Fill in the Blanks (Part 1 of 3)",
-      "instructions": "Complete each sentence with the correct second or third conditional form.",
+      "instructions": "Complete each sentence with the correct third conditional form.",
       "items": [
         {
           "id": "b1cond23-2",
@@ -99,7 +99,8 @@
               "had checked"
             ],
             [
-              "wouldn't have gotten"
+              "wouldn't have gotten",
+              "wouldn't have got"
             ]
           ],
           "explanation": "Unreal past — third conditional."
@@ -146,7 +147,7 @@
         },
         {
           "id": "b1cond23-26",
-          "prompt": "How do you ask about an unreal past situation?",
+          "prompt": "Which question asks about an unreal past action and its past result?",
           "options": [
             "What would you have done if you had known?",
             "What would you do if you had known?",
@@ -164,17 +165,17 @@
       "items": [
         {
           "id": "b1cond23-8",
-          "incorrect": "If they had known, they would help.",
+          "incorrect": "If they had known, they would help us yesterday.",
           "answer": [
-            "If they had known, they would have helped."
+            "If they had known, they would have helped us yesterday."
           ],
           "explanation": "The third conditional's result clause needs \"would have\" + past participle."
         },
         {
           "id": "b1cond23-22",
-          "incorrect": "If she had studied, she would pass.",
+          "incorrect": "If she had studied, she would pass the exam last week.",
           "answer": [
-            "If she had studied, she would have passed."
+            "If she had studied, she would have passed the exam last week."
           ],
           "explanation": "The third conditional's result clause needs \"would have\" + past participle."
         },
@@ -188,18 +189,18 @@
         },
         {
           "id": "b1cond23-28",
-          "incorrect": "If you had known, you would have called?",
+          "incorrect": "If you had known, would have you called?",
           "answer": [
             "If you had known, would you have called?",
             "If you had known, would you have called"
           ],
-          "explanation": "A question inverts \"would\" and the subject in the result clause: would you have called?"
+          "explanation": "In the question, the subject comes right after \"would\": would you have called?"
         },
         {
           "id": "b1cond23-51",
-          "incorrect": "If he had left earlier, he would arrive on time.",
+          "incorrect": "If he had left earlier, he would arrive on time yesterday.",
           "answer": [
-            "If he had left earlier, he would have arrived on time."
+            "If he had left earlier, he would have arrived on time yesterday."
           ],
           "explanation": "The third conditional's result clause needs \"would have\" + past participle."
         },
@@ -233,7 +234,7 @@
       "id": "b2cond3-gapfill-p2",
       "type": "fill-blank",
       "title": "Fill in the Blanks (Part 2 of 3)",
-      "instructions": "Complete each sentence with the correct second or third conditional form.",
+      "instructions": "Complete each sentence with the correct third conditional form.",
       "items": [
         {
           "id": "b1cond23-13",
@@ -257,8 +258,13 @@
           "id": "b1cond23-30",
           "prompt": "If I ___ (check) the map, I ___ (not/get) lost.",
           "answers": [
-            "had checked",
-            "wouldn't have gotten"
+            [
+              "had checked"
+            ],
+            [
+              "wouldn't have gotten",
+              "wouldn't have got"
+            ]
           ],
           "explanation": "Unreal past — third conditional."
         },
@@ -315,7 +321,7 @@
         },
         {
           "id": "b1cond23-45",
-          "prompt": "Which sentence is grammatically correct?",
+          "prompt": "Which sentence is a correct third conditional?",
           "options": [
             "If she had known, she would have told us.",
             "If she knew, she would have told us.",
@@ -352,14 +358,19 @@
       "id": "b2cond3-gapfill-p3",
       "type": "fill-blank",
       "title": "Fill in the Blanks (Part 3 of 3)",
-      "instructions": "Complete each sentence with the correct second or third conditional form.",
+      "instructions": "Complete each sentence with the correct third conditional form.",
       "items": [
         {
           "id": "b1cond23-34",
           "prompt": "If we ___ (book) earlier, we ___ (get) better seats.",
           "answers": [
-            "had booked",
-            "would have gotten"
+            [
+              "had booked"
+            ],
+            [
+              "would have gotten",
+              "would have got"
+            ]
           ],
           "explanation": "Unreal past — third conditional."
         },

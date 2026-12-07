@@ -52,11 +52,11 @@
       "id": "b2fp-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
       "instructions": "Complete each sentence with was/were going to, would, or was/were about to.",
       "items": [
-        { "id": "b2fp1", "prompt": "He ___ (leave) the office when the phone rang.", "answers": [["was about to leave"]], "explanation": "Something interrupted right at the moment it was about to happen." },
+        { "id": "b2fp1", "prompt": "He ___ (leave) the office when the phone rang.", "answers": [["was about to leave", "was going to leave"]], "explanation": "Something interrupted right at the moment it was about to happen. (\"was going to leave\" is also possible; \"about to\" stresses the very next moment.)" },
         { "id": "b2fp2", "prompt": "She had no idea that this trip ___ (change) her whole outlook on life.", "answers": [["would change"]], "explanation": "A narrative future — what turned out to happen later." },
         { "id": "b2fp3", "prompt": "We ___ (visit) the museum, but it was closed for renovation.", "answers": [["were going to visit"]], "explanation": "A plan that didn't happen." },
-        { "id": "b2fp4", "prompt": "I ___ (call) you, but my phone died first.", "answers": [["was going to call"]], "explanation": "An unfulfilled plan." },
-        { "id": "b2fp5", "prompt": "Just as she ___ (open) the letter, the phone rang.", "answers": [["was about to open"]], "explanation": "Interrupted at the very moment of happening." }
+        { "id": "b2fp4", "prompt": "I ___ (call) you, but my phone died first.", "answers": [["was going to call", "was about to call"]], "explanation": "An unfulfilled plan." },
+        { "id": "b2fp5", "prompt": "Just as she ___ (open) the letter, the phone rang.", "answers": [["was about to open", "was going to open"]], "explanation": "Interrupted at the very moment of happening. (\"was going to open\" is also possible; \"about to\" stresses the very next moment.)" }
       ]
     },
     {

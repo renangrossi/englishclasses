@@ -48,9 +48,9 @@
       "id": "b1w-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
       "instructions": "Complete each sentence with the correct form using would.",
       "items": [
-        { "id": "b1w1", "prompt": "___ you please send me the report by tomorrow?", "answers": [["Would"]], "explanation": "A polite request." },
+        { "id": "b1w1", "prompt": "___ you please send me the report by tomorrow?", "answers": [["Would", "Could"]], "explanation": "A polite request." },
         { "id": "b1w2", "prompt": "If I were rich, I ___ (buy) a yacht.", "answers": [["would buy"]], "explanation": "The result clause of the second conditional." },
-        { "id": "b1w3", "prompt": "When I was a child, I ___ (play) outside every afternoon.", "answers": [["would play"]], "explanation": "A repeated past action." },
+        { "id": "b1w3", "prompt": "When I was a child, I ___ (play) outside every afternoon.", "answers": [["would play", "used to play"]], "explanation": "A repeated past action." },
         { "id": "b1w201", "prompt": "In your position, I ___ (accept) the offer.", "answers": [["would accept"]], "explanation": "An imagined situation — would + base verb." }
       ]
     },
@@ -64,7 +64,7 @@
     {
       "id": "b1w-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
-        { "id": "b1w7", "incorrect": "When I was young, I would be tall for my age.", "answer": ["When I was young, I was tall for my age."], "explanation": "A state (being tall) can't use \"would\" — just use the simple past." },
+        { "id": "b1w7", "incorrect": "When I was young, I would be tall for my age.", "answer": ["When I was young, I was tall for my age.", "When I was young, I used to be tall for my age."], "explanation": "A state (being tall) can't use \"would\" — just use the simple past." },
         { "id": "b1w8", "incorrect": "If I was you, I would apologize.", "answer": ["If I were you, I would apologize."], "explanation": "Use \"were,\" not \"was,\" in this fixed hypothetical expression." }
       ]
     }

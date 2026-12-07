@@ -62,6 +62,7 @@
     {
       "id": "b1fc-gapfill",
       "type": "fill-blank",
+      "instructions": "Complete each sentence with the future continuous (will be + -ing).",
       "title": "Fill in the Blanks",
       "items": [
         {
@@ -108,7 +109,7 @@
           "id": "b1fc4",
           "prompt": "By this time next year, he ___ abroad.",
           "options": [
-            "will live",
+            "will living",
             "will be living",
             "lives"
           ],

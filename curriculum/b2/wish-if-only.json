@@ -59,7 +59,7 @@
       "id": "b2wio-mc", "type": "multiple-choice", "title": "Choose the Correct Sentence",
       "items": [
         { "id": "b2wio5", "prompt": "Which sentence expresses a present wish (not a past regret)?", "options": ["I wish I had learned to swim.", "I wish I knew how to swim.", "I wish I had known how to swim."], "answerIndex": 1, "explanation": "\"Knew\" (simple past) expresses a present wish." },
-        { "id": "b2wio6", "prompt": "Which sentence correctly complains about someone else's habit?", "options": ["I wish he stops smoking.", "I wish he would stop smoking.", "I wish he stopped smoking."], "answerIndex": 1, "explanation": "\"Wish + would\" is the standard form for complaining about someone's behavior." }
+        { "id": "b2wio6", "prompt": "Which sentence correctly complains about someone else's habit?", "options": ["I wish he stops smoking.", "I wish he would stop smoking.", "I wish he will stop smoking."], "answerIndex": 1, "explanation": "\"Wish + would\" is the standard form for complaining about someone's behavior." }
       ]
     },
     {

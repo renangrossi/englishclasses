@@ -60,7 +60,7 @@
       "id": "b2mp-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b2mp5", "prompt": "The lights are off and the car is gone — they ___ already.", "options": ["might have left", "must have left", "should have left"], "answerIndex": 1, "explanation": "Strong evidence points to a confident conclusion — \"must have.\"" },
-        { "id": "b2mp6", "prompt": "I don't know why she's late — she ___ traffic, or she ___ forgotten.", "options": ["must have / must have", "might have / might have", "should have / should have"], "answerIndex": 1, "explanation": "Two uncertain possibilities — \"might have\" for both." }
+        { "id": "b2mp6", "prompt": "I don't know why she's late — she ___ stuck in traffic, or she ___ forgotten.", "options": ["must have been / must have", "might have been / might have", "should have been / should have"], "answerIndex": 1, "explanation": "Two uncertain possibilities — \"might have\" for both." }
       ]
     },
     {

@@ -46,7 +46,12 @@
           { "left": "book", "right": "something you read" },
           { "left": "chair", "right": "something you sit on" },
           { "left": "phone", "right": "something you use to call people" },
-          { "left": "key", "right": "something you use to open a door" }
+          { "left": "key", "right": "something you use to open a door" },
+          { "left": "lamp", "right": "something that gives light" },
+          { "left": "clock", "right": "something that shows the time on a wall" },
+          { "left": "umbrella", "right": "something you use when it rains" },
+          { "left": "wallet", "right": "something you keep money in" },
+          { "left": "glasses", "right": "something you wear to see better" }
         ], "explanation": "Connecting a word with its everyday use helps you remember it." }
       ]
     },

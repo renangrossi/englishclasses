@@ -65,7 +65,12 @@
           { "left": "20", "right": "twenty" },
           { "left": "50", "right": "fifty" },
           { "left": "100", "right": "one hundred" },
-          { "left": "15", "right": "fifteen" }
+          { "left": "15", "right": "fifteen" },
+          { "left": "25", "right": "twenty-five" },
+          { "left": "40", "right": "forty" },
+          { "left": "60", "right": "sixty" },
+          { "left": "80", "right": "eighty" },
+          { "left": "11", "right": "eleven" }
         ], "explanation": "Practice reading numbers as words — this is essential for telling time, prices and dates." }
       ]
     },

@@ -47,7 +47,7 @@
   "exercises": [
     {
       "id": "b2rsq-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
-      "instructions": "Complete each reported sentence.",
+      "instructions": "Complete each reported sentence. The reporting verb is in the past, so shift the tense back: is/are → was/were, do/does → did, did/have done → had done, will → would.",
       "items": [
         { "id": "b2rsq1", "prompt": "\"Do you have a car?\" → She asked ___ I had a car.", "answers": [["if", "whether"]], "explanation": "Reported yes/no question — \"if\" or \"whether.\"" },
         { "id": "b2rsq2", "prompt": "\"Where do you work?\" → He asked ___ I ___.", "answers": [["where"], ["worked"]], "explanation": "Reported wh- question — keep the question word, normal word order." },
@@ -59,7 +59,7 @@
       "id": "b2rsq-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b2rsq5", "prompt": "\"What time does the train leave?\" → She asked ___", "options": ["what time did the train leave", "what time the train left", "what time does the train leave"], "answerIndex": 1, "explanation": "Reported wh- question: keep the question word, use normal statement word order." },
-        { "id": "b2rsq6", "prompt": "\"Can you help me?\" → He asked ___ help him.", "options": ["if I could", "could I", "if I can"], "answerIndex": 0, "explanation": "Reported yes/no question: if + subject + backshifted modal (could)." }
+        { "id": "b2rsq6", "prompt": "\"Can you help me?\" → He asked ___ help him.", "options": ["if I could", "could I", "if could I"], "answerIndex": 0, "explanation": "Reported yes/no question: if + subject + backshifted modal (could)." }
       ]
     },
     {

@@ -41,7 +41,12 @@
           { "left": "Fill in the blank", "right": "Write the missing word" },
           { "left": "Choose the correct answer", "right": "Pick one option" },
           { "left": "Put the words in order", "right": "Arrange words into a sentence" },
-          { "left": "Submit", "right": "Click to check your answers" }
+          { "left": "Submit", "right": "Click to check your answers" },
+          { "left": "Match the pairs", "right": "Connect related items" },
+          { "left": "Listen carefully", "right": "Pay attention to the audio" },
+          { "left": "Repeat after me", "right": "Say the same words back" },
+          { "left": "Work in pairs", "right": "Do the activity with a partner" },
+          { "left": "Raise your hand", "right": "Show you want to speak or ask something" }
         ], "explanation": "These instructions appear on almost every exercise on this website." }
       ]
     },

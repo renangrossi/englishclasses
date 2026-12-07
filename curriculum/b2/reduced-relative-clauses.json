@@ -62,7 +62,7 @@
       ]
     },
     {
-      "id": "b2rrc-correction", "type": "correction", "title": "Correct the Mistakes",
+      "id": "b2rrc-correction", "type": "correction", "instructions": "Each sentence has one mistake. Correct it, keeping the relative clause reduced (without who, which or that).", "title": "Correct the Mistakes",
       "items": [
         { "id": "b2rrc7", "incorrect": "The letter wrote by my grandmother is very old.", "answer": ["The letter written by my grandmother is very old."], "explanation": "Passive reduced clauses need the past participle (written), not the simple past form (wrote)." },
         { "id": "b2rrc8", "incorrect": "The man wait outside is my brother.", "answer": ["The man waiting outside is my brother."], "explanation": "Active reduced clauses need the -ing form." }

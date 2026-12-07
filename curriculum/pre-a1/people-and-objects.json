@@ -18,7 +18,7 @@
     "rules": [
       {
         "heading": "Family",
-        "body": "<p>mother / mom, father / dad, sister, brother, son, daughter, husband, wife, friend</p>"
+        "body": "<p>mother / mom, father / dad, sister, brother, son, daughter, husband, wife, friend</p><p>grandmother, grandfather, aunt, uncle, cousin, niece, nephew</p>"
       },
       {
         "heading": "Colors",
@@ -26,7 +26,7 @@
       },
       {
         "heading": "Common objects",
-        "body": "<p>book, pen, pencil, phone, table, chair, bag, door, window, computer, key, watch</p>"
+        "body": "<p>book, pen, pencil, phone, table, chair, bag, door, window, computer, key, watch</p><p>lamp, clock, mirror, umbrella, wallet, glasses, scissors, backpack, map</p>"
       }
     ],
     "examples": [

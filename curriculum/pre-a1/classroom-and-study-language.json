@@ -54,9 +54,9 @@
     },
     {
       "id": "prea1-class-type", "type": "typing", "title": "Practice",
-      "instructions": "Write, in English, how you would ask someone to repeat what they said.",
+      "instructions": "Write the English phrase for each situation.",
       "items": [
-        { "id": "cl4", "prompt": "Ask someone to repeat what they just said.", "modelAnswer": "Can you repeat, please?" }
+        { "id": "cl4", "prompt": "Ask someone to say it again.", "modelAnswer": "Can you repeat, please?" }
       ]
     }
   ],

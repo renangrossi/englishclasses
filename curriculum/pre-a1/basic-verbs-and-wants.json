@@ -63,7 +63,7 @@
       "id": "prea1-bv-mc", "type": "multiple-choice", "title": "Choose the Correct Sentence",
       "items": [
         { "id": "bv5", "prompt": "How do you say you are tired?", "options": ["I have tired.", "I am tired.", "I like tired."], "answerIndex": 1, "explanation": "\"I am\" for feelings and states." },
-        { "id": "bv6", "prompt": "How do you ask for water politely?", "options": ["I am water, please.", "I want water, please.", "I like water, please."], "answerIndex": 1, "explanation": "\"I want... please\" is the natural way to ask for something." }
+        { "id": "bv6", "prompt": "How do you ask for water?", "options": ["I am water, please.", "I want water, please.", "I like water, please."], "answerIndex": 1, "explanation": "\"I want..., please\" is a simple way to ask for something. (\"I'd like...\" is more polite.)" }
       ]
     },
     {

@@ -26,7 +26,7 @@
       }
     ],
     "examples": [
-      "The door says PUSH, so I pushed it.",
+      "The door says PUSH, so I push it.",
       "The shop is CLOSED today.",
       "Follow the EXIT sign.",
       "Where is the restroom?",
@@ -48,7 +48,7 @@
     {
       "id": "prea1-signs-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
-        { "id": "sv2", "prompt": "You see a door with the word PULL. What should you do?", "options": ["Push the door", "Pull the door towards you", "Knock on the door"], "answerIndex": 1, "explanation": "\"Pull\" means to move the door towards you to open it." },
+        { "id": "sv2", "prompt": "You see a door with the word PULL. What do you do?", "options": ["Push the door", "Pull the door towards you", "Knock on the door"], "answerIndex": 1, "explanation": "\"Pull\" means to move the door towards you to open it." },
         { "id": "sv3", "prompt": "What is the best way to train your listening?", "options": ["Listen once a month, for a long time", "Listen a little every day, more than once if needed", "Only listen when you understand every word"], "answerIndex": 1, "explanation": "Short, regular, repeated listening works best — and you don't need to understand every word." }
       ]
     }
@@ -56,7 +56,7 @@
   "summary": [
     "Learn to recognize common signs (STOP, EXIT, OPEN/CLOSED, PUSH/PULL) instantly, without translating.",
     "Train your ear a little every day, and don't worry about understanding every word.",
-    "You've finished Pre-A1! The next step is A1 — Beginner, where you'll start building full sentences."
+    "That's the end of Pre-A1! Next is A1 — Beginner, where you start to build full sentences."
   ],
   "related": [],
   "sourceMaterial": {}

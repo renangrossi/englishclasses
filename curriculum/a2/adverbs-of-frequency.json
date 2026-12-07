@@ -22,7 +22,7 @@
       },
       {
         "heading": "Word order",
-        "body": "<ul><li><strong>After</strong> the verb \"to be\" (am/is/are/was/were): She is always late.</li><li><strong>Before</strong> other (ordinary) verbs: I always eat breakfast.</li><li><strong>After</strong> the first auxiliary verb: I can never sleep on planes. / She doesn't often call.</li></ul>"
+        "body": "<ul><li><strong>After</strong> the verb \"to be\" (am/is/are): She is always late.</li><li><strong>Before</strong> other (ordinary) verbs: I always eat breakfast.</li><li><strong>After</strong> the first auxiliary verb: I can never sleep on planes. / She doesn't often call.</li></ul>"
       }
     ],
     "examples": [
@@ -71,7 +71,7 @@
   "summary": [
     "Scale: always (100%) → usually → often → sometimes → rarely → never (0%).",
     "The adverb goes after \"to be,\" but before an ordinary verb.",
-    "With an auxiliary verb (can, do, will), the adverb goes right after the first auxiliary."
+    "With an auxiliary verb (can, don't, doesn't), the adverb goes right after the first auxiliary."
   ],
   "related": [],
   "sourceMaterial": { "docx": "cefr/a2-elementary/b-adverbs-of-frequency.docx", "pdf": "cefr/a2-elementary/b-adverbs-of-frequency.pdf" }

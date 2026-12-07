@@ -14,8 +14,8 @@
 | **Site** | https://renangrossi.github.io/englishclasses/ |
 | **Repo** | `/media/valusia/Documents/course-english` (GitHub Pages, served from `/englishclasses/`) |
 | **Entry point** | `exercises.html` — the levelled library hub, built by `scripts/build_exercises_hub.py` |
-| **Current phase** | 152 texts; the American History collection is complete, and the library has had a full audit pass (print, hierarchy, taxonomy, images, vocabulary, dialect). Milestone 16 retired the converted source documents and put the irregular verbs widget on the hub |
-| **Overall completion** | Conversion **done**: all 98 source entries resolved — 87 built as pages, 11 deleted. **152 reading pages** (19 A1 / 24 A2 / 44 B1 / 30 B2 / 21 C1 / 14 C2), every one narrated and illustrated. Every level is populated; A1 and C2 were authored from scratch in milestones 7 and 8. |
+| **Current phase** | 171 texts. Milestone 17 audited every lesson answer key from Pre-A1 to C2 and the whole reading library, checked every narration word by word, and added 14 texts on AI, bitcoin and job interviews |
+| **Overall completion** | Conversion **done**: all 98 source entries resolved — 87 built as pages, 11 deleted. **171 reading pages** (18 A1 / 33 A2 / 50 B1 / 32 B2 / 23 C1 / 15 C2), every one narrated and illustrated. Every level is populated; A1 and C2 were authored from scratch in milestones 7 and 8. |
 
 ### What this project is *not*
 It is not a redesign of the grammar-lesson system. `levels/{level}/*.html` + `curriculum/{level}/*.json`
@@ -681,6 +681,71 @@ Both gates clean afterwards — `check_site_integrity` 283 pages and 71 curricul
 `check_content` 152 sources — plus a sweep of every `href`/`src` ending in `.docx` or `.pdf`
 across every page and every `url` in the worker catalog: 0 broken references.
 
+### Milestone 17 — Every answer key audited, every narration verified, 14 new texts ✅
+- **Date:** 2026-12-07
+- **Branches:** `audit/level-coherence-and-new-texts` (merge `4334ba6`), `audit/a2-c2-keys`
+  (merge `d45e5ea`), `audit/b1-c2-keys` (merges `5f650a1` B1, `d7f65ae` B2, `dbdae4a` C1,
+  `15e0ff8` C2, `1a1d53d` reading audit, `5b28fb7` new texts) → all merged to `main` and pushed
+
+**The brief.** Correct grammar; content placed at the level that teaches it (no past tense in
+present-tense lessons unless it matters); no technical mistakes; one clear right answer per
+item; and new reading texts on subjects learners actually meet — AI, bitcoin, job interviews —
+filling the grammar the library was thinnest in.
+
+**Lesson keys, Pre-A1 to C2.** Every exercise block in `levels/` was read against its key. Fixes
+fall into four kinds: genuine errors in keys and prompts; correct alternatives the key rejected
+(contractions and full forms, other valid word orders — ordering items can carry an `accept`
+list); items with two defensible answers rewritten so only one is right, including in every
+Test Yourself page and level overview; and structures taught above their level (Pre-A1 and A1
+exercises use the present only). Curriculum mirrors were kept in step, and a mirror block whose
+page is a self-checked typing task was converted to match it.
+
+**Reading library audit.** American spelling and usage throughout; explanations that quote the
+passage quote it exactly; A1 texts use no past tense — two were rewritten in the present, and the
+four American-history stories (Washington, Lincoln, the Statue of Liberty, the flag) moved to
+A2, where the simple past is taught, with their images and audio. *Greetings and Names* now
+says where the coffee shop is, which its own answer key had always assumed.
+
+**Every narration checked word by word.** Each of the 157 recordings was compared with a fresh
+edge-tts render whose subtitles time every word. One file stopped at 99 s of 141 s
+(`a2/at-the-doctors-office`). Another 21, all made with the Brian and Emma voices in
+September–October, no longer matched what the service produces from the same text, voice and
+rate: they were 4–21% longer, mostly from longer pauses, but three of them carried 3–5% less
+speech. All 22 were replaced by the verified renders. Text, voice and rate are unchanged, so
+the manifest fingerprints are too. Every other voice matched to a tenth of a second in every
+month, which puts the drift on the service, not the generator. **Lesson:** the built-in guard
+(under 1.4 KB per word) does not catch a file cut short at 70%; when in doubt, render with
+`--write-subtitles` and count the words.
+
+**14 new texts.** A1: *The Voice in the Kitchen*, *The Sunday Video Call*, *Ana's Job
+Interview*. A2: *Bitcoin Pizza Day*, *A New Phone for Grandpa*, *My First Video Interview*.
+B1: *The Hard Drive in the Landfill*, *What the Chatbot Told Me*, *How We Used to Find Things
+Out*. B2: *If Only I Had Kept Them*, *When the Interviewer Is a Machine*. C1: *Who Owns a
+Picture Nobody Drew?*, *Nobody on the Call Was Real*. C2: *The Interview as Theater*. Each fact
+in them comes from court records, official statements or named reporting, listed in its source
+note; fictional characters are labelled as fictional there. x.com needs a login, so current
+topics were found by web search instead.
+
+**Small fixes found on the way.** The grammar tagger now sees a conditional whose result is
+contracted ("you'll", "we'd") and reported speech without "that" ("said he was") — three true
+tags gained library-wide, none lost. Exercise prompts are plain text to the engine, so the
+asterisks in two texts' prompts were showing literally; they are gone. The image credit label
+reads "free license with attribution" (American spelling; the Open Government Licence keeps its
+name). The same string is fixed in `course-engine/reading/strings/en.json`.
+
+**course-engine.** `python3 generate.py check` matches the live file exactly for all five sister
+sites. The engine holds no copy of the exercise engine: its templates cover only the Save All
+Answers block, and `reading/assets/reading.js` only drives reading-page furniture. So the
+ordering `accept` list exists in this site's `assets/js/exercises.js` alone. The five sister
+sites' own copies do not have it; porting it would be a hand edit in five other repos, left as
+an open item (P-entry below). This site is still `enabled: false` in the engine and runs its own
+`scripts/` copies, as `reading/README.md` explains.
+
+**Baselines after this milestone:** `check_site_integrity` 305 pages, 71 curriculum lessons,
+**45 warnings, 0 errors**. `check_content` 171 sources, 1 warning (`c1/the-night-shift`,
+`on points`). `normalize_lesson_spelling` would rewrite 0. `check_vocabulary` 1 size note
+(`b1/the-bread-code`, 39 entries). `generate_reading_audio --check` reports 0 stale.
+
 ## Target architecture
 
 ### Content structure
@@ -981,6 +1046,14 @@ milestone 16 the folder is gone: its 156 source documents and six `.mp3` recordi
   collection took `american-history` to 38 of 152, against `everyday` 21 and `travel` 20, while
   `world-history` has exactly one text. P-2's travel concentration is resolved; the imbalance has
   simply moved. The next collection should go anywhere but the nineteenth-century United States.
+  Milestone 17's 14 texts went to `tech`, `interviews`, `business`, `everyday` and `society`,
+  none to history, and moved four history texts from A1 to A2 without adding any.
+- **P-18 — Ordering `accept` lists exist here only.** OPEN, and outside this repo. This site's
+  `assets/js/exercises.js` grades an ordering item against an optional `accept` list of other
+  correct word orders. The five sister sites' copies (latin, ancient Greek, Italian, Spanish,
+  Portuguese) do not have it, and course-engine cannot carry it: its templates splice only the
+  Save All Answers block. Until it is ported by hand to each, an ordering item there has exactly
+  one accepted order.
 
 **Resolved since the original audit:**
 

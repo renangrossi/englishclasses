@@ -49,10 +49,10 @@
       "id": "a2ccm-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
       "instructions": "Complete each sentence with can, could, or may.",
       "items": [
-        { "id": "a2ccm1", "prompt": "___ you help me with my homework?", "answers": [["Can", "Could"]], "explanation": "“Can” and “could” both make a request here; “could” is more polite." },
+        { "id": "a2ccm1", "prompt": "___ you help me with my homework?", "answers": [["Can", "Could", "Would", "Will"]], "explanation": "“Can” and “could” both make a request here; “could” is more polite." },
         { "id": "a2ccm2", "prompt": "She ___ speak three languages fluently.", "answers": [["can"]], "explanation": "Present ability — \"can.\"" },
         { "id": "a2ccm3", "prompt": "They ___ play the guitar when they were younger.", "answers": [["could"]], "explanation": "Past ability — \"could.\"" },
-        { "id": "a2ccm4", "prompt": "___ I go to the bathroom? (formal, asking the teacher)", "answers": [["May", "Can"]], "explanation": "\"May\" is the more formal option; \"can\" is also commonly accepted." }
+        { "id": "a2ccm4", "prompt": "___ I go to the bathroom? (formal, asking the teacher)", "answers": [["May", "Can", "Could"]], "explanation": "\"May\" is the more formal option; \"can\" is also commonly accepted." }
       ]
     },
     {

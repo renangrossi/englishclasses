@@ -59,7 +59,12 @@
           { "left": "You", "right": "are" },
           { "left": "He", "right": "is" },
           { "left": "We", "right": "are" },
-          { "left": "It", "right": "is" }
+          { "left": "It", "right": "is" },
+          { "left": "She", "right": "is" },
+          { "left": "They", "right": "are" },
+          { "left": "My mother", "right": "is" },
+          { "left": "The cat", "right": "is" },
+          { "left": "My friends", "right": "are" }
         ], "explanation": "Am goes only with I; is goes with he/she/it; are goes with you/we/they." }
       ]
     },

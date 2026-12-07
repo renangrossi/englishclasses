@@ -48,7 +48,7 @@
         { "id": "b1pv1", "prompt": "The cake ___ (bake) by my mother every Sunday.", "answers": [["is baked"]], "explanation": "Simple present passive: is + past participle." },
         { "id": "b1pv2", "prompt": "The house ___ (build) in 1990.", "answers": [["was built"]], "explanation": "Simple past passive: was + past participle (irregular: build → built)." },
         { "id": "b1pv3", "prompt": "The letters ___ (send) yesterday.", "answers": [["were sent"]], "explanation": "Simple past passive, plural subject: were + past participle." },
-        { "id": "b1pv4", "prompt": "The results ___ (announce) tomorrow.", "answers": [["will be announced"]], "explanation": "Future passive: will be + past participle." }
+        { "id": "b1pv4", "prompt": "The results ___ (announce) tomorrow.", "answers": [["will be announced", "are going to be announced"]], "explanation": "Future passive: will be + past participle." }
       ]
     },
     {
@@ -61,7 +61,7 @@
     {
       "id": "b1pv-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
-        { "id": "b1pv7", "incorrect": "The room cleaned when I arrived.", "answer": ["The room was cleaned when I arrived."], "explanation": "The passive needs \"was\" before the past participle." },
+        { "id": "b1pv7", "incorrect": "The room cleaned when I arrived.", "answer": ["The room was cleaned when I arrived.", "The room was being cleaned when I arrived.", "The room had been cleaned when I arrived."], "explanation": "The passive needs \"was\" before the past participle." },
         { "id": "b1pv8", "incorrect": "The book is read by millions of people by someone.", "answer": ["The book is read by millions of people."], "explanation": "\"By millions of people\" already names the doer — don't add a second, vague \"by someone.\"" }
       ]
     }

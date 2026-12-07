@@ -50,9 +50,9 @@
       "instructions": "Complete each sentence with must, might, or should.",
       "items": [
         { "id": "b1mms1", "prompt": "He ___ (be) very tired. He has been working all day. (logical certainty)", "answers": [["must be"]], "explanation": "Strong logical certainty — \"must.\"" },
-        { "id": "b1mms2", "prompt": "You ___ (see) a doctor if you're feeling ill. (advice)", "answers": [["should see"]], "explanation": "Advice — \"should.\"" },
-        { "id": "b1mms3", "prompt": "They ___ (be) at home. I'm not sure. (possibility)", "answers": [["might be"]], "explanation": "Uncertain possibility — \"might.\"" },
-        { "id": "b1mms4", "prompt": "It ___ (rain) later, so take an umbrella. (possibility)", "answers": [["might rain"]], "explanation": "Possibility — \"might.\"" }
+        { "id": "b1mms2", "prompt": "You ___ (see) a doctor if you're feeling ill. (advice)", "answers": [["should see", "ought to see"]], "explanation": "Advice — \"should.\"" },
+        { "id": "b1mms3", "prompt": "They ___ (be) at home. I'm not sure. (possibility)", "answers": [["might be", "may be", "could be"]], "explanation": "Uncertain possibility — \"might.\"" },
+        { "id": "b1mms4", "prompt": "It ___ (rain) later, so take an umbrella. (possibility)", "answers": [["might rain", "may rain", "could rain"]], "explanation": "Possibility — \"might.\"" }
       ]
     },
     {

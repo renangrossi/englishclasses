@@ -113,7 +113,10 @@
           "prompt": "Her new apartment is ___ bigger — just a tiny bit more space.",
           "answers": [
             [
-              "slightly"
+              "slightly",
+              "a little",
+              "a bit",
+              "a little bit"
             ]
           ],
           "explanation": "\"Slightly\" softens the comparison for a small difference."
@@ -165,7 +168,7 @@
           "id": "b1c27",
           "incorrect": "The longer you wait, worse it gets.",
           "answer": [
-            "The more you wait, the worse it gets."
+            "The longer you wait, the worse it gets."
           ],
           "explanation": "Both halves of the double comparative need \"the.\""
         },

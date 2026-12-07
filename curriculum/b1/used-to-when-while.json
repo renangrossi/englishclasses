@@ -47,7 +47,7 @@
   "exercises": [
     {
       "id": "b2utww-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
-      "instructions": "Complete each sentence with the correct form of used to or be used to, or with when or while.",
+      "instructions": "Complete each sentence with the correct form: used to, didn't use to, is/are used to, or isn't/aren't used to.",
       "items": [
         { "id": "b2utww1", "prompt": "When I was young, I ___ (play) outside every day.", "answers": [["used to play"]], "explanation": "A finished past habit — \"used to\" + infinitive." },
         { "id": "b2utww2", "prompt": "Maria ___ (not/live) alone, so she sometimes feels lonely now.", "answers": [["didn't use to live"]], "explanation": "Negative past habit — \"didn't use to\" + infinitive." },

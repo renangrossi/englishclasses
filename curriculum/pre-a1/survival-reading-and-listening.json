@@ -41,7 +41,12 @@
           { "left": "EXIT", "right": "The way out" },
           { "left": "OPEN", "right": "The shop is open" },
           { "left": "PUSH", "right": "Press the door to open it" },
-          { "left": "DANGER", "right": "Be careful" }
+          { "left": "DANGER", "right": "Be careful" },
+          { "left": "SILENCE", "right": "Please do not make noise here" },
+          { "left": "NO ENTRY", "right": "You cannot go in here" },
+          { "left": "INFORMATION", "right": "Ask here if you have questions" },
+          { "left": "RESERVED", "right": "This place is for someone else" },
+          { "left": "WET FLOOR", "right": "The floor is wet — you can fall" }
         ], "explanation": "Recognizing these signs instantly, without translating, is a real survival skill." }
       ]
     },

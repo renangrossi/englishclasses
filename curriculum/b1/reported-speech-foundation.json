@@ -62,11 +62,11 @@
       ]
     },
     {
-      "id": "b1rsf-correction", "type": "correction", "title": "Correct the Mistakes",
+      "id": "b1rsf-correction", "type": "correction", "instructions": "Correct each reported sentence: backshift the verb (is → was, can → could, will → would), and check said/told and question word order.", "title": "Correct the Mistakes",
       "items": [
         { "id": "b1rsf7", "incorrect": "She said me she was cold.", "answer": ["She told me she was cold.", "She said to me she was cold."], "explanation": "\"Say\" needs \"to\" before a listener, or use \"tell\" instead, which never takes \"to.\"" },
         { "id": "b1rsf8", "incorrect": "He told he was leaving.", "answer": ["He said he was leaving.", "He told me he was leaving."], "explanation": "\"Tell\" always needs a listener object (told me/us/her); without one, use \"said.\"" },
-        { "id": "b1rsf9", "incorrect": "They said they will arrive today.", "answer": ["They said they would arrive that day."], "explanation": "\"Will\" backshifts to \"would,\" and \"today\" (from their original moment) becomes \"that day.\"" },
+        { "id": "b1rsf9", "incorrect": "They said they will arrive today.", "answer": ["They said they would arrive that day.", "They said they would arrive today."], "explanation": "\"Will\" backshifts to \"would,\" and \"today\" (from their original moment) becomes \"that day.\"" },
         { "id": "b1rsf10", "incorrect": "She said she is tired.", "answer": ["She said she was tired."], "explanation": "The present tense backshifts to the past after a past reporting verb." }
       ]
     },

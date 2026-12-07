@@ -52,7 +52,12 @@
           { "left": "How are you?", "right": "I'm fine, thank you." },
           { "left": "Nice to meet you!", "right": "Nice to meet you, too!" },
           { "left": "Good morning!", "right": "Good morning!" },
-          { "left": "Goodbye!", "right": "See you later!" }
+          { "left": "Goodbye!", "right": "See you later!" },
+          { "left": "Good afternoon!", "right": "Good afternoon!" },
+          { "left": "What's your name?", "right": "My name is Leo." },
+          { "left": "Excuse me.", "right": "Yes, how can I help?" },
+          { "left": "Thank you very much.", "right": "You're welcome." },
+          { "left": "Have a nice day!", "right": "Thanks, you too!" }
         ], "explanation": "Each greeting has a natural, standard reply in English." }
       ]
     },

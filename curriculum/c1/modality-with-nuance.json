@@ -93,7 +93,8 @@
           "prompt": "You ___ (buy) so much food; half of it will go to waste.",
           "answers": [
             [
-              "needn't have bought"
+              "needn't have bought",
+              "shouldn't have bought"
             ]
           ],
           "explanation": "Buying too much turned out to be unnecessary — “needn't have.”"
@@ -103,7 +104,8 @@
           "prompt": "She ___ (see) the email; she never checks that inbox.",
           "answers": [
             [
-              "can't have seen"
+              "can't have seen",
+              "couldn't have seen"
             ]
           ],
           "explanation": "She never checks that inbox — confident denial needs “can't have.”"
@@ -153,7 +155,9 @@
           "prompt": "We ___ (misunderstand) the instructions; that would explain the confusion.",
           "answers": [
             [
-              "might have misunderstood"
+              "might have misunderstood",
+              "may have misunderstood",
+              "could have misunderstood"
             ]
           ],
           "explanation": "This is only a possibility, not a certainty — “might have.”"
@@ -163,7 +167,8 @@
           "prompt": "She ___ (know) about the surprise party — she looked genuinely shocked.",
           "answers": [
             [
-              "can't have known"
+              "can't have known",
+              "couldn't have known"
             ]
           ],
           "explanation": "Her genuine shock is evidence against knowing — “can't have.”"
@@ -198,7 +203,9 @@
           "id": "modality-with-nuance-b2",
           "prompt": "It's possible she missed the announcement. → She ___",
           "answer": [
-            "She might have missed the announcement."
+            "She might have missed the announcement.",
+            "She may have missed the announcement.",
+            "She could have missed the announcement."
           ],
           "explanation": "“It's possible” = uncertain speculation, so “might have.”"
         },
@@ -216,7 +223,9 @@
           "prompt": "I'm sure they didn't see the sign; it was hidden by a tree. → They ___",
           "answer": [
             "They can't have seen the sign; it was hidden by a tree.",
-            "They cannot have seen the sign; it was hidden by a tree."
+            "They cannot have seen the sign; it was hidden by a tree.",
+            "They couldn't have seen the sign; it was hidden by a tree.",
+            "They could not have seen the sign; it was hidden by a tree."
           ],
           "explanation": "“I'm sure they didn't” = confident denial, so “can't have.”"
         },
@@ -233,8 +242,6 @@
           "prompt": "It wasn't necessary for you to apologize. → You ___",
           "answer": [
             "You needn't have apologized.",
-            "You need not have apologized.",
-            "You needn't have apologized.",
             "You need not have apologized."
           ],
           "explanation": "“It wasn't necessary” = an unnecessary action, so “needn't have.”"
@@ -244,7 +251,9 @@
           "prompt": "I'm confident he was telling the truth. → He ___ (use \"can't have been lying\")",
           "answer": [
             "He can't have been lying.",
-            "He cannot have been lying."
+            "He cannot have been lying.",
+            "He couldn't have been lying.",
+            "He could not have been lying."
           ],
           "explanation": "“I'm confident” = confident denial of the opposite, so “can't have been.”"
         }
@@ -275,7 +284,10 @@
           "id": "modality-with-nuance-c3",
           "incorrect": "He can has forgotten the password.",
           "answer": [
-            "He can't have forgotten the password."
+            "He can't have forgotten the password.",
+            "He could have forgotten the password.",
+            "He might have forgotten the password.",
+            "He may have forgotten the password."
           ],
           "explanation": "After a modal, always use the bare form “have,” never “has.”"
         },
@@ -291,7 +303,8 @@
           "id": "modality-with-nuance-c5",
           "incorrect": "They needn't have to worry about the cost.",
           "answer": [
-            "They needn't have worried about the cost."
+            "They needn't have worried about the cost.",
+            "They needn't worry about the cost."
           ],
           "explanation": "“Needn't have” is followed directly by the past participle, not “to + verb.”"
         },

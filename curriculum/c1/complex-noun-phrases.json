@@ -169,7 +169,7 @@
       "id": "complex-noun-phrases-transform",
       "type": "typing",
       "title": "Rewrite / Transformation",
-      "instructions": "Rewrite / Transformation (turn the underlined verb/adjective into a noun — nominalization)",
+      "instructions": "Rewrite each sentence with a noun phrase (nominalization), starting with the words given.",
       "items": [
         {
           "id": "complex-noun-phrases-b1",
@@ -192,7 +192,8 @@
           "id": "complex-noun-phrases-b3",
           "prompt": "He was absent frequently, which concerned his teachers. (start with \"His frequent absence...\")",
           "answer": [
-            "His frequent absence concerned his teachers."
+            "His frequent absence concerned his teachers.",
+            "His frequent absences concerned his teachers."
           ],
           "explanation": "“Absent” (adjective) becomes the noun “absence,” following possessive + adjective order: his frequent absence."
         },
@@ -225,6 +226,7 @@
     {
       "id": "complex-noun-phrases-correction",
       "type": "correction",
+      "instructions": "Each sentence has one mistake in a participle or a noun form. Correct it, keeping the noun phrase compact (without who, which or that).",
       "title": "Error Correction",
       "items": [
         {

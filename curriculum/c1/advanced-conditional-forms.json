@@ -81,7 +81,7 @@
       "id": "advanced-conditional-forms-gapfill",
       "type": "fill-blank",
       "title": "Gap-fill",
-      "instructions": "Gap-fill",
+      "instructions": "Complete each sentence. A blank that opens the sentence with no verb given needs conditional inversion (Should, Had or Were), not \"if\".",
       "items": [
         {
           "id": "advanced-conditional-forms-a1",
@@ -145,7 +145,7 @@
         },
         {
           "id": "advanced-conditional-forms-a7",
-          "prompt": "But for the quick response of the paramedics, he ___ (not/survive).",
+          "prompt": "But for the quick response of the paramedics, he ___ (not/survive) last night's accident.",
           "answers": [
             [
               "wouldn't have survived"
@@ -281,7 +281,8 @@
           "id": "advanced-conditional-forms-c3",
           "incorrect": "If it weren't for your support, I would have gave up.",
           "answer": [
-            "If it weren't for your support, I would have given up."
+            "If it weren't for your support, I would have given up.",
+            "If it hadn't been for your support, I would have given up."
           ],
           "explanation": "“Give” is irregular — the third-conditional result needs the past participle “given,” not “gave.”"
         },
@@ -305,7 +306,8 @@
           "id": "advanced-conditional-forms-c6",
           "incorrect": "If I was you, I would have accepted the offer.",
           "answer": [
-            "If I were you, I would have accepted the offer."
+            "If I were you, I would have accepted the offer.",
+            "If I had been you, I would have accepted the offer."
           ],
           "explanation": "“Were,” not “was,” is standard for all subjects in this fixed hypothetical expression."
         }

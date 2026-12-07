@@ -100,13 +100,13 @@
         },
         {
           "id": "emphatic-and-stylistic-structures-a3",
-          "prompt": "It was ___ the noise, not the crowd, that bothered him most.",
+          "prompt": "It was the noise, not the crowd, ___ bothered him most.",
           "answers": [
             [
-              "the noise"
+              "that"
             ]
           ],
-          "explanation": "The emphasized element sits right after “It was,” before “that.”"
+          "explanation": "In an it-cleft, \"that\" follows the emphasized element: It was the noise... that bothered him."
         },
         {
           "id": "emphatic-and-stylistic-structures-a4",
@@ -164,7 +164,7 @@
       "id": "emphatic-and-stylistic-structures-transform",
       "type": "typing",
       "title": "Rewrite / Transformation",
-      "instructions": "Rewrite / Transformation (rewrite each sentence as a cleft sentence, emphasizing the underlined part)",
+      "instructions": "Rewrite each sentence as the kind of cleft sentence shown in parentheses.",
       "items": [
         {
           "id": "emphatic-and-stylistic-structures-b1",
@@ -210,7 +210,6 @@
           "id": "emphatic-and-stylistic-structures-b6",
           "prompt": "I called to apologize, not to argue. (it-cleft, emphasizing the reason)",
           "answer": [
-            "It was to apologize, not to argue, that I called.",
             "It was to apologize, not to argue, that I called."
           ],
           "explanation": "The it-cleft frame emphasizes the reason: “It was to apologize… that I called.”"
@@ -226,7 +225,8 @@
           "id": "emphatic-and-stylistic-structures-c1",
           "incorrect": "It was John that he lost the keys.",
           "answer": [
-            "It was John who lost the keys."
+            "It was John who lost the keys.",
+            "It was John that lost the keys."
           ],
           "explanation": "Use “who” (for a person) right after the emphasized element — don't add “that he.”"
         },
@@ -266,7 +266,8 @@
           "id": "emphatic-and-stylistic-structures-c6",
           "incorrect": "It was not the price the thing that bothered me.",
           "answer": [
-            "It was not the price but the way it was handled that bothered me."
+            "It was not the price that bothered me.",
+            "It wasn't the price that bothered me."
           ],
           "explanation": "A negative contrast (“not X but Y”) needs both halves stated, not a vague “the thing that.”"
         }

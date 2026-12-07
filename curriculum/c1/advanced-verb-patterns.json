@@ -163,7 +163,8 @@
           "prompt": "He pretended ___ (not/notice) the mistake in the report.",
           "answers": [
             [
-              "not to have noticed"
+              "not to have noticed",
+              "not to notice"
             ]
           ],
           "explanation": "“Pretend” + negative perfect infinitive reports a false claim about an earlier action."
@@ -198,7 +199,8 @@
           "id": "advanced-verb-patterns-b2",
           "prompt": "It's possible that he already left. He seems... → He seems ___",
           "answer": [
-            "He seems to have already left."
+            "He seems to have already left.",
+            "He seems to have left already."
           ],
           "explanation": "“Seem” + perfect infinitive expresses a present impression about something earlier."
         },
@@ -206,7 +208,11 @@
           "id": "advanced-verb-patterns-b3",
           "prompt": "She confessed that she had broken the vase. → She admitted ___",
           "answer": [
-            "She admitted having broken the vase. / She admitted to having broken the vase."
+            "She admitted having broken the vase.",
+            "She admitted to having broken the vase.",
+            "She admitted breaking the vase.",
+            "She admitted to breaking the vase.",
+            "She admitted that she had broken the vase."
           ],
           "explanation": "“Admit” + perfect gerund reports an earlier action; “having broken” and “to having broken” are both standard."
         },
@@ -230,7 +236,8 @@
           "id": "advanced-verb-patterns-b6",
           "prompt": "He paused his work in order to answer the phone. → He stopped ___",
           "answer": [
-            "He stopped to answer the phone."
+            "He stopped to answer the phone.",
+            "He stopped working to answer the phone."
           ],
           "explanation": "“Stop” + to-infinitive means pausing one activity to do another."
         }
@@ -251,11 +258,11 @@
         },
         {
           "id": "advanced-verb-patterns-c2",
-          "incorrect": "She stopped answering the door — I think she has moved away.",
+          "incorrect": "She stopped to answer the door — I think she has moved away.",
           "answer": [
             "She stopped answering the door — I think she has moved away."
           ],
-          "explanation": "This sentence is already correct as written — no error to fix; “stopped answering” (gerund) correctly describes a habit that ended."
+          "explanation": "\"Stop + -ing\" means a habit ended (she no longer answers). \"Stop + to-infinitive\" would mean she paused in order to answer, which doesn't fit \"she has moved away.\""
         },
         {
           "id": "advanced-verb-patterns-c3",
@@ -277,7 +284,10 @@
           "id": "advanced-verb-patterns-c5",
           "incorrect": "They admitted to lose the documents last year.",
           "answer": [
-            "They admitted to having lost the documents last year."
+            "They admitted to having lost the documents last year.",
+            "They admitted losing the documents last year.",
+            "They admitted to losing the documents last year.",
+            "They admitted having lost the documents last year."
           ],
           "explanation": "“Admit to” + perfect gerund is needed to show the losing happened before the admission."
         },
@@ -285,7 +295,8 @@
           "id": "advanced-verb-patterns-c6",
           "incorrect": "Try to turning the dial slowly.",
           "answer": [
-            "Try turning the dial slowly."
+            "Try turning the dial slowly.",
+            "Try to turn the dial slowly."
           ],
           "explanation": "“Try” + gerund (experimenting with a method) never takes “to” before the -ing form."
         }

@@ -83,7 +83,8 @@
           "prompt": "He ___ (leave) the room when the lights suddenly went out.",
           "answers": [
             [
-              "was about to leave"
+              "was about to leave",
+              "was going to leave"
             ]
           ],
           "explanation": "“Was about to” + bare infinitive shows something on the brink of happening, interrupted here by the lights going out."
@@ -93,7 +94,9 @@
           "prompt": "She had no idea that this trip ___ (change) her outlook on life.",
           "answers": [
             [
-              "would change"
+              "would change",
+              "was going to change",
+              "was to change"
             ]
           ],
           "explanation": "Future-in-the-past “would” reports what was still to come, viewed from her past perspective."
@@ -103,7 +106,8 @@
           "prompt": "We ___ (visit) the museum, but it was closed for renovation.",
           "answers": [
             [
-              "were going to visit"
+              "were going to visit",
+              "were to visit"
             ]
           ],
           "explanation": "“Were going to” signals a plan that didn't happen (the museum was closed)."
@@ -113,7 +117,8 @@
           "prompt": "The young painter, still unknown at the time, ___ (become) world-famous within a decade.",
           "answers": [
             [
-              "would become"
+              "would become",
+              "was to become"
             ]
           ],
           "explanation": "“Would” (future-in-the-past) narrates an inevitable future event, without any sense of failure."
@@ -123,7 +128,8 @@
           "prompt": "I ___ (call) you, but my phone died before I could.",
           "answers": [
             [
-              "was going to call"
+              "was going to call",
+              "was about to call"
             ]
           ],
           "explanation": "“Was going to” signals an unfulfilled plan — the phone died first."
@@ -143,7 +149,8 @@
           "prompt": "Just as she ___ (open) the letter, the phone rang.",
           "answers": [
             [
-              "was about to open"
+              "was about to open",
+              "was going to open"
             ]
           ],
           "explanation": "“Was about to” + bare infinitive marks the interrupted moment, right as the phone rang."
@@ -153,7 +160,8 @@
           "prompt": "They ___ (get married) that summer, but the wedding was postponed.",
           "answers": [
             [
-              "were going to get married"
+              "were going to get married",
+              "were to get married"
             ]
           ],
           "explanation": "“Were going to” signals a plan that changed — the wedding was postponed."
@@ -164,7 +172,7 @@
       "id": "future-forms-with-nuance-transform",
       "type": "typing",
       "title": "Rewrite / Transformation",
-      "instructions": "Rewrite / Transformation (rewrite the underlined idea using future-in-the-past)",
+      "instructions": "Rewrite each sentence using the future-in-the-past form given in parentheses.",
       "items": [
         {
           "id": "future-forms-with-nuance-b1",
@@ -233,7 +241,8 @@
           "id": "future-forms-with-nuance-c2",
           "incorrect": "He didn't realize that this mistake will cost him his job.",
           "answer": [
-            "He didn't realize that this mistake would cost him his job."
+            "He didn't realize that this mistake would cost him his job.",
+            "He didn't realize that this mistake was going to cost him his job."
           ],
           "explanation": "Inside a past narrative, future-in-the-past needs “would,” not “will.”"
         },

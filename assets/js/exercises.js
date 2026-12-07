@@ -44,6 +44,10 @@
  * fill-blank items render a <select> dropdown per blank when "options" is
  * given (see renderFillBlank below for the exact shape), and fall back to
  * a free-text <input> for any blank without options.
+ *
+ * ordering items grade against "words"; an optional "accept" list holds
+ * other orders of the same chips that are equally correct, so a movable
+ * adverb ("I see him often" / "I often see him") is not marked wrong.
  */
 (function () {
   "use strict";
@@ -1302,7 +1306,14 @@
         var userOrder = built.map(function (c) { return c.word; });
         var attempted = userOrder.length > 0;
         var allPlaced = userOrder.length === words.length;
-        var correct = allPlaced && userOrder.every(function (w, i) { return w === words[i]; });
+        // "accept" lists other orders of the same words that are just as
+        // correct ("I often see him" beside "I see him often"). Feedback still
+        // shows "words", the order the lesson teaches.
+        var orders = [words].concat(Array.isArray(item.accept) ? item.accept : []);
+        var correct = allPlaced && orders.some(function (order) {
+          return order.length === userOrder.length &&
+            userOrder.every(function (w, i) { return w === order[i]; });
+        });
         buildArea.querySelectorAll(".word-chip").forEach(function (b) { b.disabled = true; });
         pool.querySelectorAll(".word-chip").forEach(function (b) { b.disabled = true; });
         resetBtn.disabled = true;

@@ -560,6 +560,14 @@ def check_exercise_block(where, block, seen_ids):
         elif etype == "ordering":
             if not isinstance(item.get("words"), list) or len(item["words"]) < 2:
                 errors.append(f"{where} {iid}: ordering needs a 'words' list")
+            else:
+                # "accept": other correct orders. Each must use exactly the
+                # chips the student is given, or it can never be built.
+                for alt in item.get("accept", []) or []:
+                    if not isinstance(alt, list) or sorted(alt) != sorted(item["words"]):
+                        errors.append(f"{where} {iid}: 'accept' order {alt!r} is not a reordering of 'words'")
+                    elif alt == item["words"]:
+                        errors.append(f"{where} {iid}: 'accept' repeats 'words'")
         elif etype == "matching":
             pairs = item.get("pairs")
             if not isinstance(pairs, list) or not pairs:

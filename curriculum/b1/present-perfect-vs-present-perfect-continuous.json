@@ -54,7 +54,7 @@
       "id": "b1ppvppc-mc", "type": "multiple-choice", "title": "Choose the Correct Form",
       "items": [
         { "id": "b1ppvppc5", "prompt": "How many cups of coffee ___ today?", "options": ["have you drunk", "have you been drinking", "do you drink"], "answerIndex": 0, "explanation": "\"How many\" asks for a countable result — present perfect simple." },
-        { "id": "b1ppvppc6", "prompt": "Your eyes are red — ___?", "options": ["have you cried", "have you been crying", "did you cry"], "answerIndex": 1, "explanation": "A visible result of a recent, ongoing-feeling activity — present perfect continuous." }
+        { "id": "b1ppvppc6", "prompt": "Your eyes are red — ___?", "options": ["have you cried", "have you been crying", "have you been cry"], "answerIndex": 1, "explanation": "A visible result of a recent, ongoing-feeling activity — present perfect continuous." }
       ]
     },
     {

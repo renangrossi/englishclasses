@@ -47,7 +47,7 @@
   "exercises": [
     {
       "id": "b2utww-gapfill", "type": "fill-blank", "title": "Fill in the Blanks",
-      "instructions": "Complete each sentence with the correct form: used to, didn't use to, is/are used to, or isn't/aren't used to.",
+      "instructions": "Complete each sentence with the correct form of used to or be used to, or with when or while.",
       "items": [
         { "id": "b2utww1", "prompt": "When I was young, I ___ (play) outside every day.", "answers": [["used to play"]], "explanation": "A finished past habit — \"used to\" + infinitive." },
         { "id": "b2utww2", "prompt": "Maria ___ (not/live) alone, so she sometimes feels lonely now.", "answers": [["didn't use to live"]], "explanation": "Negative past habit — \"didn't use to\" + infinitive." },
@@ -59,13 +59,13 @@
       "id": "b2utww-mc", "type": "multiple-choice", "title": "Choose the Correct Answer",
       "items": [
         { "id": "b2utww5", "prompt": "___ I arrived home, it started to rain.", "options": ["When", "While", "Used to"], "answerIndex": 0, "explanation": "A short, sudden interrupting action — \"when.\"" },
-        { "id": "b2utww6", "prompt": "I was cooking ___ my wife was watching TV.", "options": ["when", "while", "used to"], "answerIndex": 1, "explanation": "Two longer background actions happening together — \"while.\"" }
+        { "id": "b2utww6", "prompt": "I was cooking ___ my wife was watching TV.", "options": ["during", "while", "used to"], "answerIndex": 1, "explanation": "Two longer actions happening at the same time — \"while.\" (\"During\" goes before a noun, not a clause.)" }
       ]
     },
     {
       "id": "b2utww-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
-        { "id": "b2utww7", "incorrect": "He is used to drive on the left.", "answer": ["He is used to driving on the left."], "explanation": "\"Be used to\" needs the -ing form, not the infinitive." },
+        { "id": "b2utww7", "incorrect": "He is used to drive on the left.", "answer": ["He is used to driving on the left.", "He used to drive on the left."], "explanation": "\"Be used to\" needs the -ing form, not the infinitive. (If you mean a past habit, drop \"is/are\": He used to drive on the left.)" },
         { "id": "b2utww8", "incorrect": "I use to play the piano as a child.", "answer": ["I used to play the piano as a child."], "explanation": "The affirmative form is \"used to,\" not \"use to.\"" }
       ]
     }

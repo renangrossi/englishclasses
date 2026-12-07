@@ -55,14 +55,14 @@
       "id": "a2qt-mc", "type": "multiple-choice", "title": "Choose the Correct Tag",
       "items": [
         { "id": "a2qt5", "prompt": "\"I'm late, ___?\"", "options": ["amn't I", "aren't I", "am I not going"], "answerIndex": 1, "explanation": "The special tag for \"I am\" is \"aren't I?\"" },
-        { "id": "a2qt6", "prompt": "\"We can start now, ___?\"", "options": ["can't we", "can we", "don't we"], "answerIndex": 0, "explanation": "Positive statement with \"can\" → negative tag \"can't we.\"" }
+        { "id": "a2qt6", "prompt": "\"We can start now, ___?\"", "options": ["can't we", "isn't it", "don't we"], "answerIndex": 0, "explanation": "Positive statement with \"can\" → negative tag \"can't we.\"" }
       ]
     },
     {
       "id": "a2qt-correction", "type": "correction", "title": "Correct the Mistakes",
       "items": [
         { "id": "a2qt7", "incorrect": "You don't like it, don't you?", "answer": ["You don't like it, do you?"], "explanation": "A negative statement needs a positive tag." },
-        { "id": "a2qt8", "incorrect": "He is your brother, is he?", "answer": ["He is your brother, isn't he?"], "explanation": "A positive statement needs a negative tag." }
+        { "id": "a2qt8", "incorrect": "He is your brother, isn't it?", "answer": ["He is your brother, isn't he?"], "explanation": "The tag repeats the subject as a pronoun: he → isn't he?" }
       ]
     }
   ],

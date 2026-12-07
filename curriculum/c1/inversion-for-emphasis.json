@@ -69,7 +69,9 @@
           "prompt": "Never ___ (I / see) such a beautiful sunset.",
           "answers": [
             [
-              "have I seen"
+              "have I seen",
+              "had I seen",
+              "did I see"
             ]
           ],
           "explanation": "“Never” fronts the sentence, inverting to auxiliary + subject: have I seen."
@@ -79,7 +81,8 @@
           "prompt": "Rarely ___ (she / complain) about her workload.",
           "answers": [
             [
-              "does she complain"
+              "does she complain",
+              "did she complain"
             ]
           ],
           "explanation": "No auxiliary in the original, so add “does” to invert after “Rarely.”"
@@ -140,7 +143,8 @@
           "prompt": "Seldom ___ (they / agree) on anything.",
           "answers": [
             [
-              "do they agree"
+              "do they agree",
+              "did they agree"
             ]
           ],
           "explanation": "No auxiliary in the original, so add “do” to invert after “Seldom.”"
@@ -209,7 +213,6 @@
           "id": "inversion-for-emphasis-b5",
           "prompt": "They realized their error only after the client complained. → Only after ___",
           "answer": [
-            "Only after the client complained did they realize their error.",
             "Only after the client complained did they realize their error."
           ],
           "explanation": "“Only after” fronts the sentence, inverting to “did they realize.”"

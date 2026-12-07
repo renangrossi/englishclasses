@@ -133,7 +133,8 @@
           "prompt": "It ___ (report / that) the CEO resigned suddenly.",
           "answers": [
             [
-              "is reported that"
+              "is reported that",
+              "was reported that"
             ]
           ],
           "explanation": "The impersonal “It + is + reporting verb + that” pattern reports a claim without naming the source."
@@ -223,6 +224,7 @@
           "id": "advanced-passive-structures-b5",
           "prompt": "Journalists reported that the minister had lied. → The minister ___",
           "answer": [
+            "The minister was reported to have lied.",
             "The minister is reported to have lied."
           ],
           "explanation": "“Report” + an earlier action needs “reported to have lied.”"

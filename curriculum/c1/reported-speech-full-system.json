@@ -93,7 +93,8 @@
           "prompt": "\"I didn't break the window,\" he said. → He denied ___ (break) the window.",
           "answers": [
             [
-              "breaking"
+              "breaking",
+              "having broken"
             ]
           ],
           "explanation": "“Deny” is always followed by a gerund."
@@ -113,7 +114,8 @@
           "prompt": "\"Let's take a break,\" the teacher said. → The teacher suggested that they ___ (take) a break.",
           "answers": [
             [
-              "take"
+              "take",
+              "should take"
             ]
           ],
           "explanation": "“Suggest that” + subject + bare infinitive (subjunctive) — no “-s” even after “they.”"
@@ -123,14 +125,15 @@
           "prompt": "\"I'm sorry I forgot your birthday,\" he said. → He apologized ___ (forget) her birthday.",
           "answers": [
             [
-              "for forgetting"
+              "for forgetting",
+              "for having forgotten"
             ]
           ],
           "explanation": "“Apologize for” + gerund reports the reason for the apology."
         },
         {
           "id": "reported-speech-full-system-a6",
-          "prompt": "\"You must see this movie,\" she said. → She insisted ___ (see) the movie.",
+          "prompt": "\"I really must see this movie,\" she said. → She insisted ___ (see) the movie.",
           "answers": [
             [
               "on seeing"
@@ -153,7 +156,8 @@
           "prompt": "\"It was you who took my pen,\" she said to him. → She accused him ___ (take) her pen.",
           "answers": [
             [
-              "of taking"
+              "of taking",
+              "of having taken"
             ]
           ],
           "explanation": "“Accuse” + object + “of” + gerund reports the accusation."
@@ -186,7 +190,9 @@
           "id": "reported-speech-full-system-b3",
           "prompt": "\"It wasn't me who broke it,\" he said. → He denied ___",
           "answer": [
-            "He denied breaking it."
+            "He denied breaking it.",
+            "He denied having broken it.",
+            "He denied that he had broken it."
           ],
           "explanation": "“Deny” + gerund reports the denial."
         },
@@ -202,7 +208,11 @@
           "id": "reported-speech-full-system-b5",
           "prompt": "\"Let's reschedule the meeting,\" said the director. → The director suggested ___",
           "answer": [
-            "The director suggested rescheduling the meeting. / ...that they reschedule the meeting."
+            "The director suggested rescheduling the meeting.",
+            "The director suggested that they reschedule the meeting.",
+            "The director suggested that we reschedule the meeting.",
+            "The director suggested they reschedule the meeting.",
+            "The director suggested we reschedule the meeting."
           ],
           "explanation": "“Suggest” + gerund (or “that” + subjunctive) reports the proposal — both patterns work."
         },
@@ -210,8 +220,11 @@
           "id": "reported-speech-full-system-b6",
           "prompt": "\"I'm so sorry for shouting at you,\" she said. → She apologized ___",
           "answer": [
-            "She apologized for shouting at me/him/her.",
-            "She apologized for shouting at me/him/her."
+            "She apologized for shouting at me.",
+            "She apologized for shouting at him.",
+            "She apologized for shouting at her.",
+            "She apologized for shouting at us.",
+            "She apologized for shouting at them."
           ],
           "explanation": "“Apologize for” + gerund reports the reason for the apology."
         }
@@ -227,7 +240,8 @@
           "incorrect": "He suggested her to call the office first.",
           "answer": [
             "He suggested that she call the office first.",
-            "He suggested calling the office first."
+            "He suggested calling the office first.",
+            "He suggested that she should call the office first."
           ],
           "explanation": "“Suggest” never takes object + to-infinitive — use “suggest that” or “suggest + gerund.”"
         },
@@ -252,7 +266,10 @@
           "id": "reported-speech-full-system-c4",
           "incorrect": "He told that he was busy.",
           "answer": [
-            "He said that he was busy. (or: He told us that he was busy.)"
+            "He said that he was busy.",
+            "He told us that he was busy.",
+            "He told me that he was busy.",
+            "He told them that he was busy."
           ],
           "explanation": "“Tell” always needs a listener object (told him/us); without one, use “said.”"
         },
@@ -260,17 +277,22 @@
           "id": "reported-speech-full-system-c5",
           "incorrect": "The nurse recommended he takes more rest.",
           "answer": [
-            "The nurse recommended that he take more rest."
+            "The nurse recommended that he take more rest.",
+            "The nurse recommended he take more rest.",
+            "The nurse recommended that he should take more rest."
           ],
           "explanation": "“Recommend that” + subject + bare infinitive (subjunctive) — no “-s” even after “he.”"
         },
         {
           "id": "reported-speech-full-system-c6",
-          "incorrect": "She said that the meeting starts at nine every Monday, so I added it to my calendar.",
+          "incorrect": "She said me that the meeting starts at nine every Monday, so I added it to my calendar.",
           "answer": [
-            "She said that the meeting starts at nine every Monday, so I added it to my calendar."
+            "She told me that the meeting starts at nine every Monday, so I added it to my calendar.",
+            "She said that the meeting starts at nine every Monday, so I added it to my calendar.",
+            "She told me that the meeting started at nine every Monday, so I added it to my calendar.",
+            "She said that the meeting started at nine every Monday, so I added it to my calendar."
           ],
-          "explanation": "This sentence is already correct — “starts” stays in the present because it reports a scheduled/timetabled fact, even though the reporting verb (“said”) is past."
+          "explanation": "\"Say\" takes no personal object: say (that)... or tell me (that).... \"Starts\" can stay in the present because the meeting still happens every Monday."
         }
       ]
     },

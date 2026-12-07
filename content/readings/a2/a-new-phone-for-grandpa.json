@@ -1,0 +1,383 @@
+{
+  "id": "a2-reading-a-new-phone-for-grandpa",
+  "level": "A2",
+  "slug": "a-new-phone-for-grandpa",
+  "topic": "tech",
+  "title": "A New Phone for Grandpa",
+  "subtitle": "Three phones, three prices and one question the salesman did not expect.",
+  "description": "An A2 reading and listening text about a grandfather choosing a new phone: a cheap one, a middle one and the most expensive one in the store, and why he takes the one in the middle. Comparatives, superlatives and as … as, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "female",
+  "grammar": [
+    "past-simple",
+    "past-continuous",
+    "comparatives",
+    "present-simple"
+  ],
+  "passage": [
+    "Last Saturday, my grandpa's old phone stopped working. It was nine years old, and he loved it. “It was small, it was strong, and it never asked me for a password,” he said.",
+    "So we went to a phone store at the mall. A young salesman showed us three phones.",
+    "The first phone was the cheapest: 150 dollars. It was small and light, but the screen was tiny, and the letters were too small for Grandpa's eyes.",
+    "The second phone cost 400 dollars. It was bigger and heavier than the first one, but the screen was much clearer, and the letters were larger. The salesman showed us a simple mode with only six big buttons: Phone, Messages, Camera, Photos, Video Call and Help.",
+    "The third phone was the most expensive: 1,100 dollars. “This is our best phone,” the salesman said. “It's faster than the other two, it's thinner, and it has the best camera in the store.” He talked for ten minutes about all its features.",
+    "Grandpa listened politely. Then he asked, “Is it faster at calling my granddaughter?” The salesman laughed. “No, sir. A call is a call.”",
+    "Grandpa thought about it. “I'm 78 years old,” he said. “I don't need the fastest phone in the world. I'm not in a hurry.”",
+    "He chose the second phone. “It isn't the cheapest, and it isn't the best,” he said, “but it's the easiest to use, and the camera is good enough for photos of my grandchildren.”",
+    "That evening, he called me on video for the first time in his life. The picture was a little dark, and he was holding the phone too close to his face, but he was smiling. For me, that was better than any camera."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 2,
+      "alt": "Four smartphones lying face down on a dark blue cloth: a black one, a light blue one, a dark gray one and another black one",
+      "source": "commons:File:Various Smartphones 2020 (Backs).jpg",
+      "caption": "Four phones from four different years. From the back, they all look good — but Grandpa wanted the one that was easiest to use.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "password",
+      "definition": "a secret word that you need to open a phone or an account"
+    },
+    {
+      "term": "mall",
+      "definition": "a big building with many stores inside"
+    },
+    {
+      "term": "salesman",
+      "definition": "a man whose job is to sell things"
+    },
+    {
+      "term": "screen",
+      "definition": "the flat part of a phone, computer or TV where you see pictures and words"
+    },
+    {
+      "term": "light",
+      "definition": "not heavy — careful: light is also the opposite of dark"
+    },
+    {
+      "term": "tiny",
+      "definition": "very, very small"
+    },
+    {
+      "term": "feature",
+      "definition": "something that a machine can do; one part of what it offers",
+      "match": "features"
+    },
+    {
+      "term": "politely",
+      "definition": "in a nice way that shows respect"
+    },
+    {
+      "term": "in a hurry",
+      "definition": "needing to do things fast"
+    },
+    {
+      "term": "good enough",
+      "definition": "not perfect, but as good as you need"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-phone-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "gp1",
+          "prompt": "Why did Grandpa need a new phone?",
+          "options": [
+            "His old phone stopped working",
+            "He wanted a better camera",
+            "His granddaughter gave him money"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Last Saturday, my grandpa's old phone stopped working.”"
+        },
+        {
+          "id": "gp2",
+          "prompt": "What was the problem with the first phone?",
+          "options": [
+            "It was too expensive",
+            "The letters were too small for Grandpa's eyes",
+            "It was too heavy"
+          ],
+          "answerIndex": 1,
+          "explanation": "“The screen was tiny, and the letters were too small for Grandpa's eyes.”"
+        },
+        {
+          "id": "gp3",
+          "prompt": "What was special about the second phone?",
+          "options": [
+            "It had a simple mode with six big buttons",
+            "It was the thinnest phone in the store",
+            "It was free"
+          ],
+          "answerIndex": 0,
+          "explanation": "“A simple mode with only six big buttons.”"
+        },
+        {
+          "id": "gp4",
+          "prompt": "Which phone had the best camera in the store?",
+          "options": [
+            "The first one",
+            "The second one",
+            "The third one"
+          ],
+          "answerIndex": 2,
+          "explanation": "The salesman said the third phone “has the best camera in the store.”"
+        },
+        {
+          "id": "gp5",
+          "prompt": "What did Grandpa ask the salesman?",
+          "options": [
+            "If the expensive phone was faster at calling his granddaughter",
+            "If he could pay later",
+            "If the phone needed a password"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Is it faster at calling my granddaughter?”"
+        },
+        {
+          "id": "gp6",
+          "prompt": "Why did Grandpa choose the second phone?",
+          "options": [
+            "It was the cheapest",
+            "It was the easiest to use",
+            "The salesman liked it best"
+          ],
+          "answerIndex": 1,
+          "explanation": "“It's the easiest to use, and the camera is good enough.”"
+        },
+        {
+          "id": "gp7",
+          "prompt": "How did the narrator feel about Grandpa's first video call?",
+          "options": [
+            "Sad, because the picture was dark",
+            "Happy, because Grandpa was smiling",
+            "Angry, because he held the phone too close"
+          ],
+          "answerIndex": 1,
+          "explanation": "“He was smiling. For me, that was better than any camera.”"
+        }
+      ]
+    },
+    {
+      "id": "a2-phone-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "gt1",
+          "statement": "Grandpa's old phone was nine years old.",
+          "answer": true,
+          "explanation": "True — “It was nine years old, and he loved it.”"
+        },
+        {
+          "id": "gt2",
+          "statement": "The first phone was heavier than the second phone.",
+          "answer": false,
+          "explanation": "False — the second phone was bigger and heavier than the first one."
+        },
+        {
+          "id": "gt3",
+          "statement": "The most expensive phone cost 1,100 dollars.",
+          "answer": true,
+          "explanation": "True — “The third phone was the most expensive: 1,100 dollars.”"
+        },
+        {
+          "id": "gt4",
+          "statement": "The salesman said the expensive phone made calls faster.",
+          "answer": false,
+          "explanation": "False — “No, sir. A call is a call.”"
+        },
+        {
+          "id": "gt5",
+          "statement": "Grandpa bought the cheapest phone.",
+          "answer": false,
+          "explanation": "False — he bought the second phone, for 400 dollars."
+        },
+        {
+          "id": "gt6",
+          "statement": "The picture in Grandpa's first video call was perfect.",
+          "answer": false,
+          "explanation": "False — it was a little dark, and he held the phone too close to his face."
+        }
+      ]
+    },
+    {
+      "id": "a2-phone-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "gv1",
+          "prompt": "A secret word that you need to open your phone is a ___.",
+          "options": [
+            "screen",
+            "password",
+            "feature"
+          ],
+          "answerIndex": 1,
+          "explanation": "The old phone “never asked me for a password.”"
+        },
+        {
+          "id": "gv2",
+          "prompt": "A big building with many stores inside is a ___.",
+          "options": [
+            "mall",
+            "salesman",
+            "camera"
+          ],
+          "answerIndex": 0,
+          "explanation": "They went to a phone store at the mall."
+        },
+        {
+          "id": "gv3",
+          "prompt": "Very, very small is ___.",
+          "options": [
+            "light",
+            "polite",
+            "tiny"
+          ],
+          "answerIndex": 2,
+          "explanation": "The screen on the first phone was tiny."
+        },
+        {
+          "id": "gv4",
+          "prompt": "When you need to do things fast, you are ___.",
+          "options": [
+            "in a hurry",
+            "good enough",
+            "light"
+          ],
+          "answerIndex": 0,
+          "explanation": "“I'm not in a hurry,” Grandpa says."
+        },
+        {
+          "id": "gv5",
+          "prompt": "The things a machine can do are its ___.",
+          "options": [
+            "passwords",
+            "features",
+            "screens"
+          ],
+          "answerIndex": 1,
+          "explanation": "The salesman talked for ten minutes about all its features."
+        },
+        {
+          "id": "gv6",
+          "prompt": "Not perfect, but as good as you need, is ___.",
+          "options": [
+            "the best",
+            "good enough",
+            "tiny"
+          ],
+          "answerIndex": 1,
+          "explanation": "The camera is “good enough for photos of my grandchildren.”"
+        }
+      ]
+    },
+    {
+      "id": "a2-phone-compare",
+      "type": "fill-blank",
+      "title": "Comparing the Phones",
+      "instructions": "Choose the right form of the adjective.",
+      "items": [
+        {
+          "id": "gc1",
+          "prompt": "The first phone was ___ of the three: 150 dollars.",
+          "answers": [
+            "the cheapest"
+          ],
+          "options": [
+            "cheaper",
+            "the cheapest",
+            "the most cheap"
+          ],
+          "explanation": "Three phones and one at the top: a superlative. Cheap is short, so the cheapest."
+        },
+        {
+          "id": "gc2",
+          "prompt": "The second phone was ___ than the first one.",
+          "answers": [
+            "heavier"
+          ],
+          "options": [
+            "heavier",
+            "more heavy",
+            "the heaviest"
+          ],
+          "explanation": "Two things and than: a comparative. Heavy → heavier (y → ier)."
+        },
+        {
+          "id": "gc3",
+          "prompt": "The third phone was ___ phone in the store.",
+          "answers": [
+            "the most expensive"
+          ],
+          "options": [
+            "more expensive",
+            "the most expensive",
+            "the expensivest"
+          ],
+          "explanation": "Expensive is a long word, so the most expensive."
+        },
+        {
+          "id": "gc4",
+          "prompt": "The letters on the second phone were ___ than on the first.",
+          "answers": [
+            "larger"
+          ],
+          "options": [
+            "larger",
+            "more large",
+            "largest"
+          ],
+          "explanation": "Large → larger."
+        },
+        {
+          "id": "gc5",
+          "prompt": "“I don't need ___ phone in the world.”",
+          "answers": [
+            "the fastest"
+          ],
+          "options": [
+            "faster",
+            "the most fast",
+            "the fastest"
+          ],
+          "explanation": "In the world tells you it is a superlative: fast → the fastest."
+        },
+        {
+          "id": "gc6",
+          "prompt": "The first phone was not as ___ as the second one.",
+          "answers": [
+            "good"
+          ],
+          "options": [
+            "good",
+            "better",
+            "best"
+          ],
+          "explanation": "As … as takes the normal adjective: as good as."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "What phone do you have? What do you like about it, and what don't you like?",
+    "Is the newest phone always the best phone? Why or why not?",
+    "Do older people in your family use smartphones? What is easy or difficult for them?",
+    "Grandpa says, “I'm not in a hurry.” Are you usually in a hurry? When?",
+    "Write about 80 words comparing two things you can buy: two phones, two cars or two restaurants. Use at least three comparatives or superlatives."
+  ],
+  "audio": {
+    "duration_label": "2:03"
+  }
+}

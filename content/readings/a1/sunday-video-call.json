@@ -1,0 +1,332 @@
+{
+  "id": "a1-reading-sunday-video-call",
+  "level": "A1",
+  "slug": "sunday-video-call",
+  "topic": "everyday",
+  "title": "The Sunday Video Call",
+  "subtitle": "Every Sunday at six, the family calls Grandma in Brazil. First they see her ear.",
+  "description": "An A1 reading and listening text about a family in Boston on a video call with their grandmother in Recife: an ear, a nose, a parrot and some snow. The present continuous for what is happening now, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "female",
+  "grammar": [
+    "present-continuous",
+    "present-simple"
+  ],
+  "passage": [
+    "Every Sunday at six o'clock, my family calls my grandmother on video. We live in Boston. My grandmother lives in Recife, in Brazil. Here it is six o'clock in the evening, and in Recife it is eight.",
+    "My dad is holding the tablet. My mom and I are sitting next to him on the sofa. My little brother, Theo, is standing behind the sofa. He is very excited.",
+    "Grandma answers, but we do not see her face. We see her ear! She is holding the phone next to her head, like a normal phone call.",
+    "“Grandma, look at the screen!” Theo says. Now we see her nose. Then her eye. Then the ceiling.",
+    "Then she holds the phone in front of her face, and there she is. She is wearing her blue dress, and she is smiling. Her parrot, Chico, is sitting on the back of her chair.",
+    "We talk about everything: school, her garden, Theo's soccer team, the weather. In Recife it is hot and sunny. Here it is snowing.",
+    "“Show me the snow!” Grandma says. My dad walks to the window with the tablet. Grandma looks at the snow for a long time. “It is beautiful,” she says. “But I like my sun.”",
+    "After an hour, we say goodbye. Theo blows kisses at the screen. A video call is not a hug, but every Sunday it is the best hour of the week."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 4,
+      "alt": "A painting of a warm kitchen: a girl and a little boy read a book together by the fire, while a young woman washes clothes in a big clay pot",
+      "source": "eugenio-eduardo-zampighi-the-happy-family-1859-1944.jpeg",
+      "caption": "*The Happy Family* — Eugenio Zampighi. A family at home, many years before video calls. Today, families often live far apart, so they meet on a screen.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "to hold",
+      "definition": "to have something in your hand or hands",
+      "match": "holding"
+    },
+    {
+      "term": "tablet",
+      "definition": "a small flat computer with a big screen"
+    },
+    {
+      "term": "ear",
+      "definition": "the part of your head that you hear with"
+    },
+    {
+      "term": "ceiling",
+      "definition": "the top part of a room, above your head"
+    },
+    {
+      "term": "to smile",
+      "definition": "to make a happy face",
+      "match": "smiling"
+    },
+    {
+      "term": "parrot",
+      "definition": "a colorful bird that copies the words people say"
+    },
+    {
+      "term": "to blow a kiss",
+      "definition": "to kiss your hand and send the kiss to someone far away",
+      "match": "blows kisses"
+    },
+    {
+      "term": "hug",
+      "definition": "the act of putting your arms around someone you love"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-call-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "sc1",
+          "prompt": "Where does the grandmother live?",
+          "options": [
+            "In Boston",
+            "In Recife, in Brazil",
+            "In the same house"
+          ],
+          "answerIndex": 1,
+          "explanation": "“My grandmother lives in Recife, in Brazil.”"
+        },
+        {
+          "id": "sc2",
+          "prompt": "What time is it in Recife during the call?",
+          "options": [
+            "Six o'clock",
+            "Seven o'clock",
+            "Eight o'clock"
+          ],
+          "answerIndex": 2,
+          "explanation": "“Here it is six o'clock in the evening, and in Recife it is eight.”"
+        },
+        {
+          "id": "sc3",
+          "prompt": "Why does the family see Grandma's ear?",
+          "options": [
+            "She is holding the phone next to her head",
+            "The screen is broken",
+            "She is wearing a hat"
+          ],
+          "answerIndex": 0,
+          "explanation": "She holds the phone “like a normal phone call”."
+        },
+        {
+          "id": "sc4",
+          "prompt": "Who is Chico?",
+          "options": [
+            "Theo's friend",
+            "Grandma's parrot",
+            "The family cat"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Her parrot, Chico, is sitting on the back of her chair.”"
+        },
+        {
+          "id": "sc5",
+          "prompt": "What is the weather like in Boston?",
+          "options": [
+            "Hot and sunny",
+            "It is snowing",
+            "It is raining"
+          ],
+          "answerIndex": 1,
+          "explanation": "“In Recife it is hot and sunny. Here it is snowing.”"
+        },
+        {
+          "id": "sc6",
+          "prompt": "What does Theo do at the end?",
+          "options": [
+            "He turns off the tablet",
+            "He goes to bed",
+            "He blows kisses at the screen"
+          ],
+          "answerIndex": 2,
+          "explanation": "“Theo blows kisses at the screen.”"
+        }
+      ]
+    },
+    {
+      "id": "a1-call-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "st1",
+          "statement": "The family calls Grandma every Sunday.",
+          "answer": true,
+          "explanation": "True — “Every Sunday at six o'clock, my family calls my grandmother on video.”"
+        },
+        {
+          "id": "st2",
+          "statement": "Mom is holding the tablet.",
+          "answer": false,
+          "explanation": "False — “My dad is holding the tablet.”"
+        },
+        {
+          "id": "st3",
+          "statement": "At first, the family sees Grandma's face.",
+          "answer": false,
+          "explanation": "False — first they see her ear, then her nose, her eye and the ceiling."
+        },
+        {
+          "id": "st4",
+          "statement": "Grandma is wearing a blue dress.",
+          "answer": true,
+          "explanation": "True — “She is wearing her blue dress.”"
+        },
+        {
+          "id": "st5",
+          "statement": "The call is about ten minutes long.",
+          "answer": false,
+          "explanation": "False — “After an hour, we say goodbye.”"
+        }
+      ]
+    },
+    {
+      "id": "a1-call-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "sv1",
+          "prompt": "The top part of a room, above your head, is the ___.",
+          "options": [
+            "floor",
+            "ceiling",
+            "window"
+          ],
+          "answerIndex": 1,
+          "explanation": "When Grandma moves the phone, the family sees her ceiling."
+        },
+        {
+          "id": "sv2",
+          "prompt": "A colorful bird that copies the words people say is a ___.",
+          "options": [
+            "parrot",
+            "tablet",
+            "sofa"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chico is Grandma's parrot."
+        },
+        {
+          "id": "sv3",
+          "prompt": "When you put your arms around someone you love, you give them a ___.",
+          "options": [
+            "call",
+            "hug",
+            "screen"
+          ],
+          "answerIndex": 1,
+          "explanation": "“A video call is not a hug.”"
+        },
+        {
+          "id": "sv4",
+          "prompt": "When you are happy, you ___.",
+          "options": [
+            "snow",
+            "hold",
+            "smile"
+          ],
+          "answerIndex": 2,
+          "explanation": "Grandma is wearing her blue dress, and she is smiling."
+        },
+        {
+          "id": "sv5",
+          "prompt": "A small flat computer with a big screen is a ___.",
+          "options": [
+            "tablet",
+            "speaker",
+            "table"
+          ],
+          "answerIndex": 0,
+          "explanation": "Dad is holding the tablet."
+        }
+      ]
+    },
+    {
+      "id": "a1-call-grammar",
+      "type": "fill-blank",
+      "title": "What Is Happening Now?",
+      "instructions": "Complete each sentence with the present continuous.",
+      "items": [
+        {
+          "id": "sg1",
+          "prompt": "My dad ___ the tablet.",
+          "answers": [
+            "is holding"
+          ],
+          "options": [
+            "is holding",
+            "are holding",
+            "holding"
+          ],
+          "explanation": "My dad = he: is holding."
+        },
+        {
+          "id": "sg2",
+          "prompt": "My mom and I ___ on the sofa.",
+          "answers": [
+            "are sitting"
+          ],
+          "options": [
+            "is sitting",
+            "are sitting",
+            "am sitting"
+          ],
+          "explanation": "My mom and I = we: are sitting."
+        },
+        {
+          "id": "sg3",
+          "prompt": "Theo ___ behind the sofa.",
+          "answers": [
+            "is standing"
+          ],
+          "options": [
+            "standing",
+            "are standing",
+            "is standing"
+          ],
+          "explanation": "Theo = he: is standing."
+        },
+        {
+          "id": "sg4",
+          "prompt": "Grandma ___ her blue dress.",
+          "answers": [
+            "is wearing"
+          ],
+          "options": [
+            "is wearing",
+            "wearing",
+            "are wearing"
+          ],
+          "explanation": "Grandma = she: is wearing."
+        },
+        {
+          "id": "sg5",
+          "prompt": "Here it ___.",
+          "answers": [
+            "is snowing"
+          ],
+          "options": [
+            "snowing",
+            "is snowing",
+            "are snowing"
+          ],
+          "explanation": "For the weather, use it: it is snowing."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Do you talk to people in your family on video? Who, and when?",
+    "Grandma holds the phone like a normal call. Is technology easy or difficult for the older people in your family?",
+    "Grandma says, “I like my sun.” Do you like hot weather or cold weather? Why?",
+    "Write five sentences about a video call: who is on the screen, and what are they doing?"
+  ],
+  "audio": {
+    "duration_label": "1:54"
+  }
+}

@@ -238,10 +238,17 @@ PATTERNS = {
     "present-continuous": r"\b(am|is|are|being)\s+(?:not\s+|just\s+|still\s+|now\s+|always\s+)?\w+ing\b",
     "past-continuous": r"\b(was|were|been)\s+(?:not\s+|just\s+|still\s+|always\s+)?\w+ing\b",
     "modals": r"\b(must|should|shouldn't|might|may|can|cannot|can't|could|couldn't|would|wouldn't|ought to|have to|has to|had to)\b",
-    "conditionals": r"\bif\b[^.!?]{0,80}\b(would|will|could|might|were)\b|\bunless\b",
+    # The result clause is as often contracted as not -- "If it stops working,
+    # you'll be able to call", "If they expect that, we'd need more time" -- and
+    # \bwill\b never sees "you'll". Both spellings of the apostrophe occur.
+    "conditionals": r"\bif\b[^.!?]{0,80}(?:\b(would|will|could|might|were)\b|\w(?:'|’)(?:ll|d)\b)|\bunless\b",
     "comparatives": r"\b\w+er than\b|\bmore \w+ than\b|\bless \w+ than\b|\bthe (most|least|biggest|best|worst|largest) \w+",
     "questions": r"\?",
-    "reported-speech": r"\b(said|told|asked|explained|replied|admitted|argued|claimed)\s+(that\b|him\b|her\b|them\b|me\b|us\b)",
+    # "that" is optional after said: "He said he was very disappointed" is the
+    # commonest shape of all. A pronoun plus a backshifted verb keeps it precise
+    # ("said it twice" is not reported speech; "said he was" always is).
+    "reported-speech": r"\b(said|told|asked|explained|replied|admitted|argued|claimed)\s+(that\b|him\b|her\b|them\b|me\b|us\b)"
+                       r"|\bsaid\s+(he|she|they|I|we)\s+(was|were|had|would|could|did|didn't|wasn't|weren't|hadn't|wouldn't|couldn't)\b",
     "relative-clauses": r"\b\w+,?\s+(which|who|whose|whom)\b",
     "connectors": r"\b(however|therefore|moreover|nevertheless|furthermore|whereas|although|though|despite|in spite of|on the other hand|as a result|consequently|even so)\b",
     "imperatives": r"(?:^|[.!?“]\s*)(Take|Put|Give|Look|Listen|Drink|Eat|Go|Come|Stay|Ask|Tell|Try|Keep|Make|Use|Read|Write|Check|Call|Open|Close|Don't|Do not)\s+\w+",

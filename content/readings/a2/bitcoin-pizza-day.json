@@ -1,0 +1,384 @@
+{
+  "id": "a2-reading-bitcoin-pizza-day",
+  "level": "A2",
+  "slug": "bitcoin-pizza-day",
+  "topic": "tech",
+  "title": "Bitcoin Pizza Day",
+  "subtitle": "In 2010, a programmer in Florida paid for two pizzas with bitcoin. He paid 10,000 of them.",
+  "description": "An A2 reading and listening text about the first known purchase with bitcoin: two pizzas in Florida in May 2010, the 10,000 bitcoins that paid for them, and what those coins were worth later. The simple past and the past continuous, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site from the 2010 Bitcointalk forum posts and public reporting on Bitcoin Pizza Day and bitcoin's price history",
+  "provenance": "new",
+  "grammar": [
+    "past-simple",
+    "modals",
+    "present-simple"
+  ],
+  "passage": [
+    "On May 22, 2010, two large pizzas arrived at a house in Jacksonville, Florida. They were for a programmer named Laszlo Hanyecz, and he did not pay for them with cash or a credit card. He paid with 10,000 bitcoins.",
+    "Bitcoin was very new then. It started in January 2009, and only a few people were using it — mostly programmers who liked the idea of money on the internet. Nobody could buy anything in a store with it. Laszlo wanted to know if it could buy something real.",
+    "So on May 18, he wrote a message on an online forum for bitcoin users. He offered 10,000 bitcoins for two large pizzas — “so I have some left over for the next day,” he wrote. Anyone could make the pizzas or order them for him from a restaurant.",
+    "For a few days, nobody took the offer. Then Jeremy Sturdivant, a 19-year-old in California, answered. He ordered two pizzas from a Papa John's restaurant in Jacksonville, and the restaurant delivered them to Laszlo's house. Laszlo sent Jeremy the 10,000 bitcoins. At that time, they were worth about 41 dollars.",
+    "On the same day, Laszlo wrote on the forum again: “I just want to report that I successfully traded 10,000 bitcoins for pizza.” He also posted photos of the pizzas.",
+    "It was the first known time that someone used bitcoin to buy something real, and today people celebrate May 22 as Bitcoin Pizza Day. But the story has another side. The price of bitcoin went up and down many times, but mostly it went up. At the end of 2013, those 10,000 bitcoins were worth about ten million dollars. In December 2024, the price of one bitcoin passed 100,000 dollars for the first time. On that day, Laszlo's two pizzas were worth more than a billion dollars.",
+    "Was it a terrible mistake? Laszlo does not think so. In interviews, he has said that he has no regrets. He is happy that he was part of bitcoin's early history — and every May 22, people around the world order pizza and remember the most expensive pizzas ever."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 5,
+      "alt": "A wooden plaque on a wall: “Papa John's — Makers of the famous Bitcoin Pizzas — May 22, 2010,” with a picture of two pizzas in open boxes",
+      "source": "commons:File:Bitcoin Pizza Day Papa John’s Atlantic Ave Jacksonville FL.jpg",
+      "caption": "A plaque on the wall of a Papa John's in Jacksonville: “Makers of the famous Bitcoin Pizzas — May 22, 2010.” The city's bitcoin group gave it to the restaurant.",
+      "relation": "depicts"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "programmer",
+      "definition": "a person whose job is writing computer programs"
+    },
+    {
+      "term": "forum",
+      "definition": "a website where people write messages and answer each other"
+    },
+    {
+      "term": "to offer",
+      "definition": "to say that you will give something to someone",
+      "match": "offered"
+    },
+    {
+      "term": "left over",
+      "definition": "still there after you finish eating or using the rest"
+    },
+    {
+      "term": "to deliver",
+      "definition": "to bring something to someone's house or office",
+      "match": "delivered"
+    },
+    {
+      "term": "to be worth",
+      "definition": "to have a value in money",
+      "match": "worth"
+    },
+    {
+      "term": "to trade",
+      "definition": "to give one thing and get another thing for it",
+      "match": "traded"
+    },
+    {
+      "term": "price",
+      "definition": "how much money you pay for something"
+    },
+    {
+      "term": "regret",
+      "definition": "a sad feeling about something you did, because you think it was a mistake",
+      "match": "regrets"
+    },
+    {
+      "term": "to celebrate",
+      "definition": "to do something special on an important day",
+      "match": "celebrate"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-pizza-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "bp1",
+          "prompt": "Where did the pizzas arrive?",
+          "options": [
+            "At a house in Jacksonville, Florida",
+            "At an office in California",
+            "At a bitcoin meeting"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Two large pizzas arrived at a house in Jacksonville, Florida.”"
+        },
+        {
+          "id": "bp2",
+          "prompt": "Why did Laszlo want to buy pizza with bitcoin?",
+          "options": [
+            "He was hungry and had no cash",
+            "He wanted to know if bitcoin could buy something real",
+            "A restaurant asked him to pay with bitcoin"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Laszlo wanted to know if it could buy something real.”"
+        },
+        {
+          "id": "bp3",
+          "prompt": "Why did Laszlo ask for two large pizzas?",
+          "options": [
+            "For a party with friends",
+            "So he had some left over for the next day",
+            "Because the restaurant only sold large pizzas"
+          ],
+          "answerIndex": 1,
+          "explanation": "He wrote: “so I have some left over for the next day.”"
+        },
+        {
+          "id": "bp4",
+          "prompt": "Who took Laszlo's offer?",
+          "options": [
+            "A manager at Papa John's",
+            "A 19-year-old in California",
+            "A programmer in Florida"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Then Jeremy Sturdivant, a 19-year-old in California, answered.”"
+        },
+        {
+          "id": "bp5",
+          "prompt": "How much were the 10,000 bitcoins worth in May 2010?",
+          "options": [
+            "About 41 dollars",
+            "About ten million dollars",
+            "More than a billion dollars"
+          ],
+          "answerIndex": 0,
+          "explanation": "“At that time, they were worth about 41 dollars.”"
+        },
+        {
+          "id": "bp6",
+          "prompt": "When were the two pizzas worth more than a billion dollars?",
+          "options": [
+            "At the end of 2013",
+            "In December 2024",
+            "On May 22, 2010"
+          ],
+          "answerIndex": 1,
+          "explanation": "In December 2024, one bitcoin passed 100,000 dollars, so 10,000 bitcoins were worth more than a billion."
+        },
+        {
+          "id": "bp7",
+          "prompt": "How does Laszlo feel about the pizzas today?",
+          "options": [
+            "He thinks it was a terrible mistake",
+            "He has no regrets",
+            "He wants his bitcoins back"
+          ],
+          "answerIndex": 1,
+          "explanation": "“In interviews, he has said that he has no regrets.”"
+        }
+      ]
+    },
+    {
+      "id": "a2-pizza-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "bt1",
+          "statement": "Bitcoin was about ten years old in 2010.",
+          "answer": false,
+          "explanation": "False — it started in January 2009, so it was very new."
+        },
+        {
+          "id": "bt2",
+          "statement": "In 2010, people could buy things with bitcoin in many stores.",
+          "answer": false,
+          "explanation": "False — “Nobody could buy anything in a store with it.”"
+        },
+        {
+          "id": "bt3",
+          "statement": "Jeremy made the pizzas himself.",
+          "answer": false,
+          "explanation": "False — he ordered them from a Papa John's restaurant."
+        },
+        {
+          "id": "bt4",
+          "statement": "Laszlo wrote on the forum again after the pizzas arrived.",
+          "answer": true,
+          "explanation": "True — “On the same day, Laszlo wrote on the forum again.”"
+        },
+        {
+          "id": "bt5",
+          "statement": "Bitcoin Pizza Day is on May 18.",
+          "answer": false,
+          "explanation": "False — May 18 was the day of Laszlo's first message. Bitcoin Pizza Day is May 22."
+        },
+        {
+          "id": "bt6",
+          "statement": "The price of bitcoin only went up.",
+          "answer": false,
+          "explanation": "False — it went up and down many times, but mostly it went up."
+        }
+      ]
+    },
+    {
+      "id": "a2-pizza-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "bv1",
+          "prompt": "A person whose job is writing computer programs is a ___.",
+          "options": [
+            "programmer",
+            "forum",
+            "price"
+          ],
+          "answerIndex": 0,
+          "explanation": "Laszlo Hanyecz was a programmer."
+        },
+        {
+          "id": "bv2",
+          "prompt": "To bring something to someone's house is to ___ it.",
+          "options": [
+            "trade",
+            "deliver",
+            "offer"
+          ],
+          "answerIndex": 1,
+          "explanation": "The restaurant delivered the pizzas to Laszlo's house."
+        },
+        {
+          "id": "bv3",
+          "prompt": "How much money you pay for something is its ___.",
+          "options": [
+            "regret",
+            "forum",
+            "price"
+          ],
+          "answerIndex": 2,
+          "explanation": "“The price of bitcoin went up and down many times.”"
+        },
+        {
+          "id": "bv4",
+          "prompt": "A website where people write messages and answer each other is a ___.",
+          "options": [
+            "store",
+            "forum",
+            "price"
+          ],
+          "answerIndex": 1,
+          "explanation": "Laszlo wrote his message on an online forum."
+        },
+        {
+          "id": "bv5",
+          "prompt": "Food that is still there after you finish eating is ___.",
+          "options": [
+            "left over",
+            "worth",
+            "delivered"
+          ],
+          "answerIndex": 0,
+          "explanation": "Laszlo wanted “some left over for the next day.”"
+        },
+        {
+          "id": "bv6",
+          "prompt": "To give one thing and get another thing for it is to ___.",
+          "options": [
+            "celebrate",
+            "trade",
+            "regret"
+          ],
+          "answerIndex": 1,
+          "explanation": "“I successfully traded 10,000 bitcoins for pizza.”"
+        }
+      ]
+    },
+    {
+      "id": "a2-pizza-past",
+      "type": "fill-blank",
+      "title": "Telling the Story in the Past",
+      "instructions": "Choose the right form of the verb.",
+      "items": [
+        {
+          "id": "bg1",
+          "prompt": "Bitcoin ___ very new in 2010.",
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "explanation": "Bitcoin = it, and 2010 is in the past: was."
+        },
+        {
+          "id": "bg2",
+          "prompt": "In 2010, only a few people ___ it.",
+          "answers": [
+            "were using"
+          ],
+          "options": [
+            "were using",
+            "was using",
+            "are using"
+          ],
+          "explanation": "A few people is plural, and the action was in progress at that time: were using (the past continuous)."
+        },
+        {
+          "id": "bg3",
+          "prompt": "On May 18, 2010, Laszlo ___ a message on a forum.",
+          "answers": [
+            "wrote"
+          ],
+          "options": [
+            "wrote",
+            "writed",
+            "writes"
+          ],
+          "explanation": "Write is irregular: write → wrote."
+        },
+        {
+          "id": "bg4",
+          "prompt": "For a few days, nobody ___ the offer.",
+          "answers": [
+            "took"
+          ],
+          "options": [
+            "took",
+            "taked",
+            "takes"
+          ],
+          "explanation": "Take is irregular: take → took."
+        },
+        {
+          "id": "bg5",
+          "prompt": "The restaurant ___ the pizzas to Laszlo's house.",
+          "answers": [
+            "delivered"
+          ],
+          "options": [
+            "delivered",
+            "deliver",
+            "was deliver"
+          ],
+          "explanation": "Deliver is regular: add -ed."
+        },
+        {
+          "id": "bg6",
+          "prompt": "In 2010, nobody ___ buy anything in a store with bitcoin.",
+          "answers": [
+            "could"
+          ],
+          "options": [
+            "could",
+            "can",
+            "cans"
+          ],
+          "explanation": "Could is the past of can."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Have you ever paid for something with an app, a card or digital money instead of cash? What was it?",
+    "Laszlo says he has no regrets. Would you feel the same? Why or why not?",
+    "The price of bitcoin went up and down many times. Would you keep your savings in bitcoin? Why or why not?",
+    "Do you know the story of another “first” in technology — the first email, the first text message or the first video on the internet? Tell it.",
+    "Write about 80 words about something you bought or sold that is worth much more, or much less, today."
+  ],
+  "audio": {
+    "duration_label": "2:33"
+  }
+}

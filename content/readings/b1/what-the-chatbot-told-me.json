@@ -1,0 +1,392 @@
+{
+  "id": "b1-reading-what-the-chatbot-told-me",
+  "level": "B1",
+  "slug": "what-the-chatbot-told-me",
+  "topic": "interviews",
+  "title": "What the Chatbot Told Me",
+  "subtitle": "Rafael used to practice for interviews in front of a mirror. This time, he tried something that talked back.",
+  "description": "A B1 reading and listening text about Rafael, from Curitiba, who stops practicing for interviews in front of the mirror and asks an AI chatbot to interview him instead: what it told him, what it got wrong, and what happened in the real interview. Reported speech and used to / would, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "male",
+  "grammar": [
+    "present-perfect",
+    "past-simple",
+    "modals",
+    "reported-speech",
+    "present-simple"
+  ],
+  "passage": [
+    "Before every job interview, I used to do the same thing. I would stand in front of the bathroom mirror and answer imaginary questions. The mirror never disagreed with me, which was nice, but it never helped me either.",
+    "Last month I got an interview for a customer-service job with a travel company in Curitiba, where I live. Most of its customers are in the United States, so the interview was going to be in English. This time, I decided to try something different: I asked an AI chatbot to interview me.",
+    "I typed: “You are the interviewer. Ask me one question at a time, and tell me honestly what you think of my answers.” The first question was easy: “Tell me about yourself.” I wrote a long answer about my school, my first job, my cat and my favorite soccer team.",
+    "The chatbot said that my answer was friendly but much too long. It told me that interviewers usually wanted to hear about my work experience, not my whole life, and it suggested that I should keep my answer under a minute and finish with the reason I wanted the job.",
+    "Then it asked me to describe a time when I had helped an angry customer. I told it about a woman at the hotel where I used to work, who had lost her passport. The chatbot said it was a good story, but it asked me what I had actually done to help her. I realized I had spent most of my answer describing the woman, not my own actions.",
+    "We practiced for an hour. At the end, it asked me if I had any questions for the company. When I said no, it told me that was a mistake: I should always have one or two.",
+    "It wasn't perfect. Once, it said I had used a word incorrectly when I hadn't. And when I asked it what salary the company paid, it gave me a number with complete confidence. I checked later. The number was invented. A chatbot can sound very sure of itself even when it's wrong.",
+    "The real interview was on a Tuesday. The interviewer, Diane, asked me to tell her about myself, and I gave her my new, short answer. Later she asked me what my biggest weakness was. I told her the truth: I talk too fast when I'm nervous. She laughed and said she did too.",
+    "I got the job. I don't know how much the chatbot helped — maybe I was just more relaxed because I had practiced so much. But one thing is certain: I'm never going back to the mirror."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 0,
+      "alt": "A bearded man in a gray sweater and a blue shirt adjusting a dark tie; his face is not in the picture",
+      "source": "commons:File:Man in a sweater adjusting tie (Unsplash).jpg",
+      "caption": "Getting ready for an interview: a shirt, a tie and, just outside the picture, a mirror. For years, that mirror was Rafael's only interviewer.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "used to",
+      "definition": "something you did regularly in the past but don't do now"
+    },
+    {
+      "term": "to disagree",
+      "definition": "to have a different opinion",
+      "match": "disagreed"
+    },
+    {
+      "term": "customer service",
+      "definition": "the part of a company that helps customers with questions and problems",
+      "match": "customer-service"
+    },
+    {
+      "term": "honestly",
+      "definition": "in a way that tells the truth"
+    },
+    {
+      "term": "to suggest",
+      "definition": "to give someone an idea about what they could do",
+      "match": "suggested"
+    },
+    {
+      "term": "actually",
+      "definition": "really; in fact — careful: it does not mean “atualmente” (currently)"
+    },
+    {
+      "term": "to realize",
+      "definition": "to suddenly understand something — careful: it does not mean “realizar” (to do or carry out)",
+      "match": "realized"
+    },
+    {
+      "term": "salary",
+      "definition": "the money you earn from your job, usually paid every month"
+    },
+    {
+      "term": "weakness",
+      "definition": "something that you are not good at"
+    },
+    {
+      "term": "relaxed",
+      "definition": "calm and not worried"
+    },
+    {
+      "term": "sure of yourself",
+      "definition": "confident, sometimes too confident",
+      "match": "sure of itself"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-chatbot-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "cb1",
+          "prompt": "What did Rafael use to do before job interviews?",
+          "options": [
+            "Practice with a friend",
+            "Answer imaginary questions in front of the mirror",
+            "Read books about interviews"
+          ],
+          "answerIndex": 1,
+          "explanation": "“I would stand in front of the bathroom mirror and answer imaginary questions.”"
+        },
+        {
+          "id": "cb2",
+          "prompt": "Why was the interview going to be in English?",
+          "options": [
+            "The company is in the United States",
+            "Most of the company's customers are in the United States",
+            "Rafael asked for an interview in English"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Most of its customers are in the United States, so the interview was going to be in English.”"
+        },
+        {
+          "id": "cb3",
+          "prompt": "What did the chatbot say about Rafael's first answer?",
+          "options": [
+            "It was friendly but much too long",
+            "It was too short",
+            "It was perfect"
+          ],
+          "answerIndex": 0,
+          "explanation": "“The chatbot said that my answer was friendly but much too long.”"
+        },
+        {
+          "id": "cb4",
+          "prompt": "What was wrong with the story about the angry customer?",
+          "options": [
+            "It wasn't true",
+            "He talked more about the woman than about what he did",
+            "It was about a different job"
+          ],
+          "answerIndex": 1,
+          "explanation": "“I had spent most of my answer describing the woman, not my own actions.”"
+        },
+        {
+          "id": "cb5",
+          "prompt": "Which mistakes did the chatbot make?",
+          "options": [
+            "It said he had used a word incorrectly when he hadn't, and it invented a salary",
+            "It asked the same question twice",
+            "It stopped working after an hour"
+          ],
+          "answerIndex": 0,
+          "explanation": "“It said I had used a word incorrectly when I hadn't … The number was invented.”"
+        },
+        {
+          "id": "cb6",
+          "prompt": "What did Diane say when Rafael told her his biggest weakness?",
+          "options": [
+            "That it was a serious problem",
+            "That she talked too fast when she was nervous, too",
+            "That he should practice more"
+          ],
+          "answerIndex": 1,
+          "explanation": "“She laughed and said she did too.”"
+        },
+        {
+          "id": "cb7",
+          "prompt": "Why does Rafael think he was more relaxed in the real interview?",
+          "options": [
+            "Diane was very friendly",
+            "He had practiced so much",
+            "The interview was short"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Maybe I was just more relaxed because I had practiced so much.”"
+        }
+      ]
+    },
+    {
+      "id": "b1-chatbot-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "ct1",
+          "statement": "The mirror used to give Rafael useful advice.",
+          "answer": false,
+          "explanation": "False — “it never helped me either.”"
+        },
+        {
+          "id": "ct2",
+          "statement": "The chatbot told Rafael that he should always have one or two questions for the company.",
+          "answer": true,
+          "explanation": "True — “it told me that was a mistake: I should always have one or two.”"
+        },
+        {
+          "id": "ct3",
+          "statement": "Everything the chatbot said was correct.",
+          "answer": false,
+          "explanation": "False — it was wrong about a word, and it invented a salary."
+        },
+        {
+          "id": "ct4",
+          "statement": "Rafael checked the salary number later.",
+          "answer": true,
+          "explanation": "True — “I checked later. The number was invented.”"
+        },
+        {
+          "id": "ct5",
+          "statement": "Diane's first question was about Rafael's biggest weakness.",
+          "answer": false,
+          "explanation": "False — first she asked him to tell her about himself."
+        },
+        {
+          "id": "ct6",
+          "statement": "Rafael didn't get the job.",
+          "answer": false,
+          "explanation": "False — “I got the job.”"
+        }
+      ]
+    },
+    {
+      "id": "b1-chatbot-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "cw1",
+          "prompt": "Questions that are not real, only in your mind, are ___ questions.",
+          "options": [
+            "relaxed",
+            "imaginary",
+            "honest"
+          ],
+          "answerIndex": 1,
+          "explanation": "In front of the mirror, Rafael answered imaginary questions."
+        },
+        {
+          "id": "cw2",
+          "prompt": "The money you earn from your job is your ___.",
+          "options": [
+            "salary",
+            "weakness",
+            "customer service"
+          ],
+          "answerIndex": 0,
+          "explanation": "The chatbot invented a salary."
+        },
+        {
+          "id": "cw3",
+          "prompt": "“What did you ___ do to help her?” means “What did you really do?”",
+          "options": [
+            "currently",
+            "suddenly",
+            "actually"
+          ],
+          "answerIndex": 2,
+          "explanation": "Actually means really, in fact. Currently (“atualmente”) means now."
+        },
+        {
+          "id": "cw4",
+          "prompt": "To give someone an idea about what they could do is to ___.",
+          "options": [
+            "invent",
+            "suggest",
+            "disagree"
+          ],
+          "answerIndex": 1,
+          "explanation": "“It suggested that I should keep my answer under a minute.”"
+        },
+        {
+          "id": "cw5",
+          "prompt": "Something you are not good at is a ___.",
+          "options": [
+            "weakness",
+            "salary",
+            "mirror"
+          ],
+          "answerIndex": 0,
+          "explanation": "“What is your biggest weakness?”"
+        },
+        {
+          "id": "cw6",
+          "prompt": "To suddenly understand something is to ___ it.",
+          "options": [
+            "invent",
+            "suggest",
+            "realize"
+          ],
+          "answerIndex": 2,
+          "explanation": "“I realized I had spent most of my answer describing the woman.”"
+        }
+      ]
+    },
+    {
+      "id": "b1-chatbot-reported",
+      "type": "fill-blank",
+      "title": "What They Said",
+      "instructions": "Complete the reported speech, and the sentences about the past.",
+      "items": [
+        {
+          "id": "cr1",
+          "prompt": "“Your answer is too long.” → The chatbot said that my answer ___ too long.",
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "were",
+            "was",
+            "be"
+          ],
+          "explanation": "Reported speech after said: is becomes was."
+        },
+        {
+          "id": "cr2",
+          "prompt": "“Do you have any questions?” → It asked me ___ any questions.",
+          "answers": [
+            "if I had"
+          ],
+          "options": [
+            "did I have",
+            "if had I",
+            "if I had"
+          ],
+          "explanation": "A reported yes/no question uses if and normal word order: if I had."
+        },
+        {
+          "id": "cr3",
+          "prompt": "“What is your biggest weakness?” → She asked me what my biggest weakness ___.",
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "was",
+            "is it",
+            "was it"
+          ],
+          "explanation": "A reported question has normal word order: what my biggest weakness was."
+        },
+        {
+          "id": "cr4",
+          "prompt": "“Keep your answer under a minute.” → It told me ___ my answer under a minute.",
+          "answers": [
+            "to keep"
+          ],
+          "options": [
+            "keep",
+            "to keep",
+            "keeping"
+          ],
+          "explanation": "A reported instruction: tell someone to + verb."
+        },
+        {
+          "id": "cr5",
+          "prompt": "Before every interview, I ___ stand in front of the mirror.",
+          "answers": [
+            "would"
+          ],
+          "options": [
+            "would",
+            "will",
+            "am"
+          ],
+          "explanation": "Would + verb for a repeated action in the past."
+        },
+        {
+          "id": "cr6",
+          "prompt": "I ___ practice in front of a mirror, but now I use a chatbot.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "use to",
+            "used to",
+            "was used to"
+          ],
+          "explanation": "Used to + verb for a past habit that has stopped."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "How did you use to prepare for exams or interviews when you were younger? Do you prepare differently now?",
+    "Would you practice for an interview with a chatbot? Why or why not?",
+    "The chatbot invented a number. How can you check if what an AI tells you is true?",
+    "What is your biggest weakness at work or in your studies? How would you talk about it in an interview?",
+    "Write about 120 words reporting a conversation you had recently, with a person or a chatbot. Use “said”, “told” and “asked” at least once each."
+  ],
+  "audio": {
+    "duration_label": "2:15"
+  }
+}

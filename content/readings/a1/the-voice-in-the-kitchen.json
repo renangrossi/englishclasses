@@ -1,0 +1,334 @@
+{
+  "id": "a1-reading-the-voice-in-the-kitchen",
+  "level": "A1",
+  "slug": "the-voice-in-the-kitchen",
+  "topic": "tech",
+  "title": "The Voice in the Kitchen",
+  "subtitle": "It knows the weather, the bus times and the recipe. It does not know everything.",
+  "description": "An A1 reading and listening text about a smart speaker in a family kitchen: what a mother and her son ask it, and the one question it cannot answer. The present simple and the present continuous, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "female",
+  "grammar": [
+    "present-continuous",
+    "questions",
+    "present-simple"
+  ],
+  "passage": [
+    "My name is Paula. I live in Denver with my son, Leo. He is ten.",
+    "In our kitchen there is a small round speaker. It is not a normal speaker. It listens, and it answers questions. It is a voice assistant.",
+    "Every morning I ask it two questions: “What is the weather today?” and “When is the next bus?” It answers in a calm, friendly voice. I like that voice at seven o'clock in the morning.",
+    "Leo asks it different questions. “How far is the moon?” “How do you say ‘cat’ in Japanese?” “What is the biggest animal in the world?” The assistant knows all the answers.",
+    "Right now I am cooking dinner. My hands are dirty, so I am not using my phone. I am talking to the speaker. “Next step, please,” I say. “Cut the onion,” it says.",
+    "Leo is sitting at the table. He is not doing his homework. He is listening to us and laughing.",
+    "“Mom,” he says, “you talk to that speaker more than you talk to me.”",
+    "I look at him. Maybe he is right. I say, “Stop,” and the kitchen is quiet. Then I ask Leo a question: “How is school?” The speaker does not know the answer to that one."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 1,
+      "alt": "A small, round gray smart speaker with four buttons on top, next to a white coffee mug on a dark table",
+      "source": "commons:File:Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison.jpg",
+      "licence": "CC BY-SA 4.0",
+      "author": "Pittigrilli",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg",
+      "caption": "A smart speaker next to a coffee mug. Paula's speaker is small and round, like this one.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "speaker",
+      "definition": "a machine that makes sound — this one also listens and talks"
+    },
+    {
+      "term": "voice assistant",
+      "definition": "a small computer that answers when you speak to it"
+    },
+    {
+      "term": "weather",
+      "definition": "how it is outside: sun, rain, snow, wind"
+    },
+    {
+      "term": "calm",
+      "definition": "quiet and relaxed, not excited"
+    },
+    {
+      "term": "dirty",
+      "definition": "not clean"
+    },
+    {
+      "term": "step",
+      "definition": "one part of a job, done in order"
+    },
+    {
+      "term": "homework",
+      "definition": "school work that you do at home"
+    },
+    {
+      "term": "to laugh",
+      "definition": "to make the happy sound people make when something is funny",
+      "match": "laughing"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-voice-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "vk1",
+          "prompt": "Where is the speaker?",
+          "options": [
+            "In the kitchen",
+            "In Leo's bedroom",
+            "In the car"
+          ],
+          "answerIndex": 0,
+          "explanation": "“In our kitchen there is a small round speaker.”"
+        },
+        {
+          "id": "vk2",
+          "prompt": "What does Paula ask the speaker every morning?",
+          "options": [
+            "About the moon and Japanese words",
+            "About the weather and the bus",
+            "About dinner and homework"
+          ],
+          "answerIndex": 1,
+          "explanation": "“What is the weather today?” and “When is the next bus?”"
+        },
+        {
+          "id": "vk3",
+          "prompt": "Who asks about the moon?",
+          "options": [
+            "Paula",
+            "The speaker",
+            "Leo"
+          ],
+          "answerIndex": 2,
+          "explanation": "Leo asks: “How far is the moon?”"
+        },
+        {
+          "id": "vk4",
+          "prompt": "Why is Paula not using her phone right now?",
+          "options": [
+            "Her phone is in the car",
+            "Her hands are dirty",
+            "Leo has her phone"
+          ],
+          "answerIndex": 1,
+          "explanation": "“My hands are dirty, so I am not using my phone.”"
+        },
+        {
+          "id": "vk5",
+          "prompt": "What is Leo doing right now?",
+          "options": [
+            "His homework",
+            "Cooking dinner",
+            "Listening and laughing"
+          ],
+          "answerIndex": 2,
+          "explanation": "“He is not doing his homework. He is listening to us and laughing.”"
+        },
+        {
+          "id": "vk6",
+          "prompt": "Which question does the speaker not know the answer to?",
+          "options": [
+            "“How is school?”",
+            "“How far is the moon?”",
+            "“What is the weather today?”"
+          ],
+          "answerIndex": 0,
+          "explanation": "Only Leo knows how school is. A machine in the kitchen cannot answer that."
+        }
+      ]
+    },
+    {
+      "id": "a1-voice-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "vt1",
+          "statement": "Paula and Leo live in Denver.",
+          "answer": true,
+          "explanation": "True — “I live in Denver with my son, Leo.”"
+        },
+        {
+          "id": "vt2",
+          "statement": "The speaker has an angry voice.",
+          "answer": false,
+          "explanation": "False — it answers “in a calm, friendly voice”."
+        },
+        {
+          "id": "vt3",
+          "statement": "Leo is ten years old.",
+          "answer": true,
+          "explanation": "True — “He is ten.”"
+        },
+        {
+          "id": "vt4",
+          "statement": "Paula is reading a recipe on her phone right now.",
+          "answer": false,
+          "explanation": "False — her hands are dirty, so she is talking to the speaker."
+        },
+        {
+          "id": "vt5",
+          "statement": "At the end, the kitchen is quiet.",
+          "answer": true,
+          "explanation": "True — Paula says “Stop,” and the kitchen is quiet."
+        }
+      ]
+    },
+    {
+      "id": "a1-voice-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "vv1",
+          "prompt": "When something is not clean, it is ___.",
+          "options": [
+            "calm",
+            "dirty",
+            "quiet"
+          ],
+          "answerIndex": 1,
+          "explanation": "Paula's hands are dirty, so she does not touch her phone."
+        },
+        {
+          "id": "vv2",
+          "prompt": "School work that you do at home is ___.",
+          "options": [
+            "homework",
+            "dinner",
+            "weather"
+          ],
+          "answerIndex": 0,
+          "explanation": "Leo is not doing his homework. He is listening and laughing."
+        },
+        {
+          "id": "vv3",
+          "prompt": "Sun, rain and snow are all kinds of ___.",
+          "options": [
+            "voice",
+            "speaker",
+            "weather"
+          ],
+          "answerIndex": 2,
+          "explanation": "“What is the weather today?”"
+        },
+        {
+          "id": "vv4",
+          "prompt": "One part of a job, done in order, is a ___.",
+          "options": [
+            "step",
+            "question",
+            "bus"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Next step, please,” Paula says."
+        },
+        {
+          "id": "vv5",
+          "prompt": "When there is no noise, a room is ___.",
+          "options": [
+            "friendly",
+            "quiet",
+            "dirty"
+          ],
+          "answerIndex": 1,
+          "explanation": "At the end, the kitchen is quiet."
+        }
+      ]
+    },
+    {
+      "id": "a1-voice-grammar",
+      "type": "fill-blank",
+      "title": "Every Day or Right Now?",
+      "instructions": "Choose the right form: the present simple for every day, the present continuous for right now.",
+      "items": [
+        {
+          "id": "vg1",
+          "prompt": "Every morning I ___ the speaker about the weather.",
+          "answers": [
+            "ask"
+          ],
+          "options": [
+            "ask",
+            "am asking",
+            "asks"
+          ],
+          "explanation": "Every morning is a habit, so the present simple: I ask."
+        },
+        {
+          "id": "vg2",
+          "prompt": "Right now I ___ dinner.",
+          "answers": [
+            "am cooking"
+          ],
+          "options": [
+            "cook",
+            "am cooking",
+            "cooks"
+          ],
+          "explanation": "Right now: the present continuous — I am cooking."
+        },
+        {
+          "id": "vg3",
+          "prompt": "Leo ___ at the table now.",
+          "answers": [
+            "is sitting"
+          ],
+          "options": [
+            "sits",
+            "sit",
+            "is sitting"
+          ],
+          "explanation": "Now: the present continuous — he is sitting."
+        },
+        {
+          "id": "vg4",
+          "prompt": "The speaker ___ in a calm voice.",
+          "answers": [
+            "answers"
+          ],
+          "options": [
+            "answer",
+            "answers",
+            "is answer"
+          ],
+          "explanation": "A fact about the speaker, with it: answers."
+        },
+        {
+          "id": "vg5",
+          "prompt": "Leo ___ his homework right now.",
+          "answers": [
+            "is not doing"
+          ],
+          "options": [
+            "does not do",
+            "is not doing",
+            "not doing"
+          ],
+          "explanation": "Right now, negative: he is not doing his homework."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Do you have a voice assistant at home or on your phone? What do you ask it?",
+    "Leo says his mother talks to the speaker more than to him. Is that a problem? Why?",
+    "Some questions are easy for a machine. Some questions are only for people. Give one example of each.",
+    "Write five sentences about your kitchen right now: what is in it, and what the people in your home are doing."
+  ],
+  "audio": {
+    "duration_label": "1:40"
+  }
+}

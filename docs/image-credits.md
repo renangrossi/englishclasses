@@ -70,7 +70,7 @@ Four were excluded for specific reasons:
 
 <!-- gallery:start -->
 
-89 images, imported with `scripts/import_local_artwork.py` from the local
+92 images, imported with `scripts/import_local_artwork.py` from the local
 gallery of painting and print scans. Each one is a work old enough to be free of
 rights; the gallery also holds living and recent artists, and none of that is used.
 
@@ -87,6 +87,7 @@ rights; the gallery also holds living and recent artists, and none of that is us
 | `a1/rain-and-snow` | `01.jpg` | A Woman Under an Umbrella on a Flowering Meadow | `ivan-shishkin-a-woman-under-an-umbrella-on-a-flowering-meadow-1881.jpg` |
 | `a1/rain-and-snow` | `02.jpg` | Falling Leaves | `olga-wisinger-florian-falling-leaves-1899.jpeg` |
 | `a1/saturday-morning` | `01.jpg` | A Spring Day in Sæby Forest | `peder-mork-monsted-a-spring-day-in-saeby-forest-a-glimmer-of-sunlight-through-trees-1916.jpg` |
+| `a1/sunday-video-call` | `01.jpg` | The Happy Family | `eugenio-eduardo-zampighi-the-happy-family-1859-1944.jpeg` |
 | `a2/a-weekend-at-the-lake` | `01.jpg` | The Picnic | `emile-claus-el-picnic-1887.jpeg` |
 | `a2/at-the-hotel` | `01.jpg` | A Game of L'hombre in Brøndum's Hotel | `anna-palm-de-rosa-a-game-of-lhombre-in-brondums-hotel-1885.jpg` |
 | `a2/at-the-hotel` | `02.jpg` | Outside the Fish Inn | `frank-moss-bennett-outside-the-fish-inn.jpeg` |
@@ -154,6 +155,7 @@ rights; the gallery also holds living and recent artists, and none of that is us
 | `b2/romania` | `02.jpg` | Vlad the Impaler's Night Attack at Târgoviște | `theodor-aman-draculas-night-attack-at-targoviste.jpg` |
 | `b2/the-marathon-and-the-wall` | `01.jpg` | The Heraean Games | `prospero-piatti-the-heraean-games-1901.jpg` |
 | `c1/attention-economy` | `01.jpg` | Public Exhibition of a Picture | `joan-ferrer-miro-1850-1931-public-exhibition-of-a-picture.jpg` |
+| `c1/nobody-on-the-call-was-real` | `01.jpg` | Masked Ball | `charles-hermans-masked-ball-1880.jpeg` |
 | `c1/real-estate` | `01.jpg` | Estes Park and Longs Peak | `albert-bierstadt-estes-park-and-longs-peak-c-1876.png` |
 | `c1/technology-and-ethics` | `01.jpg` | The Death of Icarus | `alexandre-cabanel-the-death-of-icarus.jpeg` |
 | `c1/the-night-shift` | `02.jpg` | Winter Morning | `joseph-farquharson-winter-morning.jpg` |
@@ -161,6 +163,7 @@ rights; the gallery also holds living and recent artists, and none of that is us
 | `c2/reading-a-scientific-claim` | `02.jpg` | The Great Comet of 1861 | `edmund-weiss-great-comet-of-1861-1888.jpeg` |
 | `c2/the-accent-you-keep` | `01.jpg` | A Reading from Homer | `lawrence-alma-tadema-a-reading-from-homer.jpg` |
 | `c2/the-case-against-plain-english` | `01.jpg` | Diogenes | `jean-leon-gerome-diogene-1860.jpeg` |
+| `c2/the-interview-as-theater` | `01.jpg` | A stage design by Karl Friedrich Schinkel for Mozart's *The Magic Flute* in Berlin, 1816. | `karl-friedrich-schinkel-stage-design-for-die-zauberflote-the-star-flaming-gate.jpeg` |
 | `c2/the-same-news-four-ways` | `01.jpg` | A Girl Reading a Newspaper | `wada-eisaku-a-girl-reading-newspaper-1897.jpeg` |
 | `c2/the-second-language-self` | `01.jpg` | Flight and Pursuit | `william-rimmer-1816-1879-flight-and-pursuit.jpg` |
 | `c2/the-west-was-not-empty` | `02.jpg` | Among the Sierra Nevada, California | `albert-bierstadt-among-the-sierra-nevada-mountains-1868.jpg` |
@@ -168,7 +171,7 @@ rights; the gallery also holds living and recent artists, and none of that is us
 
 ### From Wikimedia Commons (public domain)
 
-146 images the gallery could not answer -- flags, maps, photographs and
+152 images the gallery could not answer -- flags, maps, photographs and
 portraits of particular people. Fetched with `scripts/add_commons_image.py`, which
 reads the Commons licence metadata and refuses anything carrying NC or ND. The
 few used under a licence that requires a credit are listed separately below.
@@ -179,10 +182,12 @@ few used under a licence that requires a credit are listed separately below.
 | `a1/greetings-and-names` | `01.jpg` | The soda fountain at People's Drug Store, Washington D.C. | `File:Interior of People's Drug Store, 11th and G Streets, Washington, D.C., with employees behind the counter of soda fountain and customers LCCN2001701747.jpg` |
 | `a1/my-room` | `01.jpg` | A living room on Waverly Place, New York, 1942 | `File:Mrs. Marianna Costanzo in the living room of her apartment on Waverly Place8d11560v.jpg` |
 | `a1/taking-the-train` | `01.jpg` | The waiting room of Chicago Union Station, 1943 | `File:Chicago, Illinois. In the waiting room of the Union Station LOC 3548859587.jpg` |
+| `a2/a-new-phone-for-grandpa` | `01.jpg` | Four phones from four different years. | `File:Various Smartphones 2020 (Backs).jpg` |
 | `a2/abraham-lincoln` | `01.jpg` | Abraham Lincoln, photographed by Alexander Gardner, 1863. | `File:Abraham Lincoln O-80 by Gardner, 1863.jpg` |
 | `a2/abraham-lincoln` | `02.jpg` | The Battle of Gettysburg | `File:Battle of Gettysburg, by Currier and Ives.png` |
 | `a2/at-the-doctors-office` | `01.jpg` | The Doctor | `File:Luke Fildes (1891) The Doctor.png` |
 | `a2/at-the-doctors-office` | `02.jpg` | Stewart's Pharmacy, Seattle | `File:Stewart's Pharmacy interior, ca 1900 (SEATTLE 282).jpg` |
+| `a2/bitcoin-pizza-day` | `01.jpg` | A plaque on the wall of a Papa John's in Jacksonville: “Makers of the famous Bitcoin Pizzas | `File:Bitcoin Pizza Day Papa John’s Atlantic Ave Jacksonville FL.jpg` |
 | `a2/boston-tea-party` | `01.jpg` | The Destruction of Tea at Boston Harbor | `File:Boston Tea Party Currier colored.jpg` |
 | `a2/california-gold-rush` | `01.jpg` | Miners washing gravel with a “long tom”, California, around 1850. | `File:California gold miners with long tom.jpg` |
 | `a2/california-gold-rush` | `02.jpg` | Yerba Buena Cove, San Francisco, 1849. | `File:Ships-abandoned-in-Yerba-Buena-Cove-San-Francisco-during-the-California-gold-rush.-1849.jpg` |
@@ -235,8 +240,10 @@ few used under a licence that requires a credit are listed separately below.
 | `b1/say-speak-talk-tell-02` | `01.jpg` | A radio dealer's window | `File:J. Fred Huber Radio, window LCCN2016826306.jpg` |
 | `b1/saying-it-again-on-a-call` | `01.jpg` | Operators at the "Victory" switchboard, Potsdam Conference | `File:WAC telephone operators operate the Victory switchboard during the Potsdam Conference in their headquarters in... - NARA - 199007.jpg` |
 | `b1/the-bread-code` | `01.jpg` | Bleecker Street, Saturday Night | `File:John Sloan - Bleecker Street, Saturday Night - 2005.1 - Crystal Bridges Museum of American Art.jpg` |
+| `b1/the-hard-drive-in-the-landfill` | `01.jpg` | Inside a hard drive: the data is stored on the shiny disk and read by the arm above it. | `File:Open hard-drive.jpg` |
 | `b1/transcontinental-railroad` | `02.jpg` | Promontory Summit, Utah, 10 May 1869. | `File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg` |
 | `b1/transcontinental-railroad` | `03.jpg` | Chinese workers on the Central Pacific in the Sierra Nevada. | `File:Chinese railroad workers sierra nevada.jpg` |
+| `b1/what-the-chatbot-told-me` | `01.jpg` | Getting ready for an interview: a shirt, a tie and, just outside the picture, a mirror. | `File:Man in a sweater adjusting tie (Unsplash).jpg` |
 | `b2/civil-war-nation-divided` | `01.jpg` | Pickett's Charge at Gettysburg | `File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg` |
 | `b2/civil-war-nation-divided` | `02.jpg` | A Harvest of Death | `File:A Harvest of Death, Gettysburg, Pennsylvania MET DP274823.jpg` |
 | `b2/fdr-new-deal` | `01.jpg` | Roosevelt signs the Social Security Act, 14 August 1935 | `File:Signing Of The Social Security Act.jpg` |
@@ -295,6 +302,8 @@ few used under a licence that requires a credit are listed separately below.
 | `c1/watergate` | `01.jpg` | The Watergate complex, Washington D.C. | `File:WatergateFromAir.JPG` |
 | `c1/watergate` | `02.jpg` | Nixon's letter of resignation, 9 August 1974. | `File:Letter of Resignation of Richard M. Nixon, 1974.jpg` |
 | `c1/watergate` | `03.jpg` | The Senate Watergate Committee, 1973. | `File:Senate Watergate Hearing.jpg` |
+| `c1/who-owns-a-picture-nobody-drew` | `01.jpg` | The selfie: a crested black macaque on Sulawesi, 2011. | `File:Macaca nigra self-portrait large.jpg` |
+| `c1/who-owns-a-picture-nobody-drew` | `02.jpg` | A Recent Entrance to Paradise*, the picture Stephen Thaler said his Creativity Machine made on its own. | `File:A Recent Entrance to Paradise.jpg` |
 | `c1/women-win-the-vote` | `01.jpg` | Official program for the suffrage procession | `File:Official Program Woman Suffrage Procession - March 3, 1913.jpg` |
 | `c1/women-win-the-vote` | `02.jpg` | The Silent Sentinels at the White House gates, 1917. | `File:Suffragists picketing the White House.jpg` |
 | `c1/women-win-the-vote` | `03.jpg` | Mott, Stanton and Anthony, carved by Adelaide Johnson. | `File:PortraitMonumentImage01.jpg` |
@@ -324,12 +333,15 @@ few used under a licence that requires a credit are listed separately below.
 
 ### Used under a licence that requires credit
 
-72 image(s). The credit is also printed under the picture on
+79 image(s). The credit is also printed under the picture on
 the page itself, which is where the licence requires it to be.
 
 | Page | File | Author | Licence | Source |
 |---|---|---|---|---|
+| `a1/a-job-interview` | `01.jpg` | bpsusf | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Job_interview_0001.jpg) |
 | `a1/at-the-store` | `01.jpg` | Harrison Keely | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_interior_of_a_Smith%27s_supermarket_in_Las_Vegas,_Nevada.jpg) |
+| `a1/the-voice-in-the-kitchen` | `01.jpg` | Pittigrilli | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg) |
+| `a2/my-first-video-interview` | `01.jpg` | Project Kei | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Video_Conference_Using_Laptop.jpg) |
 | `a2/restaurant-dialogue` | `01.jpg` | Jim.henderson | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza_2022_jeh.jpg) |
 | `a2/two-small-errands` | `01.jpg` | PattayaPatrol | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:DFC_4093_Assorted_mini_cream-topped_pastries_drizzled_with_fruit_sauce_and_chocolate_ready_to_tempt_at_the_bakery_counter.jpg) |
 | `a2/two-very-different-trips` | `02.jpg` | Nawit science | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg) |
@@ -348,6 +360,7 @@ the page itself, which is where the licence requires it to be.
 | `b1/frederick-douglass` | `02.jpg` | TradingCardsNPS | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_North_Star_(7222833218).jpg) |
 | `b1/glamping` | `02.jpg` | Shabicht | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Glamping_hut_Visole_07.jpg) |
 | `b1/golden-gate-bridge-present-perfect` | `02.jpg` | Brocken Inaglory | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_at_sunset_1.jpg) |
+| `b1/how-we-used-to-find-things-out` | `01.jpg` | TBurmeister (WMF) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Card_catalog_at_the_Indiana_State_Library_-_cabinet_exterior.jpg) |
 | `b1/kitchen-chaos` | `02.jpg` | Sarah5252 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chopping_Welsh_onion_(Allium_fistulosum)_on_a_wooden_cutting_board.jpg) |
 | `b1/milan-restaurants` | `02.jpg` | Gordon Leggett | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021-09-04_Fluffy_Clam_Chowder.jpg) |
 | `b1/nfl` | `02.jpg` | U.S. Secretary of Defense | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:125th_playing_of_the_Army-Navy_football_game_attended_by_United_States_Secretary_of_Defense_Lloyd_Austin_at_Northwest_Stadium,_Landover,_Maryland_on_December_14,_2024_-_8.jpg) |
@@ -362,6 +375,7 @@ the page itself, which is where the licence requires it to be.
 | `b1/saying-it-again-on-a-call` | `02.jpg` | Maksym Kozlenko | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Underwood_typewriter.jpg) |
 | `b1/southeast-asia-adventure` | `01.jpg` | Satdeep Gill | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg) |
 | `b1/southeast-asia-adventure` | `02.jpg` | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rice_terraces,_Ubud,_Bali.jpg) |
+| `b1/the-hard-drive-in-the-landfill` | `02.jpg` | Robin Drayton | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Newport_City_Landfill_Site_-_geograph.org.uk_-_471790.jpg) |
 | `b1/travel-dialogues-02` | `02.jpg` | JIP | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Reception_desk_at_Hotel_Esplanade_in_Stockholm.jpg) |
 | `b1/usa-restaurants` | `02.jpg` | Tony Webster from Minneapolis, Minnesota, United States | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Pensacola_Beach_-_White_Sands,_Florida_Coast_(27268946483).jpg) |
 | `b1/usa-restaurants` | `03.jpg` | Kramtronik | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tampa_Cuban_Sandwich.jpg) |
@@ -371,6 +385,7 @@ the page itself, which is where the licence requires it to be.
 | `b2/egypt` | `02.jpg` | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Temple_of_Hatshepsut,_Deir_el-Bahari.jpg) |
 | `b2/formal-informal` | `02.jpg` | Shixart1985 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:In_a_warm_and_inviting_home_office,_a_person_inserts_a_blank_sheet_of_paper_into_a_vintage_typewriter_while_preparing_to_write_a_heartfelt_letter.jpg) |
 | `b2/formula-1` | `02.jpg` | Lukas Raich | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2022_Nr._44_Hamilton.jpg) |
+| `b2/if-only-i-had-kept-them` | `01.jpg` | Steve Jurvetson | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg) |
 | `b2/intelligence-pills` | `02.jpg` | MorgueFile | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:VariousPills.jpg) |
 | `b2/it-and-jiu-jitsu` | `02.jpg` | parhessiastes | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Brazilian_Jiu-Jitsu_Gi_Competition-Armbar.jpg) |
 | `b2/it-interview` | `02.jpg` | Gangulybiswarup | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Audience_Of_Sudeshna_Mukherjee%27s_Talk_On_Gender_Equality_Digital_Rights_And_AI_Ethics_-_WikiConference_India_2026_-_Kochi_2026-09-05_04077.jpg) |
@@ -383,6 +398,7 @@ the page itself, which is where the licence requires it to be.
 | `b2/sales-strategy` | `02.jpg` | Mr. Snatch | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vendors_selling_goods_in_the_market.jpg) |
 | `b2/soma-nomaoi` | `02.jpg` | PekePON | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Soma_Nomaoi_2005-3.jpg) |
 | `b2/the-marathon-and-the-wall` | `02.jpg` | U.S. Army | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Chirlee_2010.jpg) |
+| `b2/when-the-interviewer-is-a-machine` | `01.jpg` | amtec_photos | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Woman_on_a_Job_Interview_-_38826218972.jpg) |
 | `c1/it-management` | `02.jpg` | SimonWaldherr | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_13.jpg) |
 | `c1/physiological-stressors` | `02.jpg` | Shixart1985 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Runner_pours_water_over_his_head_after_finishing_a_race_in_an_outdoor_setting_during_a_sunny_day.jpg) |
 | `c1/physiological-stressors` | `03.jpg` | Riga Marathon | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Water_station_Rimi_Riga_Marathon_2021_Van%C5%A1u_bridge.jpg) |

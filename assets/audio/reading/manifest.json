@@ -1,4 +1,10 @@
 {
+ "a1/a-job-interview": {
+  "bytes": 688176,
+  "fingerprint": "cac28b13f03c1af1",
+  "rate": "-15%",
+  "voice": "en-US-MichelleNeural"
+ },
  "a1/at-the-store": {
   "bytes": 361296,
   "fingerprint": "275b6f312ef9b2d4",
@@ -83,11 +89,29 @@
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
+ "a1/sunday-video-call": {
+  "bytes": 688464,
+  "fingerprint": "e50a50342b953d73",
+  "rate": "-15%",
+  "voice": "en-US-AriaNeural"
+ },
  "a1/taking-the-train": {
   "bytes": 365760,
   "fingerprint": "92526dd160fce14a",
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
+ },
+ "a1/the-voice-in-the-kitchen": {
+  "bytes": 602208,
+  "fingerprint": "0320d3cd3200d03a",
+  "rate": "-15%",
+  "voice": "en-US-AriaNeural"
+ },
+ "a2/a-new-phone-for-grandpa": {
+  "bytes": 740016,
+  "fingerprint": "1e878ea992c5ca0b",
+  "rate": "-8%",
+  "voice": "en-US-AriaNeural"
  },
  "a2/a-weekend-at-the-lake": {
   "bytes": 670752,
@@ -112,6 +136,12 @@
   "fingerprint": "821e6bbdcc41263f",
   "rate": "-8%",
   "voice": "en-US-GuyNeural"
+ },
+ "a2/bitcoin-pizza-day": {
+  "bytes": 923472,
+  "fingerprint": "6a4a763636c57cd7",
+  "rate": "-8%",
+  "voice": "en-US-EricNeural"
  },
  "a2/boston-tea-party": {
   "bytes": 727776,
@@ -190,6 +220,12 @@
   "fingerprint": "3a591a010df00ad1",
   "rate": "-8%",
   "voice": "en-US-EricNeural"
+ },
+ "a2/my-first-video-interview": {
+  "bytes": 716112,
+  "fingerprint": "79dd6d3603d0b066",
+  "rate": "-8%",
+  "voice": "en-US-ChristopherNeural"
  },
  "a2/oregon-trail": {
   "bytes": 752112,
@@ -401,6 +437,12 @@
   "rate": "-8%",
   "voice": "en-US-MichelleNeural"
  },
+ "b1/how-we-used-to-find-things-out": {
+  "bytes": 1041408,
+  "fingerprint": "6151d76e61fd5bf3",
+  "rate": "-8%",
+  "voice": "en-US-EricNeural"
+ },
  "b1/investigation-story": {
   "bytes": 934848,
   "fingerprint": "db0e590f0106cb61",
@@ -527,6 +569,12 @@
   "rate": "-8%",
   "voice": "en-US-GuyNeural"
  },
+ "b1/the-hard-drive-in-the-landfill": {
+  "bytes": 1074528,
+  "fingerprint": "ec8ab576124e53b7",
+  "rate": "-8%",
+  "voice": "en-US-AriaNeural"
+ },
  "b1/the-night-a-car-flew": {
   "bytes": 2468448,
   "fingerprint": "6e527c3034999e59",
@@ -550,6 +598,12 @@
   "fingerprint": "bd21d401de16139a",
   "rate": "-8%",
   "voice": "en-US-EmmaNeural"
+ },
+ "b1/what-the-chatbot-told-me": {
+  "bytes": 811728,
+  "fingerprint": "cc287954caa0ad45",
+  "rate": "-8%",
+  "voice": "en-US-BrianNeural"
  },
  "b2/aesop-slow-and-steady": {
   "bytes": 1184256,
@@ -634,6 +688,12 @@
   "fingerprint": "6bb35136c21e46a4",
   "rate": "+0%",
   "voice": "en-US-GuyNeural"
+ },
+ "b2/if-only-i-had-kept-them": {
+  "bytes": 1077984,
+  "fingerprint": "01162ad758f42f31",
+  "rate": "+0%",
+  "voice": "en-US-EmmaNeural"
  },
  "b2/intelligence-pills": {
   "bytes": 1096848,
@@ -731,6 +791,12 @@
   "rate": "+0%",
   "voice": "en-US-EmmaNeural"
  },
+ "b2/when-the-interviewer-is-a-machine": {
+  "bytes": 1197072,
+  "fingerprint": "10252e8b2f80c9b5",
+  "rate": "+0%",
+  "voice": "en-US-EmmaNeural"
+ },
  "c1/america-in-1776": {
   "bytes": 2620080,
   "fingerprint": "7477e39702b37844",
@@ -772,6 +838,12 @@
   "fingerprint": "580d000a39ef3e7c",
   "rate": "+0%",
   "voice": "en-US-EricNeural"
+ },
+ "c1/nobody-on-the-call-was-real": {
+  "bytes": 1232208,
+  "fingerprint": "04f2db8481e383a1",
+  "rate": "+0%",
+  "voice": "en-US-ChristopherNeural"
  },
  "c1/physiological-stressors": {
   "bytes": 1901664,
@@ -851,6 +923,12 @@
   "rate": "+0%",
   "voice": "en-US-GuyNeural"
  },
+ "c1/who-owns-a-picture-nobody-drew": {
+  "bytes": 1698336,
+  "fingerprint": "a02daf21a5b4b17f",
+  "rate": "+0%",
+  "voice": "en-US-JennyNeural"
+ },
  "c1/women-win-the-vote": {
   "bytes": 1517616,
   "fingerprint": "750d2a0d301bed8b",
@@ -910,6 +988,12 @@
   "fingerprint": "17a53bb00f1959e4",
   "rate": "+0%",
   "voice": "en-US-EmmaNeural"
+ },
+ "c2/the-interview-as-theater": {
+  "bytes": 1694880,
+  "fingerprint": "b8105d809304be22",
+  "rate": "+0%",
+  "voice": "en-US-EricNeural"
  },
  "c2/the-same-news-four-ways": {
   "bytes": 1547568,

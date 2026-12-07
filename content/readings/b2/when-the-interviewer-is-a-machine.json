@@ -1,0 +1,442 @@
+{
+  "id": "b2-reading-when-the-interviewer-is-a-machine",
+  "level": "B2",
+  "slug": "when-the-interviewer-is-a-machine",
+  "topic": "interviews",
+  "title": "When the Interviewer Is a Machine",
+  "subtitle": "More and more first interviews are conducted by software. Candidates have noticed — and not all of them are staying to find out how it ends.",
+  "description": "A B2 reading and listening text about job interviews conducted by software: what a 2026 survey of job seekers found, why one company dropped facial analysis, what the law in Illinois requires, and how to prepare when nothing on the screen reacts. The passive and reported speech, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site from the Greenhouse 2026 Candidate AI Interview Report (May 2026) and reporting on it, HireVue's announcement of January 2021, and the Illinois Artificial Intelligence Video Interview Act (820 ILCS 42)",
+  "provenance": "new",
+  "grammar": [
+    "passive",
+    "past-simple",
+    "future",
+    "modals",
+    "reported-speech"
+  ],
+  "passage": [
+    "The questions appear on the screen one at a time. A timer counts down. There is no face to read, no nod of encouragement, no small talk about the traffic. The candidate is told that the answers will be reviewed — though by whom, or by what, is often less clear.",
+    "This is no longer an unusual experience. In May 2026, the hiring-software company Greenhouse published a survey of 2,950 job seekers in the United States, the United Kingdom, Germany, Australia and Ireland. In the United States, 63% of respondents said they had been interviewed by an AI. Of those who had been evaluated by AI, seven in ten said this had not been made clear to them in advance, and according to reporting on the survey, 38% of candidates had withdrawn from a hiring process because it included an AI interview.",
+    "From the employer's side, the attraction is easy to see. A single job posting can attract hundreds or even thousands of applications, many of them now written with the help of AI. Software can be used to interview every applicant, at any hour and in any time zone, and to rank them before a human recruiter gets involved. It is often argued that this makes the process fairer, since every candidate is asked the same questions in the same way.",
+    "“Fairer” is a big claim, and it has been tested. In the late 2010s, some interview systems were reported to analyze candidates' facial expressions as well as their words. Critics argued that there was no solid scientific evidence linking a smile to job performance, and that such tools could disadvantage people whose faces, voices or ways of speaking were not well represented in the data the systems had been trained on. In January 2021, HireVue, one of the best-known companies in the field, announced that it had stopped using facial analysis, saying that as language analysis had improved, the visual data no longer added much value. Interestingly, the candidates in the Greenhouse survey reported feeling bias from AI and from human interviewers at almost the same rates.",
+    "Lawmakers have started to respond. Since January 1, 2020, employers in Illinois that use AI to analyze video interviews have been required to tell applicants that AI may be used, to explain how it works and what general types of characteristics it uses to evaluate them, and to obtain their consent before the interview.",
+    "For many candidates, though, the hardest part is not the fairness of the system but the silence. A human interviewer nods, frowns, laughs, interrupts and asks follow-up questions. A recording does none of these things, and it is surprisingly hard to sound warm, funny or convincing when nothing comes back.",
+    "If you are invited to an AI interview, a few things are worth knowing. You can ask how your answers will be assessed and whether a person will see them — and in some places, such as Illinois, the employer has to tell you. Practice answering out loud with a timer until you can make your point in two minutes. Look at the camera, not at your own face on the screen. And answer as if the system were listening for evidence — specific examples, numbers, results — because a good interviewer of any kind is. A vague answer is no more impressive to a machine than it is to a person.",
+    "Whether a machine can be a fairer judge than a tired recruiter at the end of a long day remains an open question. What is already clear is that the first listener to hear your answers may not be a person at all — and that it is worth finding out, before you press “record,” who or what will be listening."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 0,
+      "alt": "A woman in a black jacket sits at a glass table with a sheet of paper, talking to an interviewer seen from behind",
+      "source": "commons:File:Woman on a Job Interview - 38826218972.jpg",
+      "licence": "CC BY-SA 2.0",
+      "author": "amtec_photos",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woman_on_a_Job_Interview_-_38826218972.jpg",
+      "caption": "The interview most of us still picture: two people, one table and a face to read. In a growing number of first interviews, the other chair is empty.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "to count down",
+      "definition": "to count backward to zero",
+      "match": "counts down"
+    },
+    {
+      "term": "nod",
+      "definition": "a small movement of the head up and down, to show that you agree or understand"
+    },
+    {
+      "term": "small talk",
+      "definition": "polite conversation about unimportant things"
+    },
+    {
+      "term": "respondent",
+      "definition": "a person who answers the questions in a survey",
+      "match": "respondents"
+    },
+    {
+      "term": "in advance",
+      "definition": "before something happens"
+    },
+    {
+      "term": "to withdraw",
+      "definition": "to stop taking part in something",
+      "match": "withdrawn"
+    },
+    {
+      "term": "job posting",
+      "definition": "an advertisement for a job, usually online"
+    },
+    {
+      "term": "to rank",
+      "definition": "to put people or things in order, from best to worst",
+      "match": "rank"
+    },
+    {
+      "term": "recruiter",
+      "definition": "a person whose job is finding people to work for a company"
+    },
+    {
+      "term": "solid",
+      "definition": "(of evidence) strong and reliable"
+    },
+    {
+      "term": "to disadvantage",
+      "definition": "to put someone in a worse position than others",
+      "match": "disadvantage"
+    },
+    {
+      "term": "field",
+      "definition": "an area of work or study"
+    },
+    {
+      "term": "consent",
+      "definition": "permission for something to happen"
+    },
+    {
+      "term": "follow-up question",
+      "definition": "a question that continues from an answer",
+      "match": "follow-up questions"
+    },
+    {
+      "term": "to assess",
+      "definition": "to judge the quality or value of something",
+      "match": "assessed"
+    },
+    {
+      "term": "out loud",
+      "definition": "in a voice that other people can hear"
+    },
+    {
+      "term": "vague",
+      "definition": "not clear or specific"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-machine-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "am1",
+          "prompt": "What is missing from the AI interview described at the start?",
+          "options": [
+            "A timer",
+            "A face to read, and small talk",
+            "Questions"
+          ],
+          "answerIndex": 1,
+          "explanation": "“There is no face to read, no nod of encouragement, no small talk about the traffic.”"
+        },
+        {
+          "id": "am2",
+          "prompt": "According to the Greenhouse survey, what share of American respondents had been interviewed by an AI?",
+          "options": [
+            "63%",
+            "38%",
+            "70%"
+          ],
+          "answerIndex": 0,
+          "explanation": "“In the United States, 63% of respondents said they had been interviewed by an AI.”"
+        },
+        {
+          "id": "am3",
+          "prompt": "What did seven in ten of those evaluated by AI say?",
+          "options": [
+            "That they had enjoyed the experience",
+            "That the use of AI had not been made clear to them in advance",
+            "That they had withdrawn from the process"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Seven in ten said this had not been made clear to them in advance.”"
+        },
+        {
+          "id": "am4",
+          "prompt": "Why do employers use AI interviews, according to the text?",
+          "options": [
+            "Software can interview every applicant at any hour and rank them",
+            "The law requires it",
+            "Candidates prefer them"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Software can be used to interview every applicant, at any hour and in any time zone, and to rank them.”"
+        },
+        {
+          "id": "am5",
+          "prompt": "Why were facial-analysis tools criticized?",
+          "options": [
+            "They were too slow",
+            "There was no solid evidence linking expressions to job performance, and they could disadvantage some people",
+            "They were too expensive"
+          ],
+          "answerIndex": 1,
+          "explanation": "Critics argued there was no solid scientific evidence, and that the tools could disadvantage people who were not well represented in the training data."
+        },
+        {
+          "id": "am6",
+          "prompt": "What must employers in Illinois do?",
+          "options": [
+            "Use only human interviewers",
+            "Tell applicants that AI may be used, explain how it works and get their consent",
+            "Pay candidates for their time"
+          ],
+          "answerIndex": 1,
+          "explanation": "They must tell applicants, explain how it works and obtain their consent before the interview."
+        },
+        {
+          "id": "am7",
+          "prompt": "What do many candidates find hardest about AI interviews?",
+          "options": [
+            "The silence: nothing reacts to them",
+            "The difficult questions",
+            "The long wait for results"
+          ],
+          "answerIndex": 0,
+          "explanation": "“The hardest part is not the fairness of the system but the silence.”"
+        },
+        {
+          "id": "am8",
+          "prompt": "What does the writer advise candidates to do?",
+          "options": [
+            "Refuse every AI interview",
+            "Ask how answers will be assessed, practice out loud and give specific examples",
+            "Look at their own face on the screen"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ask how answers will be assessed, practice out loud with a timer, look at the camera and give evidence."
+        }
+      ]
+    },
+    {
+      "id": "b2-machine-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "amt1",
+          "statement": "The Greenhouse survey included job seekers from five countries.",
+          "answer": true,
+          "explanation": "True — the United States, the United Kingdom, Germany, Australia and Ireland."
+        },
+        {
+          "id": "amt2",
+          "statement": "HireVue still uses facial analysis.",
+          "answer": false,
+          "explanation": "False — in January 2021 it announced that it had stopped."
+        },
+        {
+          "id": "amt3",
+          "statement": "The Illinois law has been in force since 2020.",
+          "answer": true,
+          "explanation": "True — since January 1, 2020."
+        },
+        {
+          "id": "amt4",
+          "statement": "According to the text, it is easy to sound warm and funny when you talk to a recording.",
+          "answer": false,
+          "explanation": "False — “it is surprisingly hard to sound warm, funny or convincing when nothing comes back.”"
+        },
+        {
+          "id": "amt5",
+          "statement": "The candidates in the survey felt bias from AI interviewers much more often than from humans.",
+          "answer": false,
+          "explanation": "False — they reported it “at almost the same rates.”"
+        },
+        {
+          "id": "amt6",
+          "statement": "The writer says it has been proven that machines are fairer judges than recruiters.",
+          "answer": false,
+          "explanation": "False — it “remains an open question.”"
+        }
+      ]
+    },
+    {
+      "id": "b2-machine-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word or phrase from the text.",
+      "items": [
+        {
+          "id": "amv1",
+          "prompt": "38% of candidates had ___ from a hiring process.",
+          "answers": [
+            "withdrawn"
+          ],
+          "options": [
+            "ranked",
+            "withdrawn",
+            "assessed"
+          ],
+          "explanation": "To withdraw from something is to stop taking part in it."
+        },
+        {
+          "id": "amv2",
+          "prompt": "Software can ___ applicants before a recruiter gets involved.",
+          "answers": [
+            "rank"
+          ],
+          "options": [
+            "rank",
+            "nod",
+            "withdraw"
+          ],
+          "explanation": "To rank is to put in order, from best to worst."
+        },
+        {
+          "id": "amv3",
+          "prompt": "There was no ___ scientific evidence linking a smile to job performance.",
+          "answers": [
+            "solid"
+          ],
+          "options": [
+            "vague",
+            "solid",
+            "small"
+          ],
+          "explanation": "Solid evidence is strong and reliable."
+        },
+        {
+          "id": "amv4",
+          "prompt": "Employers in Illinois must obtain the applicant's ___ before the interview.",
+          "answers": [
+            "consent"
+          ],
+          "options": [
+            "nod",
+            "field",
+            "consent"
+          ],
+          "explanation": "Consent is permission."
+        },
+        {
+          "id": "amv5",
+          "prompt": "Practice answering ___ with a timer.",
+          "answers": [
+            "out loud"
+          ],
+          "options": [
+            "out loud",
+            "out of loud",
+            "on loud"
+          ],
+          "explanation": "Out loud = in a voice other people can hear."
+        },
+        {
+          "id": "amv6",
+          "prompt": "A ___ answer is no more impressive to a machine than it is to a person.",
+          "answers": [
+            "vague"
+          ],
+          "options": [
+            "solid",
+            "vague",
+            "specific"
+          ],
+          "explanation": "Vague means not clear or specific — the opposite of what the writer recommends."
+        }
+      ]
+    },
+    {
+      "id": "b2-machine-passive",
+      "type": "fill-blank",
+      "title": "The Passive and Reported Speech",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "amg1",
+          "prompt": "Every candidate ___ the same questions in the same way.",
+          "answers": [
+            "is asked"
+          ],
+          "options": [
+            "asks",
+            "is asking",
+            "is asked"
+          ],
+          "explanation": "The candidate receives the questions: the passive, is asked."
+        },
+        {
+          "id": "amg2",
+          "prompt": "In the late 2010s, some systems were reported ___ facial expressions.",
+          "answers": [
+            "to analyze"
+          ],
+          "options": [
+            "to analyze",
+            "analyzing",
+            "that analyze"
+          ],
+          "explanation": "Be reported + to + verb."
+        },
+        {
+          "id": "amg3",
+          "prompt": "Applicants must ___ before the interview that AI may be used.",
+          "answers": [
+            "be told"
+          ],
+          "options": [
+            "tell",
+            "be told",
+            "be telling"
+          ],
+          "explanation": "A modal passive: must be + past participle."
+        },
+        {
+          "id": "amg4",
+          "prompt": "She asked how her answers ___.",
+          "answers": [
+            "would be assessed"
+          ],
+          "options": [
+            "would they be assessed",
+            "would assessed",
+            "would be assessed"
+          ],
+          "explanation": "A reported question has normal word order, and the passive needs be: would be assessed."
+        },
+        {
+          "id": "amg5",
+          "prompt": "Since 2020, employers in Illinois ___ to obtain the applicant's consent.",
+          "answers": [
+            "have been required"
+          ],
+          "options": [
+            "have been required",
+            "have required",
+            "are requiring"
+          ],
+          "explanation": "The law requires the employers: the present perfect passive, have been required."
+        },
+        {
+          "id": "amg6",
+          "prompt": "It ___ by employers that AI interviews are fairer.",
+          "answers": [
+            "is often argued"
+          ],
+          "options": [
+            "often argues",
+            "is often arguing",
+            "is often argued"
+          ],
+          "explanation": "It is argued … that: an impersonal passive."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Have you ever been interviewed by software, or recorded answers for a video interview? How did it feel?",
+    "Can an AI judge candidates more fairly than a tired human recruiter? Why or why not?",
+    "Should companies always tell candidates when AI is used? What else should they tell them?",
+    "Would you withdraw from a hiring process because it included an AI interview? Why or why not?",
+    "Write about 180 words: a short guide for a friend who has an AI interview next week. Use the passive at least three times."
+  ],
+  "audio": {
+    "duration_label": "3:19"
+  }
+}

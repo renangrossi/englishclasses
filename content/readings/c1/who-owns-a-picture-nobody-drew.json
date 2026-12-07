@@ -1,0 +1,488 @@
+{
+  "id": "c1-reading-who-owns-a-picture-nobody-drew",
+  "level": "C1",
+  "slug": "who-owns-a-picture-nobody-drew",
+  "topic": "tech",
+  "title": "Who Owns a Picture Nobody Drew?",
+  "subtitle": "A monkey, a machine and a comic book have forced the law to say out loud something it had always taken for granted: that an author has to be human.",
+  "description": "A C1 reading and listening text about who owns a picture when no human made it: a macaque's selfie in Indonesia, a court case brought in the monkey's name, an AI refused authorship all the way to the Supreme Court, and a comic book whose pictures were not protected. Inversion, cleft sentences and the language of legal argument, with comprehension, true-or-false, vocabulary and matching exercises.",
+  "source": "authored for this site from the US Copyright Office's Compendium (December 2014), its decision on Zarya of the Dawn (February 2023) and its 2025 report on copyrightability, and the court records of Naruto v. Slater (9th Cir. 2018) and Thaler v. Perlmutter (D.D.C. 2023; D.C. Cir. 2025; certiorari denied 2026)",
+  "provenance": "new",
+  "grammar": [
+    "present-perfect",
+    "passive",
+    "past-simple",
+    "modals"
+  ],
+  "passage": [
+    "In 2011, in a forest on the Indonesian island of Sulawesi, a crested black macaque got hold of a camera belonging to the British wildlife photographer David Slater and pressed the shutter — repeatedly. Most of the frames were blurry. One was not: a grinning, wide-eyed face, perfectly in focus, staring straight into the lens. Few photographs of an animal have traveled so far. Fewer still have caused so much legal trouble.",
+    "The question it raised sounds like a riddle: who owns a picture that no person took? Slater argued that he did. He had traveled to Indonesia, spent time with the animals and set up the equipment, and the image existed only because of his work. Wikimedia Commons, which hosted the photograph, disagreed and refused his requests to remove it. No human had taken the picture, it reasoned, so no human held the copyright, and the image was in the public domain.",
+    "In December 2014, the US Copyright Office made its own position plain. Its manual of practice stated that the Office would not register works produced by nature, animals or plants, and among its examples, with no further comment, was “a photograph taken by a monkey.”",
+    "That might have been the end of the matter, had an animal-rights group not decided to argue the opposite. In 2015, PETA sued Slater in federal court in California on the macaque's behalf, claiming that the copyright belonged to the monkey itself, which it called Naruto. The case wound its way up to the Ninth Circuit Court of Appeals, which ruled in April 2018 that animals cannot sue for copyright infringement, since the Copyright Act gives them no standing to do so. Whether a monkey could ever be an author was a question the court did not need to answer. It hovered over the case all the same.",
+    "Then came the machines. In 2018, the computer scientist Stephen Thaler applied to register a picture called *A Recent Entrance to Paradise*. The author named on his application was not Thaler himself but the “Creativity Machine,” an AI system he had built, which he said had created the image on its own.",
+    "The Copyright Office refused, and the courts agreed with it at every level. “Human authorship is a bedrock requirement of copyright,” a federal judge in Washington wrote in 2023. In March 2025, the Court of Appeals for the D.C. Circuit affirmed that decision, and on March 2, 2026, the Supreme Court declined to hear the case. Under American law, only a human can be an author.",
+    "Not every case is so tidy. In 2022, the artist Kris Kashtanova registered a comic book, *Zarya of the Dawn*, whose pictures had been generated with the image tool Midjourney. In February 2023, having learned how the images had been made, the Copyright Office narrowed the registration: the text Kashtanova had written was protected, and so was the selection and arrangement of the pictures on the page, but the pictures themselves were not. Typing a description, however detailed, did not in the Office's view give a person enough control over what the machine produced. It confirmed that position in a 2025 report: prompts alone, it concluded, are generally not enough.",
+    "Why should it matter whose finger was on the button? The answer lies in what copyright is for. The US Constitution gives Congress the power to protect the work of authors “to promote the Progress of Science and useful Arts” — in other words, to give people a reason to create. A monkey does not need that reason, and neither, presumably, does a machine. Copyright, on this view, is a bargain struck with people: a limited monopoly, offered in exchange for the effort of making something new.",
+    "The difficulty is that the bargain is getting harder to apply. Between a one-line prompt and a painting made stroke by stroke lies an enormous gray zone — photographs retouched with AI tools, songs built on generated drafts, illustrations corrected by hand — and nobody can yet say precisely where in that zone a human becomes an author. The courts are likely to spend years drawing that line.",
+    "One small consequence of all this can be seen alongside this text. Because the law does not recognize the macaque as an author, and because Slater did not press the shutter, Wikimedia Commons treats the famous selfie as belonging to no one — which is why it can be reproduced here, free of charge, without anyone's permission. Slater has long disputed that view. The monkey has not been asked."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 0,
+      "alt": "A close-up of a black crested macaque grinning into the camera, its amber eyes wide open, with green leaves behind it",
+      "source": "commons:File:Macaca nigra self-portrait large.jpg",
+      "caption": "The selfie: a crested black macaque on Sulawesi, 2011. Wikimedia Commons, where this copy comes from, treats it as belonging to no one.",
+      "relation": "depicts"
+    },
+    {
+      "src": "02.jpg",
+      "after": 4,
+      "alt": "A dreamlike picture of railroad tracks running into a tunnel overgrown with green and purple leaves",
+      "source": "commons:File:A Recent Entrance to Paradise.jpg",
+      "caption": "*A Recent Entrance to Paradise*, the picture Stephen Thaler said his Creativity Machine made on its own. The courts would not accept the machine as its author.",
+      "relation": "depicts"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "to get hold of",
+      "definition": "to take or obtain something, often by chance",
+      "match": "got hold of"
+    },
+    {
+      "term": "shutter",
+      "definition": "the part of a camera that opens for a moment to let in light when you take a picture"
+    },
+    {
+      "term": "blurry",
+      "definition": "not clear; out of focus"
+    },
+    {
+      "term": "to grin",
+      "definition": "to smile widely",
+      "match": "grinning"
+    },
+    {
+      "term": "riddle",
+      "definition": "a question or problem that is puzzling and hard to answer"
+    },
+    {
+      "term": "public domain",
+      "definition": "the status of works that nobody owns, so that anyone may use them freely"
+    },
+    {
+      "term": "to make something plain",
+      "definition": "to make something completely clear",
+      "match": "made its own position plain"
+    },
+    {
+      "term": "on someone's behalf",
+      "definition": "for someone, as their representative",
+      "match": "on the macaque's behalf"
+    },
+    {
+      "term": "to wind its way",
+      "definition": "to move slowly along a long, complicated path",
+      "match": "wound its way"
+    },
+    {
+      "term": "standing",
+      "definition": "(in law) the right to bring a case to court"
+    },
+    {
+      "term": "to hover",
+      "definition": "(here) to remain present without being settled",
+      "match": "hovered"
+    },
+    {
+      "term": "bedrock",
+      "definition": "the most basic principle, on which everything else rests"
+    },
+    {
+      "term": "to affirm",
+      "definition": "(in law) to confirm the decision of a lower court",
+      "match": "affirmed"
+    },
+    {
+      "term": "tidy",
+      "definition": "(here) simple and easy to settle"
+    },
+    {
+      "term": "to narrow",
+      "definition": "to make more limited",
+      "match": "narrowed"
+    },
+    {
+      "term": "to strike a bargain",
+      "definition": "to make an agreement in which each side gets something",
+      "match": "bargain struck"
+    },
+    {
+      "term": "gray zone",
+      "definition": "an area where the rules are unclear"
+    },
+    {
+      "term": "to dispute",
+      "definition": "to argue that something is not true or not right",
+      "match": "disputed"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-picture-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "pn1",
+          "prompt": "What made the macaque's photograph a legal problem?",
+          "options": [
+            "It was taken without permission in a national park",
+            "No person had pressed the shutter",
+            "It was the first photo ever taken on Sulawesi"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Who owns a picture that no person took?”"
+        },
+        {
+          "id": "pn2",
+          "prompt": "Why did Slater believe the copyright was his?",
+          "options": [
+            "He had traveled there, spent time with the animals and set up the equipment",
+            "He had bought the monkey",
+            "The Copyright Office had told him so"
+          ],
+          "answerIndex": 0,
+          "explanation": "“The image existed only because of his work.”"
+        },
+        {
+          "id": "pn3",
+          "prompt": "What did the US Copyright Office say in December 2014?",
+          "options": [
+            "It would not register works produced by animals, and gave a photograph taken by a monkey as an example",
+            "It would register the selfie in the monkey's name",
+            "It would register the selfie in Slater's name"
+          ],
+          "answerIndex": 0,
+          "explanation": "Among its examples was “a photograph taken by a monkey.”"
+        },
+        {
+          "id": "pn4",
+          "prompt": "On what basis did the Ninth Circuit rule against PETA's case?",
+          "options": [
+            "The photograph was too blurry to protect",
+            "The Copyright Act gives animals no standing to sue",
+            "Slater had already sold the photograph"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Animals cannot sue for copyright infringement, since the Copyright Act gives them no standing to do so.”"
+        },
+        {
+          "id": "pn5",
+          "prompt": "Who did Stephen Thaler name as the author of A Recent Entrance to Paradise?",
+          "options": [
+            "Himself",
+            "The Creativity Machine",
+            "Midjourney"
+          ],
+          "answerIndex": 1,
+          "explanation": "“The author named on his application was not Thaler himself but the ‘Creativity Machine.’”"
+        },
+        {
+          "id": "pn6",
+          "prompt": "What remained protected in Zarya of the Dawn?",
+          "options": [
+            "Only the pictures",
+            "The text, and the selection and arrangement of the pictures",
+            "Nothing at all"
+          ],
+          "answerIndex": 1,
+          "explanation": "“The text … was protected, and so was the selection and arrangement of the pictures on the page.”"
+        },
+        {
+          "id": "pn7",
+          "prompt": "According to the text, what is copyright for?",
+          "options": [
+            "To give people a reason to create, in exchange for a limited monopoly",
+            "To protect every image ever made",
+            "To let governments decide what counts as art"
+          ],
+          "answerIndex": 0,
+          "explanation": "“To give people a reason to create … a limited monopoly, offered in exchange for the effort of making something new.”"
+        },
+        {
+          "id": "pn8",
+          "prompt": "Why can the monkey selfie be reproduced alongside this text?",
+          "options": [
+            "Slater gave permission",
+            "Wikimedia Commons treats it as belonging to no one",
+            "PETA bought the rights"
+          ],
+          "answerIndex": 1,
+          "explanation": "Commons treats it as public domain, so no permission is needed."
+        }
+      ]
+    },
+    {
+      "id": "c1-picture-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "pnt1",
+          "statement": "Every frame the macaque took was in focus.",
+          "answer": false,
+          "explanation": "False — “Most of the frames were blurry.”"
+        },
+        {
+          "id": "pnt2",
+          "statement": "PETA called the macaque Naruto.",
+          "answer": true,
+          "explanation": "True — “the monkey itself, which it called Naruto.”"
+        },
+        {
+          "id": "pnt3",
+          "statement": "The Ninth Circuit decided that a monkey can never be an author.",
+          "answer": false,
+          "explanation": "False — it decided that animals cannot sue; whether a monkey could be an author “was a question the court did not need to answer.”"
+        },
+        {
+          "id": "pnt4",
+          "statement": "The Supreme Court declined to hear Thaler's case.",
+          "answer": true,
+          "explanation": "True — on March 2, 2026."
+        },
+        {
+          "id": "pnt5",
+          "statement": "According to the Copyright Office, detailed prompts are generally enough to make you the author of an AI-generated image.",
+          "answer": false,
+          "explanation": "False — “prompts alone, it concluded, are generally not enough.”"
+        },
+        {
+          "id": "pnt6",
+          "statement": "Slater accepts that the selfie belongs to no one.",
+          "answer": false,
+          "explanation": "False — “Slater has long disputed that view.”"
+        }
+      ]
+    },
+    {
+      "id": "c1-picture-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word from the text.",
+      "items": [
+        {
+          "id": "pnv1",
+          "prompt": "Most of the frames were ___ — out of focus.",
+          "answers": [
+            "blurry"
+          ],
+          "options": [
+            "tidy",
+            "blurry",
+            "plain"
+          ],
+          "explanation": "Blurry means not clear, out of focus."
+        },
+        {
+          "id": "pnv2",
+          "prompt": "PETA sued Slater on the macaque's ___.",
+          "answers": [
+            "behalf"
+          ],
+          "options": [
+            "standing",
+            "behalf",
+            "domain"
+          ],
+          "explanation": "On someone's behalf = as their representative."
+        },
+        {
+          "id": "pnv3",
+          "prompt": "Animals have no ___ to sue under the Copyright Act.",
+          "answers": [
+            "standing"
+          ],
+          "options": [
+            "standing",
+            "bedrock",
+            "shutter"
+          ],
+          "explanation": "In law, standing is the right to bring a case."
+        },
+        {
+          "id": "pnv4",
+          "prompt": "Human authorship is a ___ requirement of copyright.",
+          "answers": [
+            "bedrock"
+          ],
+          "options": [
+            "blurry",
+            "gray",
+            "bedrock"
+          ],
+          "explanation": "Bedrock = the most basic principle, on which everything else rests."
+        },
+        {
+          "id": "pnv5",
+          "prompt": "The Office ___ the registration to the text and the arrangement.",
+          "answers": [
+            "narrowed"
+          ],
+          "options": [
+            "narrowed",
+            "affirmed",
+            "hovered"
+          ],
+          "explanation": "To narrow = to make more limited."
+        },
+        {
+          "id": "pnv6",
+          "prompt": "Between a prompt and a painting lies an enormous gray ___.",
+          "answers": [
+            "zone"
+          ],
+          "options": [
+            "domain",
+            "zone",
+            "field"
+          ],
+          "explanation": "A gray zone is an area where the rules are unclear."
+        }
+      ]
+    },
+    {
+      "id": "c1-picture-grammar",
+      "type": "fill-blank",
+      "title": "Inversion, Clefts and Participles",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "png1",
+          "prompt": "That might have been the end of the matter, ___ an animal-rights group not decided to argue the opposite.",
+          "answers": [
+            "had"
+          ],
+          "options": [
+            "if",
+            "had",
+            "has"
+          ],
+          "explanation": "Conditional inversion: had … not decided = if … had not decided."
+        },
+        {
+          "id": "png2",
+          "prompt": "___ the court did not need to decide was whether a monkey could be an author.",
+          "answers": [
+            "What"
+          ],
+          "options": [
+            "That",
+            "Which",
+            "What"
+          ],
+          "explanation": "A cleft sentence: What X did not need to decide was …"
+        },
+        {
+          "id": "png3",
+          "prompt": "Only in 2026 ___ the case finally end, when the Supreme Court declined to hear it.",
+          "answers": [
+            "did"
+          ],
+          "options": [
+            "did",
+            "was",
+            "has"
+          ],
+          "explanation": "After a fronted only-phrase, the auxiliary comes before the subject: only in 2026 did the case end."
+        },
+        {
+          "id": "png4",
+          "prompt": "Having learned how the images ___, the Office narrowed the registration.",
+          "answers": [
+            "had been made"
+          ],
+          "options": [
+            "had made",
+            "had been made",
+            "were making"
+          ],
+          "explanation": "The images did not make anything; they were made: the past perfect passive."
+        },
+        {
+          "id": "png5",
+          "prompt": "Copyright is a bargain ___ with people.",
+          "answers": [
+            "struck"
+          ],
+          "options": [
+            "striking",
+            "strike",
+            "struck"
+          ],
+          "explanation": "A reduced passive: a bargain (that is) struck with people."
+        },
+        {
+          "id": "png6",
+          "prompt": "A monkey does not need that reason, and neither, presumably, ___ a machine.",
+          "answers": [
+            "does"
+          ],
+          "options": [
+            "is",
+            "does",
+            "has"
+          ],
+          "explanation": "Neither + auxiliary + subject, repeating the auxiliary of the first clause: does not → neither does."
+        }
+      ]
+    },
+    {
+      "id": "c1-picture-match",
+      "type": "matching",
+      "title": "Who Decided What",
+      "instructions": "Match each decision with what it said.",
+      "items": [
+        {
+          "id": "pnm1",
+          "pairs": [
+            {
+              "left": "The Copyright Office's manual (2014)",
+              "right": "Works produced by animals will not be registered."
+            },
+            {
+              "left": "Naruto v. Slater (2018)",
+              "right": "Animals cannot sue under the Copyright Act."
+            },
+            {
+              "left": "The Thaler case (2023–2026)",
+              "right": "Only a human can be an author."
+            },
+            {
+              "left": "Zarya of the Dawn (2023)",
+              "right": "The text and the arrangement are protected; the generated pictures are not."
+            },
+            {
+              "left": "Wikimedia Commons",
+              "right": "The selfie belongs to no one."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Should the monkey selfie belong to David Slater? Why or why not?",
+    "Where would you draw the line between a tool that helps an artist and a tool that replaces one?",
+    "If copyright exists to give people a reason to create, does work made mostly by AI need it?",
+    "Have you ever made an image or a text with an AI tool? Who do you think owns the result?",
+    "Write about 250 words arguing for or against giving copyright protection to works made mostly by AI."
+  ],
+  "audio": {
+    "duration_label": "4:43"
+  }
+}

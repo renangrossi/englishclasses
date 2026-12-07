@@ -1,0 +1,333 @@
+{
+  "id": "a1-reading-a-job-interview",
+  "level": "A1",
+  "slug": "a-job-interview",
+  "topic": "interviews",
+  "title": "Ana's Job Interview",
+  "subtitle": "Ten minutes to wait, three questions, three languages — and one surprise about the start of the day.",
+  "description": "An A1 reading and listening text about a job interview: the questions, the answers, and how Ana feels before and after. Questions in the present simple and the present continuous, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "female",
+  "grammar": [
+    "present-continuous",
+    "questions",
+    "present-simple"
+  ],
+  "passage": [
+    "Today is a big day for Ana Costa. She has a job interview at nine o'clock. Now it is ten to nine, and she is waiting in a small room. She is nervous. Her hands are cold.",
+    "The door opens, and a woman smiles at her. “Good morning. I'm Karen Lee. Please come in and sit down.”",
+    "“Thank you. I'm Ana. Nice to meet you.”",
+    "Karen has a lot of questions. “Where do you live?” “What do you do now?” “Why do you want this job?”",
+    "Ana answers every question. She lives in Newark with her sister. She works in a supermarket, and she starts at six o'clock every morning. She likes the people there, but she wants a job in an office. She speaks three languages: Portuguese, Spanish and English.",
+    "“Three languages? That is very good for this job,” Karen says. “Our customers call from many countries.”",
+    "At the end, Karen asks, “Do you have any questions for me?” Ana has one question: “What time does the workday start?” “At nine o'clock,” Karen says. Ana smiles. For her, nine o'clock is very late!",
+    "Karen stands up. “Thank you, Ana. We always call people on Friday.”",
+    "Now Ana is walking to the bus stop. She is not nervous now. She is happy, and she is thinking about Friday."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 3,
+      "alt": "A young man in a suit talks to a woman across a table with papers on it, in a big room with people at other tables",
+      "source": "commons:File:Job interview 0001.jpg",
+      "licence": "CC BY 2.0",
+      "author": "bpsusf",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Job_interview_0001.jpg",
+      "caption": "Job interviews at many tables in one big room. Ana's interview is in a small office, but the questions are the same: Where do you live? Why do you want this job?",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "job interview",
+      "definition": "a meeting where a company asks you questions for a job"
+    },
+    {
+      "term": "to wait",
+      "definition": "to stay in a place until something happens",
+      "match": "waiting"
+    },
+    {
+      "term": "supermarket",
+      "definition": "a big store that sells food and things for the home"
+    },
+    {
+      "term": "office",
+      "definition": "a room or building where people work at desks"
+    },
+    {
+      "term": "language",
+      "definition": "English, Spanish and Portuguese are languages",
+      "match": "languages"
+    },
+    {
+      "term": "customer",
+      "definition": "a person who buys from a company or a store",
+      "match": "customers"
+    },
+    {
+      "term": "bus stop",
+      "definition": "the place where people wait for a bus"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-interview-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "ai1",
+          "prompt": "What time is Ana's interview?",
+          "options": [
+            "At ten to nine",
+            "At nine o'clock",
+            "At six o'clock"
+          ],
+          "answerIndex": 1,
+          "explanation": "“She has a job interview at nine o'clock.” At ten to nine she is waiting."
+        },
+        {
+          "id": "ai2",
+          "prompt": "How does Ana feel before the interview?",
+          "options": [
+            "Bored",
+            "Angry",
+            "Nervous"
+          ],
+          "answerIndex": 2,
+          "explanation": "“She is nervous. Her hands are cold.”"
+        },
+        {
+          "id": "ai3",
+          "prompt": "Where does Ana work now?",
+          "options": [
+            "In a supermarket",
+            "In an office",
+            "At a school"
+          ],
+          "answerIndex": 0,
+          "explanation": "“She works in a supermarket.”"
+        },
+        {
+          "id": "ai4",
+          "prompt": "Why are Ana's three languages good for this job?",
+          "options": [
+            "Karen speaks Spanish",
+            "The customers call from many countries",
+            "The office is in Brazil"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Our customers call from many countries.”"
+        },
+        {
+          "id": "ai5",
+          "prompt": "Why does Ana smile at the end of the interview?",
+          "options": [
+            "Karen gives her the job",
+            "For her, nine o'clock is a late start",
+            "She sees her sister"
+          ],
+          "answerIndex": 1,
+          "explanation": "She starts at six every morning now, so nine o'clock is very late for her."
+        },
+        {
+          "id": "ai6",
+          "prompt": "When does the company call people?",
+          "options": [
+            "Today",
+            "On Friday",
+            "Next month"
+          ],
+          "answerIndex": 1,
+          "explanation": "“We always call people on Friday.”"
+        }
+      ]
+    },
+    {
+      "id": "a1-interview-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "at1",
+          "statement": "Ana lives in Newark with her sister.",
+          "answer": true,
+          "explanation": "True — “She lives in Newark with her sister.”"
+        },
+        {
+          "id": "at2",
+          "statement": "Ana starts work at nine o'clock every morning now.",
+          "answer": false,
+          "explanation": "False — she starts at six o'clock every morning."
+        },
+        {
+          "id": "at3",
+          "statement": "Ana wants a job in an office.",
+          "answer": true,
+          "explanation": "True — “she wants a job in an office.”"
+        },
+        {
+          "id": "at4",
+          "statement": "Ana has three questions for Karen.",
+          "answer": false,
+          "explanation": "False — “Ana has one question.”"
+        },
+        {
+          "id": "at5",
+          "statement": "After the interview, Ana is still very nervous.",
+          "answer": false,
+          "explanation": "False — “She is not nervous now. She is happy.”"
+        }
+      ]
+    },
+    {
+      "id": "a1-interview-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "av1",
+          "prompt": "A person who buys from a company is a ___.",
+          "options": [
+            "customer",
+            "boss",
+            "sister"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Our customers call from many countries.”"
+        },
+        {
+          "id": "av2",
+          "prompt": "A little afraid before something important is ___.",
+          "options": [
+            "late",
+            "nervous",
+            "happy"
+          ],
+          "answerIndex": 1,
+          "explanation": "Before the interview Ana is nervous."
+        },
+        {
+          "id": "av3",
+          "prompt": "A room where people work at desks is an ___.",
+          "options": [
+            "office",
+            "bus stop",
+            "supermarket"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ana wants a job in an office."
+        },
+        {
+          "id": "av4",
+          "prompt": "English, Spanish and Portuguese are ___.",
+          "options": [
+            "countries",
+            "questions",
+            "languages"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ana speaks three languages."
+        },
+        {
+          "id": "av5",
+          "prompt": "The place where people wait for a bus is a ___.",
+          "options": [
+            "door",
+            "bus stop",
+            "job interview"
+          ],
+          "answerIndex": 1,
+          "explanation": "After the interview, Ana walks to the bus stop."
+        }
+      ]
+    },
+    {
+      "id": "a1-interview-questions",
+      "type": "fill-blank",
+      "title": "Interview Questions",
+      "instructions": "Complete the questions from the interview.",
+      "items": [
+        {
+          "id": "aq1",
+          "prompt": "Where ___ you live?",
+          "answers": [
+            "do"
+          ],
+          "options": [
+            "do",
+            "does",
+            "are"
+          ],
+          "explanation": "A question in the present simple with you: do."
+        },
+        {
+          "id": "aq2",
+          "prompt": "What ___ you do now?",
+          "answers": [
+            "do"
+          ],
+          "options": [
+            "are",
+            "do",
+            "does"
+          ],
+          "explanation": "With you: do. The second do is the main verb."
+        },
+        {
+          "id": "aq3",
+          "prompt": "Why ___ you want this job?",
+          "answers": [
+            "do"
+          ],
+          "options": [
+            "does",
+            "is",
+            "do"
+          ],
+          "explanation": "With you: do."
+        },
+        {
+          "id": "aq4",
+          "prompt": "What time ___ the workday start?",
+          "answers": [
+            "does"
+          ],
+          "options": [
+            "do",
+            "does",
+            "is"
+          ],
+          "explanation": "The work day = it: does."
+        },
+        {
+          "id": "aq5",
+          "prompt": "___ you have any questions for me?",
+          "answers": [
+            "Do"
+          ],
+          "options": [
+            "Do",
+            "Does",
+            "Are"
+          ],
+          "explanation": "A yes/no question with you starts with Do."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Do you get nervous before an interview or an exam? What do you do?",
+    "Ana speaks three languages. Which languages do you speak? Which one is the most useful for your work?",
+    "What questions do people ask in a job interview in your country?",
+    "Write five questions for a job interview, and your answers to them."
+  ],
+  "audio": {
+    "duration_label": "1:54"
+  }
+}

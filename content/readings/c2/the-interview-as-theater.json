@@ -1,0 +1,443 @@
+{
+  "id": "c2-reading-the-interview-as-theater",
+  "level": "C2",
+  "slug": "the-interview-as-theater",
+  "topic": "interviews",
+  "title": "The Interview as Theater",
+  "subtitle": "Job interviews have always been performances. What changes when the script can be written — and even prompted, live — by a machine?",
+  "description": "A C2 reading and listening essay that reads the job interview through Erving Goffman's idea of social life as theater, and asks what happens to the performance when answers can be drafted, or prompted live, by a machine. Inversion, cleft sentences and hedged argument, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; it draws on Erving Goffman, The Presentation of Self in Everyday Life (1956)",
+  "provenance": "new",
+  "grammar": [
+    "passive",
+    "modals"
+  ],
+  "passage": [
+    "In 1956, the sociologist Erving Goffman published a slim book with an unassuming title, *The Presentation of Self in Everyday Life*, and a disquieting thesis: that social life is a kind of theater. In what he called the front region, we perform for an audience, managing the impression we make with the care of an actor; in the back region, out of view, we drop the performance, rehearse the next one and complain about the audience. A waiter is one person in the dining room and quite another in the kitchen.",
+    "Few situations fit Goffman's model as neatly as the job interview. Both parties know that a performance is under way, and both are performing. The candidate arrives with a prepared self — rehearsed anecdotes, a carefully chosen weakness, a story in which every setback leads to growth — while the interviewer, in turn, performs the company: its warmth, its standards, its professed interest in “culture.” Nobody is quite lying, and nobody is quite telling the truth. The genre has its conventions, and fluency in the genre is part of what is being assessed.",
+    "For decades, the backstage of this performance was private and largely solitary. Candidates prepared with books of model answers, with friends, with a mirror. The preparation might be elaborate, but in the room — or on the call — the candidate was alone, and whatever came out of their mouth had at least passed through their own head on the way.",
+    "That is no longer a safe assumption. Generative AI has collapsed the distance between backstage and front. Answers can be drafted, polished and memorized in minutes; cover letters arrive in such uniform fluency that recruiters complain that every applicant sounds the same. More strikingly, tools that listen to an interviewer's questions and display suggested answers on the candidate's screen in real time are openly marketed, and some candidates are reported to use them. The prompter, once hidden in a box at the edge of the stage, now sits in the actor's ear.",
+    "On the other side of the table, the audience has changed too. First-round interviews are increasingly conducted, recorded or scored by software that reads transcripts for keywords and, in some systems, rates qualities such as clarity and confidence. The result is a curious spectacle: a performance prepared with a machine's help, delivered to a machine, and reviewed, if at all, by a human who sees only a score.",
+    "Were this merely a question of cheating, the remedy would be straightforward: better detection, stricter rules, a few well-publicized disqualifications. The deeper difficulty is that the interview's evidential value has always rested on an assumption it never needed to state — that the performance, however rehearsed, was the candidate's own. Goffman's theater worked because actor and character, though distinct, shared a body. When the lines can be fed from offstage in real time, the performance ceases to be evidence of anything except the quality of the feed.",
+    "Interviewers are already adapting, and the direction of their adaptation is telling. They ask more follow-up questions, pressing past the polished first answer to the second and the third, where scripts run out. They ask candidates to think aloud, to work through a problem whose answer matters less than the route to it, to disagree and to defend the disagreement. Some employers have brought back in-person rounds — not out of nostalgia, but because a room still offers what a screen no longer guarantees: the certainty that only one person is answering.",
+    "What these adjustments have in common is a shift in what counts as authentic. The rehearsed answer, once the mark of a serious candidate, is now suspect precisely because it is rehearsed. What is prized instead is the visible process of thinking: the pause, the false start, the self-correction, the willingness to say “I don't know, but here is how I would find out.” Candidates will, of course, learn to perform these too; it would be surprising if guides to seeming spontaneous were not already being written.",
+    "Goffman would not have been surprised. In his account, sincerity was never the opposite of performance but one of its varieties — the case in which the performer is taken in by their own act. The AI-assisted interview does not bring the theater to an end; it moves the stage. The script, once the candidate's chief asset, has become cheap, and the performance has migrated to the one thing that cannot yet be generated in advance. It is the improvisation that has become the performance."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 0,
+      "alt": "A stage design: an Egyptian temple with columns, seen through the opening of a dark cave hung with plants, under a deep blue sky",
+      "source": "karl-friedrich-schinkel-stage-design-for-die-zauberflote-the-star-flaming-gate.jpeg",
+      "caption": "A stage design by Karl Friedrich Schinkel for Mozart's *The Magic Flute* in Berlin, 1816. Everything the audience sees has been planned for it — Goffman's front region, in paint.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "unassuming",
+      "definition": "modest; not trying to attract attention"
+    },
+    {
+      "term": "disquieting",
+      "definition": "causing worry or unease"
+    },
+    {
+      "term": "to rehearse",
+      "definition": "to practice a performance before giving it",
+      "match": "rehearse"
+    },
+    {
+      "term": "under way",
+      "definition": "already happening"
+    },
+    {
+      "term": "anecdote",
+      "definition": "a short, interesting story about a real event",
+      "match": "anecdotes"
+    },
+    {
+      "term": "setback",
+      "definition": "a problem that delays or reverses progress"
+    },
+    {
+      "term": "in turn",
+      "definition": "in response; as the next in a sequence"
+    },
+    {
+      "term": "professed",
+      "definition": "claimed or declared, often without proof"
+    },
+    {
+      "term": "elaborate",
+      "definition": "detailed and carefully planned"
+    },
+    {
+      "term": "to collapse",
+      "definition": "(here) to remove a distance or difference, as if folding two things together",
+      "match": "collapsed"
+    },
+    {
+      "term": "strikingly",
+      "definition": "in a way that is very noticeable"
+    },
+    {
+      "term": "prompter",
+      "definition": "in a theater, the person who whispers lines to actors who have forgotten them"
+    },
+    {
+      "term": "spectacle",
+      "definition": "an unusual or remarkable sight"
+    },
+    {
+      "term": "remedy",
+      "definition": "a solution to a problem"
+    },
+    {
+      "term": "evidential",
+      "definition": "serving as evidence"
+    },
+    {
+      "term": "telling",
+      "definition": "revealing something important (an adjective, not the verb tell)"
+    },
+    {
+      "term": "prized",
+      "definition": "highly valued"
+    },
+    {
+      "term": "to be taken in",
+      "definition": "to be deceived",
+      "match": "taken in"
+    },
+    {
+      "term": "to migrate",
+      "definition": "to move from one place to another",
+      "match": "migrated"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-theater-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "itc1",
+          "prompt": "What was Goffman's thesis?",
+          "options": [
+            "That social life is a kind of theater",
+            "That job interviews are unfair",
+            "That waiters are dishonest"
+          ],
+          "answerIndex": 0,
+          "explanation": "“A disquieting thesis: that social life is a kind of theater.”"
+        },
+        {
+          "id": "itc2",
+          "prompt": "Why does the job interview fit Goffman's model so neatly?",
+          "options": [
+            "Both sides know a performance is under way, and both are performing",
+            "Interviews take place on a stage",
+            "Interviewers are trained actors"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Both parties know that a performance is under way, and both are performing.”"
+        },
+        {
+          "id": "itc3",
+          "prompt": "What does the writer mean by “The prompter … now sits in the actor's ear”?",
+          "options": [
+            "Tools can now feed candidates answers in real time",
+            "Candidates must wear headphones in interviews",
+            "Interviewers whisper the questions"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tools that display suggested answers “in real time” have taken the prompter's place."
+        },
+        {
+          "id": "itc4",
+          "prompt": "What is the “curious spectacle” described in the fifth paragraph?",
+          "options": [
+            "A performance prepared with a machine's help, delivered to a machine and reviewed by a human who sees only a score",
+            "A candidate who refuses to answer",
+            "An interview held in a theater"
+          ],
+          "answerIndex": 0,
+          "explanation": "“A performance prepared with a machine's help, delivered to a machine, and reviewed, if at all, by a human who sees only a score.”"
+        },
+        {
+          "id": "itc5",
+          "prompt": "Why is cheating not the deepest problem, according to the writer?",
+          "options": [
+            "Because cheating is rare",
+            "Because the interview's value depended on the performance being the candidate's own",
+            "Because detection is already perfect"
+          ],
+          "answerIndex": 1,
+          "explanation": "Its evidential value “has always rested on an assumption … that the performance, however rehearsed, was the candidate's own.”"
+        },
+        {
+          "id": "itc6",
+          "prompt": "Why have some employers brought back in-person rounds?",
+          "options": [
+            "Out of nostalgia",
+            "A room still guarantees that only one person is answering",
+            "In-person interviews are cheaper"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Not out of nostalgia, but because a room still offers … the certainty that only one person is answering.”"
+        },
+        {
+          "id": "itc7",
+          "prompt": "What is now prized instead of the rehearsed answer?",
+          "options": [
+            "Longer answers",
+            "The visible process of thinking",
+            "Perfect grammar"
+          ],
+          "answerIndex": 1,
+          "explanation": "“What is prized instead is the visible process of thinking.”"
+        },
+        {
+          "id": "itc8",
+          "prompt": "What does the final sentence mean?",
+          "options": [
+            "Interviewers now judge improvisation, so improvisation is what candidates perform",
+            "Interviews should be improvised",
+            "Theater is dying"
+          ],
+          "answerIndex": 0,
+          "explanation": "With the script cheap, the performance “has migrated” to what cannot be generated in advance."
+        }
+      ]
+    },
+    {
+      "id": "c2-theater-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "itt1",
+          "statement": "Goffman's book was first published in 1956.",
+          "answer": true,
+          "explanation": "True — “In 1956, the sociologist Erving Goffman published a slim book.”"
+        },
+        {
+          "id": "itt2",
+          "statement": "According to the writer, candidates in interviews are usually lying.",
+          "answer": false,
+          "explanation": "False — “Nobody is quite lying, and nobody is quite telling the truth.”"
+        },
+        {
+          "id": "itt3",
+          "statement": "The writer claims that every candidate now uses real-time AI assistants.",
+          "answer": false,
+          "explanation": "False — “some candidates are reported to use them.”"
+        },
+        {
+          "id": "itt4",
+          "statement": "Interviewers are asking more follow-up questions.",
+          "answer": true,
+          "explanation": "True — “They ask more follow-up questions.”"
+        },
+        {
+          "id": "itt5",
+          "statement": "The writer is certain that guides to seeming spontaneous have already been published.",
+          "answer": false,
+          "explanation": "False — it is a hedge: “it would be surprising if guides … were not already being written.”"
+        },
+        {
+          "id": "itt6",
+          "statement": "For Goffman, sincerity was one kind of performance.",
+          "answer": true,
+          "explanation": "True — “sincerity was never the opposite of performance but one of its varieties.”"
+        }
+      ]
+    },
+    {
+      "id": "c2-theater-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word from the text.",
+      "items": [
+        {
+          "id": "itv1",
+          "prompt": "He published a slim book with an ___ title.",
+          "answers": [
+            "unassuming"
+          ],
+          "options": [
+            "elaborate",
+            "unassuming",
+            "evidential"
+          ],
+          "explanation": "Unassuming = modest, not trying to attract attention."
+        },
+        {
+          "id": "itv2",
+          "prompt": "Both parties know that a performance is under ___.",
+          "answers": [
+            "way"
+          ],
+          "options": [
+            "turn",
+            "view",
+            "way"
+          ],
+          "explanation": "Under way = already happening."
+        },
+        {
+          "id": "itv3",
+          "prompt": "The preparation might be ___, but in the room the candidate was alone.",
+          "answers": [
+            "elaborate"
+          ],
+          "options": [
+            "elaborate",
+            "telling",
+            "prized"
+          ],
+          "explanation": "Elaborate = detailed and carefully planned."
+        },
+        {
+          "id": "itv4",
+          "prompt": "Were this merely a question of cheating, the ___ would be straightforward.",
+          "answers": [
+            "remedy"
+          ],
+          "options": [
+            "spectacle",
+            "setback",
+            "remedy"
+          ],
+          "explanation": "A remedy is a solution to a problem."
+        },
+        {
+          "id": "itv5",
+          "prompt": "The direction of their adaptation is ___: it reveals a great deal.",
+          "answers": [
+            "telling"
+          ],
+          "options": [
+            "telling",
+            "professed",
+            "unassuming"
+          ],
+          "explanation": "Telling (adjective) = revealing something important."
+        },
+        {
+          "id": "itv6",
+          "prompt": "The performer may be ___ in by their own act.",
+          "answers": [
+            "taken"
+          ],
+          "options": [
+            "brought",
+            "taken",
+            "given"
+          ],
+          "explanation": "To be taken in = to be deceived."
+        }
+      ]
+    },
+    {
+      "id": "c2-theater-grammar",
+      "type": "fill-blank",
+      "title": "Inversion, Clefts and Hedging",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "itg1",
+          "prompt": "___ this merely a question of cheating, the remedy would be straightforward.",
+          "answers": [
+            "Were"
+          ],
+          "options": [
+            "Was",
+            "If",
+            "Were"
+          ],
+          "explanation": "Conditional inversion uses were: Were this = If this were."
+        },
+        {
+          "id": "itg2",
+          "prompt": "It is the improvisation ___ has become the performance.",
+          "answers": [
+            "that"
+          ],
+          "options": [
+            "that",
+            "what",
+            "who"
+          ],
+          "explanation": "An it-cleft: It is X that …"
+        },
+        {
+          "id": "itg3",
+          "prompt": "Goffman would not ___ surprised.",
+          "answers": [
+            "have been"
+          ],
+          "options": [
+            "be been",
+            "have been",
+            "had been"
+          ],
+          "explanation": "Would not + have + past participle for an unreal past."
+        },
+        {
+          "id": "itg4",
+          "prompt": "Answers can be drafted, polished and ___ in minutes.",
+          "answers": [
+            "memorized"
+          ],
+          "options": [
+            "memorizing",
+            "memorize",
+            "memorized"
+          ],
+          "explanation": "Three passive participles in a row: drafted, polished and memorized."
+        },
+        {
+          "id": "itg5",
+          "prompt": "It would be surprising if guides to seeming spontaneous ___ already being written.",
+          "answers": [
+            "were not"
+          ],
+          "options": [
+            "were not",
+            "are not",
+            "would not be"
+          ],
+          "explanation": "After it would be surprising if, the verb backshifts: were not."
+        },
+        {
+          "id": "itg6",
+          "prompt": "___ is prized instead is the visible process of thinking.",
+          "answers": [
+            "What"
+          ],
+          "options": [
+            "That",
+            "What",
+            "Which"
+          ],
+          "explanation": "A cleft sentence: What is prized is …"
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Is a job interview a fair test of anything other than the ability to be interviewed?",
+    "If a candidate prepares with AI but answers without help, is that different from using a book of model answers? Where would you draw the line?",
+    "What would a hiring process look like that could not be performed?",
+    "Goffman describes sincere performers as “taken in by their own act.” Can you think of an example from working life?",
+    "Write about 300 words arguing for or against allowing candidates to use AI tools openly during interviews."
+  ],
+  "audio": {
+    "duration_label": "4:42"
+  }
+}

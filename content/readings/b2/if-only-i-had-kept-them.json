@@ -1,0 +1,439 @@
+{
+  "id": "b2-reading-if-only-i-had-kept-them",
+  "level": "B2",
+  "slug": "if-only-i-had-kept-them",
+  "topic": "tech",
+  "title": "If Only I Had Kept Them",
+  "subtitle": "Everyone who has heard of bitcoin knows a story of coins sold too early. The stories say less about money than about the way we remember.",
+  "description": "A B2 reading and listening text about the bitcoins people sold or spent too early — a friend's fifty coins traded for a used car, two famous pizzas and a hard drive in a landfill — and why “I should have known” is not a lesson. Mixed and third conditionals, wish and if only, modal perfects and inversion, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; Marcus is fictional, and the price history and the stories of the pizzas and the landfill come from public reporting",
+  "provenance": "new",
+  "grammar": [
+    "present-perfect",
+    "past-simple",
+    "modals",
+    "conditionals",
+    "present-simple"
+  ],
+  "passage": [
+    "Every few months, my friend Marcus tells the same story, usually after his second coffee. In 2012, a colleague of his kept talking about a strange new kind of internet money, and Marcus, mostly out of curiosity, bought fifty bitcoins. They cost him about five hundred dollars.",
+    "In April 2013, the price shot up to more than two hundred dollars a coin, and Marcus did what seemed perfectly sensible at the time: he sold all fifty, took the ten thousand dollars and bought a used car. A good one, he always adds. Silver. In 2025, when the price passed 120,000 dollars, those same fifty coins would have been worth more than six million. “If I'd kept them,” he says, “I'd be retired by now.”",
+    "Marcus is in famous company. In May 2010, a programmer in Florida paid 10,000 bitcoins for two pizzas. In Wales, a computer engineer named James Howells spent more than ten years trying to get permission to search a landfill for an old hard drive that held about 8,000 more. Their stories are retold every time the price climbs, always with the same moral: if only they had known.",
+    "But what, exactly, should they have known? In 2013, nobody knew that bitcoin would survive, let alone that a single coin would one day cost more than a new car. Plenty of serious people expected it to disappear, and it nearly did more than once. Its price has fallen by more than three-quarters at least three times, and each time there were good reasons to believe it would never recover.",
+    "Had Marcus held on, he would have had to watch his fifty coins lose most of their value, not once but several times, and decide each time whether to sell. Nobody could have told him which crash would be the last, nor could anyone have promised him that the price would come back. It is easy to hold on to an investment in a story whose ending you already know. It is much harder in real time.",
+    "Psychologists have a name for the feeling that Marcus should have seen it coming: hindsight bias. Once we know how a story ends, we rebuild the past around that ending. The warnings that turned out to be wrong are forgotten; the hints that turned out to be right begin to look obvious. We remember the one friend who said “buy” and forget the five who said “it's a scam.”",
+    "This is why “I wish I had bought more” is such an unreliable sentence. It compares a real decision, made with what you knew then, with an imaginary one, made with what you know now. Nobody has ever had that second kind of information. If we did, investing would be easy, and nobody would ever lose money.",
+    "That doesn't mean there is nothing to learn. Marcus might have kept five coins and sold forty-five. He could have decided in advance at what price he would sell, so that the decision was a plan rather than a panic. Those are lessons about how to make decisions, and they are useful whatever the price does next. “I should have known,” on the other hand, is not a lesson at all.",
+    "Marcus, for his part, has made a kind of peace with his car. “If I'd kept the coins,” he said the last time, “I probably would have sold them in the first crash anyway. At least the car got me to work.” Then he looked out of the window at it, sighed and ordered a third coffee."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 1,
+      "alt": "A gold-colored coin with a shiny hologram sticker in the middle, lying on a perforated metal surface",
+      "source": "commons:File:Casascius coin.jpg",
+      "licence": "CC BY 2.0",
+      "author": "Steve Jurvetson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg",
+      "caption": "A Casascius coin, a physical bitcoin, photographed in January 2013 — the year Marcus sold. The value was never in the metal but in a key hidden under the hologram.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "out of curiosity",
+      "definition": "because you wanted to know about something, not for a serious reason"
+    },
+    {
+      "term": "to shoot up",
+      "definition": "to rise very quickly",
+      "match": "shot up"
+    },
+    {
+      "term": "sensible",
+      "definition": "reasonable and practical — careful: not “sensível” (that is sensitive)"
+    },
+    {
+      "term": "moral",
+      "definition": "the lesson that a story teaches"
+    },
+    {
+      "term": "let alone",
+      "definition": "used after a negative idea to say that something else is even less likely"
+    },
+    {
+      "term": "to recover",
+      "definition": "to return to a normal or earlier level after a fall",
+      "match": "recover"
+    },
+    {
+      "term": "to hold on",
+      "definition": "(here) to keep an investment instead of selling it",
+      "match": "held on"
+    },
+    {
+      "term": "crash",
+      "definition": "a sudden, large fall in prices"
+    },
+    {
+      "term": "hindsight",
+      "definition": "the understanding of a situation that you only have after it has happened"
+    },
+    {
+      "term": "bias",
+      "definition": "a tendency to see things in a way that is not fair or accurate"
+    },
+    {
+      "term": "to turn out",
+      "definition": "to be shown to be true in the end",
+      "match": "turned out"
+    },
+    {
+      "term": "hint",
+      "definition": "a small sign that helps you guess something",
+      "match": "hints"
+    },
+    {
+      "term": "scam",
+      "definition": "a dishonest plan to get people's money"
+    },
+    {
+      "term": "in advance",
+      "definition": "before something happens"
+    },
+    {
+      "term": "to make peace with",
+      "definition": "to accept something that you cannot change",
+      "match": "made a kind of peace with"
+    },
+    {
+      "term": "to sigh",
+      "definition": "to breathe out slowly and loudly because you are sad, tired or disappointed",
+      "match": "sighed"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-kept-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "ik1",
+          "prompt": "Why did Marcus buy bitcoins in 2012?",
+          "options": [
+            "He was sure the price would rise",
+            "Mostly out of curiosity",
+            "His colleague asked him to"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Marcus, mostly out of curiosity, bought fifty bitcoins.”"
+        },
+        {
+          "id": "ik2",
+          "prompt": "What did Marcus do with the money from his bitcoins?",
+          "options": [
+            "He bought a used car",
+            "He bought more bitcoins",
+            "He paid for his studies"
+          ],
+          "answerIndex": 0,
+          "explanation": "“He sold all fifty, took the ten thousand dollars and bought a used car.”"
+        },
+        {
+          "id": "ik3",
+          "prompt": "What would his fifty coins have been worth in 2025?",
+          "options": [
+            "About ten thousand dollars",
+            "More than six million dollars",
+            "About five hundred dollars"
+          ],
+          "answerIndex": 1,
+          "explanation": "“When the price passed 120,000 dollars, those same fifty coins would have been worth more than six million.”"
+        },
+        {
+          "id": "ik4",
+          "prompt": "What do the stories of Marcus, the pizza buyer and James Howells have in common?",
+          "options": [
+            "They are retold with the moral “if only they had known”",
+            "They all lost money in a crash",
+            "None of them regrets anything"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Their stories are retold every time the price climbs, always with the same moral: if only they had known.”"
+        },
+        {
+          "id": "ik5",
+          "prompt": "Why would holding on have been hard for Marcus?",
+          "options": [
+            "He needed the money for the car",
+            "He would have watched the coins lose most of their value several times without knowing how the story ended",
+            "Bitcoin was illegal at the time"
+          ],
+          "answerIndex": 1,
+          "explanation": "“He would have had to watch his fifty coins lose most of their value, not once but several times.”"
+        },
+        {
+          "id": "ik6",
+          "prompt": "What is hindsight bias?",
+          "options": [
+            "Believing, once we know the ending, that we could have predicted it",
+            "Forgetting the past completely",
+            "Trusting only experts"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Once we know how a story ends, we rebuild the past around that ending.”"
+        },
+        {
+          "id": "ik7",
+          "prompt": "Why does the writer call “I wish I had bought more” an unreliable sentence?",
+          "options": [
+            "It compares a real decision with an imaginary one, made with information nobody had",
+            "Nobody ever says it",
+            "It is grammatically wrong"
+          ],
+          "answerIndex": 0,
+          "explanation": "“It compares a real decision, made with what you knew then, with an imaginary one, made with what you know now.”"
+        },
+        {
+          "id": "ik8",
+          "prompt": "What useful lesson does the writer offer instead?",
+          "options": [
+            "Never invest in anything new",
+            "Decide in advance how you will act, so the decision is a plan, not a panic",
+            "Always hold on to everything"
+          ],
+          "answerIndex": 1,
+          "explanation": "“He could have decided in advance at what price he would sell, so that the decision was a plan rather than a panic.”"
+        }
+      ]
+    },
+    {
+      "id": "b2-kept-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "ikt1",
+          "statement": "Marcus sold his bitcoins for about ten thousand dollars.",
+          "answer": true,
+          "explanation": "True — fifty coins at more than two hundred dollars: “he sold all fifty, took the ten thousand dollars.”"
+        },
+        {
+          "id": "ikt2",
+          "statement": "In 2013, most people were certain that bitcoin would survive.",
+          "answer": false,
+          "explanation": "False — “nobody knew that bitcoin would survive,” and plenty of serious people expected it to disappear."
+        },
+        {
+          "id": "ikt3",
+          "statement": "The price of bitcoin has fallen by more than three-quarters at least three times.",
+          "answer": true,
+          "explanation": "True — “Its price has fallen by more than three-quarters at least three times.”"
+        },
+        {
+          "id": "ikt4",
+          "statement": "The writer believes Marcus should have known that the price would rise.",
+          "answer": false,
+          "explanation": "False — the writer says nobody could have known; “I should have known” is not a lesson at all."
+        },
+        {
+          "id": "ikt5",
+          "statement": "According to the text, we tend to forget the warnings that turned out to be wrong.",
+          "answer": true,
+          "explanation": "True — “The warnings that turned out to be wrong are forgotten.”"
+        },
+        {
+          "id": "ikt6",
+          "statement": "Marcus thinks he would probably have sold his coins in the first crash anyway.",
+          "answer": true,
+          "explanation": "True — “I probably would have sold them in the first crash anyway.”"
+        }
+      ]
+    },
+    {
+      "id": "b2-kept-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word or phrase from the text.",
+      "items": [
+        {
+          "id": "ikv1",
+          "prompt": "Nobody knew that bitcoin would survive, ___ that a coin would cost more than a car.",
+          "answers": [
+            "let alone"
+          ],
+          "options": [
+            "in advance",
+            "let alone",
+            "out of curiosity"
+          ],
+          "explanation": "Let alone introduces something even less likely than the first thing."
+        },
+        {
+          "id": "ikv2",
+          "prompt": "In April 2013, the price ___ to more than two hundred dollars.",
+          "answers": [
+            "shot up"
+          ],
+          "options": [
+            "shot up",
+            "held on",
+            "turned out"
+          ],
+          "explanation": "To shoot up is to rise very quickly."
+        },
+        {
+          "id": "ikv3",
+          "prompt": "Selling seemed perfectly ___ at the time.",
+          "answers": [
+            "sensible"
+          ],
+          "options": [
+            "sensitive",
+            "sensible",
+            "unreliable"
+          ],
+          "explanation": "Sensible means reasonable. Sensitive (“sensível”) is a different word."
+        },
+        {
+          "id": "ikv4",
+          "prompt": "The warnings that ___ to be wrong are forgotten.",
+          "answers": [
+            "turned out"
+          ],
+          "options": [
+            "shot up",
+            "made peace",
+            "turned out"
+          ],
+          "explanation": "To turn out to be = to be shown, in the end, to be."
+        },
+        {
+          "id": "ikv5",
+          "prompt": "He could have decided ___ at what price he would sell.",
+          "answers": [
+            "in advance"
+          ],
+          "options": [
+            "in advance",
+            "let alone",
+            "for his part"
+          ],
+          "explanation": "In advance = before it happens."
+        },
+        {
+          "id": "ikv6",
+          "prompt": "Plenty of people thought bitcoin was a ___.",
+          "answers": [
+            "scam"
+          ],
+          "options": [
+            "hint",
+            "scam",
+            "moral"
+          ],
+          "explanation": "A scam is a dishonest plan to get people's money."
+        }
+      ]
+    },
+    {
+      "id": "b2-kept-grammar",
+      "type": "fill-blank",
+      "title": "Unreal Pasts",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "ikg1",
+          "prompt": "If Marcus ___ the coins, he would be rich today.",
+          "answers": [
+            "had kept"
+          ],
+          "options": [
+            "has kept",
+            "had kept",
+            "would keep"
+          ],
+          "explanation": "A mixed conditional: a past condition (had kept) with a present result (would be)."
+        },
+        {
+          "id": "ikg2",
+          "prompt": "___ Marcus held on, he would have watched the price fall.",
+          "answers": [
+            "Had"
+          ],
+          "options": [
+            "If",
+            "Should",
+            "Had"
+          ],
+          "explanation": "Inversion replaces if: Had Marcus held on = If Marcus had held on."
+        },
+        {
+          "id": "ikg3",
+          "prompt": "I wish I ___ more coins in 2012.",
+          "answers": [
+            "had bought"
+          ],
+          "options": [
+            "had bought",
+            "have bought",
+            "would have buy"
+          ],
+          "explanation": "A wish about the past: wish + past perfect."
+        },
+        {
+          "id": "ikg4",
+          "prompt": "Nobody could have told him when to sell, nor ___ anyone have promised him a recovery.",
+          "answers": [
+            "could"
+          ],
+          "options": [
+            "couldn't",
+            "could",
+            "can"
+          ],
+          "explanation": "After nor, the auxiliary comes before the subject, and nor is already negative: nor could anyone."
+        },
+        {
+          "id": "ikg5",
+          "prompt": "Marcus ___ have kept five coins and sold forty-five — but he didn't.",
+          "answers": [
+            "might"
+          ],
+          "options": [
+            "must",
+            "mustn't",
+            "might"
+          ],
+          "explanation": "Might have + participle for a possibility that did not happen. Must have would mean you are sure it happened."
+        },
+        {
+          "id": "ikg6",
+          "prompt": "If only they ___ known!",
+          "answers": [
+            "had"
+          ],
+          "options": [
+            "have",
+            "had",
+            "would"
+          ],
+          "explanation": "If only + past perfect for a regret about the past."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Do you know a story like Marcus's — about money, a house, a job or a decision? How does the person tell it?",
+    "Do you agree that “I should have known” is not a lesson? Why or why not?",
+    "Think of a decision you would make differently now. What did you know at the time?",
+    "Is it possible to protect yourself from hindsight bias? How?",
+    "Write about 180 words about a decision that looks different now. Use at least one third conditional and one sentence with “I wish” or “If only”."
+  ],
+  "audio": {
+    "duration_label": "2:59"
+  }
+}

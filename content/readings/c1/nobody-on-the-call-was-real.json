@@ -1,0 +1,444 @@
+{
+  "id": "c1-reading-nobody-on-the-call-was-real",
+  "level": "C1",
+  "slug": "nobody-on-the-call-was-real",
+  "topic": "business",
+  "title": "Nobody on the Call Was Real",
+  "subtitle": "In 2024, an employee in Hong Kong joined a video meeting with his company's finance chief and several colleagues, and then sent away $25 million. Every other face on the screen had been generated.",
+  "description": "A C1 reading and listening text about the 2024 fraud at Arup's Hong Kong office, where an employee joined a video call with his finance chief and colleagues — all of them deepfakes — and transferred about 25 million dollars: why the usual check failed, and what works instead. Inversion, cleft sentences and modal perfects, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site from Hong Kong police statements reported in February 2024 and Arup's confirmation in May 2024",
+  "provenance": "new",
+  "grammar": [
+    "present-perfect",
+    "passive",
+    "past-simple",
+    "modals"
+  ],
+  "passage": [
+    "In January 2024, a finance employee at the Hong Kong office of Arup, the British engineering firm that worked on the Sydney Opera House, received a message that appeared to come from the company's chief financial officer in London. It mentioned a confidential transaction that needed to be handled quickly and discreetly.",
+    "The employee was suspicious. A secret, urgent request for money is a classic sign of fraud, and according to Hong Kong police, his first thought was that the message was a phishing attempt. So he did what seemed the sensible thing: he joined a video call to discuss it.",
+    "On the screen were the CFO and several other people he recognized — colleagues whose faces and voices he knew. The instructions came from the CFO himself. Whatever doubts the employee had began to fade. In the days that followed, he made fifteen transfers to five bank accounts, for a total of 200 million Hong Kong dollars, or about 25 million US dollars.",
+    "Only when he checked with the company's head office did he discover the truth. Everyone else on the call, the police later said, had been fake. Their faces and voices had been generated with deepfake technology, apparently built from video and audio of the real people that was available online. Not one of them had actually been there.",
+    "In May 2024, Arup confirmed that it was the company involved and that “fake voices and images were used.” It stressed that none of its internal systems had been compromised. That detail is worth dwelling on, because it is what makes the case so unsettling. Nothing was hacked. No password was stolen, and no server was breached. What was attacked was one person's trust in what he could see and hear.",
+    "For most of history, seeing a face and hearing a voice has been about the strongest proof of identity available. Banks have relied on it, courts have relied on it, and families have taken it for granted. What the Hong Kong case shows is that this proof can now be manufactured — not perfectly, perhaps, and not yet cheaply, but well enough to fool a careful professional on a call with several people at once.",
+    "Had the employee been careless, the story would be easier to dismiss. But he was not. He was suspicious at exactly the right moment, and he checked in a way that, until recently, would have worked. The lesson is not so much that he should have been more careful as that the check itself has stopped being reliable.",
+    "Security experts now recommend defenses that do not depend on what a screen shows. A request to move money should be confirmed through a separate channel — a call back to a number already on file, not to one supplied in the message. Large payments should need approval from two people, so that no single employee, however convinced, can complete them alone. And some families have started to agree on a code word, known only to them, to be used if a relative ever calls in distress asking for money.",
+    "None of these measures is new. Banks have used call-backs and two-person approval for decades. What has changed is that they can no longer be treated as formalities, to be skipped when someone familiar is on the line. Seldom has a simple rule — check it another way — been so expensive to forget."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 2,
+      "alt": "A crowded painting of a masked ball: men in black evening dress and women in bright costumes and masks, dancing and talking in a red-and-gold theater",
+      "source": "charles-hermans-masked-ball-1880.jpeg",
+      "caption": "*Masked Ball* — Charles Hermans, 1880. A room full of familiar figures, and no way to be sure who is behind the masks. In Hong Kong, the masks were made of pixels.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "confidential",
+      "definition": "secret; meant to be kept private"
+    },
+    {
+      "term": "discreetly",
+      "definition": "carefully, without attracting attention"
+    },
+    {
+      "term": "phishing",
+      "definition": "fake messages designed to trick people into giving away money or information"
+    },
+    {
+      "term": "to fade",
+      "definition": "to slowly become weaker and disappear",
+      "match": "fade"
+    },
+    {
+      "term": "transfer",
+      "definition": "the act of moving money from one account to another",
+      "match": "transfers"
+    },
+    {
+      "term": "deepfake",
+      "definition": "a fake video, image or recording of a real person, made with AI"
+    },
+    {
+      "term": "to stress",
+      "definition": "to give special importance to something",
+      "match": "stressed"
+    },
+    {
+      "term": "to compromise",
+      "definition": "(in security) to let someone get into a system without permission — careful: not “comprometer-se” (to commit yourself)",
+      "match": "compromised"
+    },
+    {
+      "term": "to dwell on",
+      "definition": "to think or talk about something for a long time",
+      "match": "dwelling on"
+    },
+    {
+      "term": "unsettling",
+      "definition": "making you feel worried or uneasy"
+    },
+    {
+      "term": "to breach",
+      "definition": "to break through a wall, a defense or a security system",
+      "match": "breached"
+    },
+    {
+      "term": "to take something for granted",
+      "definition": "to assume that something is true or will always be there, without thinking about it",
+      "match": "taken it for granted"
+    },
+    {
+      "term": "to manufacture",
+      "definition": "(here) to produce something false so that it looks real",
+      "match": "manufactured"
+    },
+    {
+      "term": "on file",
+      "definition": "kept in an official record"
+    },
+    {
+      "term": "in distress",
+      "definition": "in serious trouble or danger"
+    },
+    {
+      "term": "on the line",
+      "definition": "(here) on the phone"
+    },
+    {
+      "term": "sensible",
+      "definition": "reasonable and practical — careful: not “sensível” (that is sensitive)"
+    },
+    {
+      "term": "actually",
+      "definition": "really; in fact — careful: not “atualmente” (that is currently)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-deepfake-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "nc1",
+          "prompt": "Where did the message seem to come from?",
+          "options": [
+            "The company's CFO in London",
+            "The Hong Kong police",
+            "A bank in Hong Kong"
+          ],
+          "answerIndex": 0,
+          "explanation": "It “appeared to come from the company's chief financial officer in London.”"
+        },
+        {
+          "id": "nc2",
+          "prompt": "What was the employee's first reaction?",
+          "options": [
+            "He sent the money right away",
+            "He suspected a phishing attempt",
+            "He called the police"
+          ],
+          "answerIndex": 1,
+          "explanation": "“His first thought was that the message was a phishing attempt.”"
+        },
+        {
+          "id": "nc3",
+          "prompt": "Why did the video call remove his doubts?",
+          "options": [
+            "The people on it looked and sounded like colleagues he knew",
+            "The CFO showed him a signed contract",
+            "The call was very short"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Colleagues whose faces and voices he knew.”"
+        },
+        {
+          "id": "nc4",
+          "prompt": "How much money did he transfer in total?",
+          "options": [
+            "About 25 million US dollars",
+            "About 200 million US dollars",
+            "About 2.5 million US dollars"
+          ],
+          "answerIndex": 0,
+          "explanation": "200 million Hong Kong dollars, “or about 25 million US dollars.”"
+        },
+        {
+          "id": "nc5",
+          "prompt": "When did he discover the truth?",
+          "options": [
+            "During the call",
+            "When he checked with the company's head office",
+            "When the bank called him"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Only when he checked with the company's head office did he discover the truth.”"
+        },
+        {
+          "id": "nc6",
+          "prompt": "Why does the writer find the case so unsettling?",
+          "options": [
+            "Nothing was hacked: what was attacked was one person's trust",
+            "Arup lost all its money",
+            "The police could not explain how it was done"
+          ],
+          "answerIndex": 0,
+          "explanation": "“Nothing was hacked … What was attacked was one person's trust in what he could see and hear.”"
+        },
+        {
+          "id": "nc7",
+          "prompt": "What is the main lesson, according to the writer?",
+          "options": [
+            "The employee was careless",
+            "The check he used has stopped being reliable",
+            "Video calls should be banned"
+          ],
+          "answerIndex": 1,
+          "explanation": "“The lesson is not so much that he should have been more careful as that the check itself has stopped being reliable.”"
+        },
+        {
+          "id": "nc8",
+          "prompt": "What does the writer say about the recommended defenses?",
+          "options": [
+            "They are new inventions",
+            "They are old, but can no longer be treated as formalities",
+            "They are too expensive for most companies"
+          ],
+          "answerIndex": 1,
+          "explanation": "“None of these measures is new … they can no longer be treated as formalities.”"
+        }
+      ]
+    },
+    {
+      "id": "c1-deepfake-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "nct1",
+          "statement": "The employee was suspicious of the first message.",
+          "answer": true,
+          "explanation": "True — he first thought it was a phishing attempt."
+        },
+        {
+          "id": "nct2",
+          "statement": "Only the CFO on the call was fake; the other colleagues were real.",
+          "answer": false,
+          "explanation": "False — “Everyone else on the call … had been fake.”"
+        },
+        {
+          "id": "nct3",
+          "statement": "The money was sent in a single transfer.",
+          "answer": false,
+          "explanation": "False — he made fifteen transfers to five bank accounts."
+        },
+        {
+          "id": "nct4",
+          "statement": "Arup said some of its internal systems had been hacked.",
+          "answer": false,
+          "explanation": "False — it stressed that none had been compromised."
+        },
+        {
+          "id": "nct5",
+          "statement": "The writer recommends calling back the number given in the message.",
+          "answer": false,
+          "explanation": "False — call “a number already on file, not … one supplied in the message.”"
+        },
+        {
+          "id": "nct6",
+          "statement": "According to the text, banks have used two-person approval for decades.",
+          "answer": true,
+          "explanation": "True — “Banks have used call-backs and two-person approval for decades.”"
+        }
+      ]
+    },
+    {
+      "id": "c1-deepfake-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word from the text.",
+      "items": [
+        {
+          "id": "ncv1",
+          "prompt": "It mentioned a ___ transaction that needed to be handled discreetly.",
+          "answers": [
+            "confidential"
+          ],
+          "options": [
+            "unsettling",
+            "confidential",
+            "distressed"
+          ],
+          "explanation": "Confidential = secret, meant to be kept private."
+        },
+        {
+          "id": "ncv2",
+          "prompt": "Whatever doubts the employee had began to ___.",
+          "answers": [
+            "fade"
+          ],
+          "options": [
+            "fade",
+            "stress",
+            "breach"
+          ],
+          "explanation": "To fade = to slowly become weaker and disappear."
+        },
+        {
+          "id": "ncv3",
+          "prompt": "Arup ___ that none of its systems had been compromised.",
+          "answers": [
+            "stressed"
+          ],
+          "options": [
+            "faded",
+            "manufactured",
+            "stressed"
+          ],
+          "explanation": "To stress = to give special importance to something."
+        },
+        {
+          "id": "ncv4",
+          "prompt": "That detail is worth ___ on.",
+          "answers": [
+            "dwelling"
+          ],
+          "options": [
+            "taking",
+            "dwelling",
+            "filing"
+          ],
+          "explanation": "To dwell on something = to think about it for a long time."
+        },
+        {
+          "id": "ncv5",
+          "prompt": "Call back a number already ___ file.",
+          "answers": [
+            "on"
+          ],
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "explanation": "On file = kept in an official record."
+        },
+        {
+          "id": "ncv6",
+          "prompt": "They can no longer be treated as ___, to be skipped when someone familiar calls.",
+          "answers": [
+            "formalities"
+          ],
+          "options": [
+            "deepfakes",
+            "transfers",
+            "formalities"
+          ],
+          "explanation": "A formality is done only because the rules require it."
+        }
+      ]
+    },
+    {
+      "id": "c1-deepfake-grammar",
+      "type": "fill-blank",
+      "title": "Emphasis and Unreal Pasts",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "ncg1",
+          "prompt": "Only when he checked with head office ___ discover the truth.",
+          "answers": [
+            "did he"
+          ],
+          "options": [
+            "he did",
+            "did he",
+            "he"
+          ],
+          "explanation": "After only when …, the auxiliary comes before the subject: did he discover."
+        },
+        {
+          "id": "ncg2",
+          "prompt": "___ the employee been careless, the story would be easier to dismiss.",
+          "answers": [
+            "Had"
+          ],
+          "options": [
+            "If",
+            "Was",
+            "Had"
+          ],
+          "explanation": "Conditional inversion: Had the employee been = If the employee had been."
+        },
+        {
+          "id": "ncg3",
+          "prompt": "Seldom ___ a simple rule been so expensive to forget.",
+          "answers": [
+            "has"
+          ],
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "explanation": "After seldom, the auxiliary comes before the subject; a rule is singular: has … been."
+        },
+        {
+          "id": "ncg4",
+          "prompt": "___ the Hong Kong case shows is that this proof can be manufactured.",
+          "answers": [
+            "What"
+          ],
+          "options": [
+            "That",
+            "What",
+            "Which"
+          ],
+          "explanation": "A cleft sentence: What the case shows is that …"
+        },
+        {
+          "id": "ncg5",
+          "prompt": "The scammers ___ have used public videos of the real people, but nobody can be sure.",
+          "answers": [
+            "may"
+          ],
+          "options": [
+            "must",
+            "may",
+            "should"
+          ],
+          "explanation": "May have + participle for a possibility. Must have would mean you are sure."
+        },
+        {
+          "id": "ncg6",
+          "prompt": "The lesson is not so much that he should have been more careful ___ that the check has stopped being reliable.",
+          "answers": [
+            "as"
+          ],
+          "options": [
+            "than",
+            "but",
+            "as"
+          ],
+          "explanation": "The fixed pattern is not so much X as Y."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Would you have been fooled? What, if anything, could have made the employee doubt the call?",
+    "Does your workplace or school have rules for confirming payments or sensitive requests? Are they followed?",
+    "Would a family code word work in your family? Why or why not?",
+    "What else do we take for granted as proof that may not work in the age of AI?",
+    "Write about 250 words: a memo to your colleagues introducing two new rules for confirming payments, and explaining why they are needed."
+  ],
+  "audio": {
+    "duration_label": "3:25"
+  }
+}

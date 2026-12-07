@@ -84,7 +84,8 @@
           "answers": [
             [
               "would take",
-              "used to take"
+              "used to take",
+              "took"
             ]
           ],
           "explanation": "“Would” works here because “take us fishing” is a repeated action, not a state — “used to” also works."
@@ -104,7 +105,8 @@
           "prompt": "By the time the film starts, we ___ (already/eat) dinner.",
           "answers": [
             [
-              "will already have eaten"
+              "will already have eaten",
+              "will have already eaten"
             ]
           ],
           "explanation": "“By the time” + a completed future action needs the future perfect."
@@ -125,7 +127,9 @@
           "prompt": "The conference ___ (begin) at nine sharp tomorrow, according to the schedule.",
           "answers": [
             [
-              "begins"
+              "begins",
+              "will begin",
+              "is beginning"
             ]
           ],
           "explanation": "The simple present states a fixed schedule or timetable, even for a future event."
@@ -135,14 +139,16 @@
           "prompt": "She ___ (live) in Paris for a decade before she finally moved back home.",
           "answers": [
             [
-              "had lived"
+              "had lived",
+              "had been living",
+              "lived"
             ]
           ],
           "explanation": "The past perfect marks the action that happened before another past action (“moved back”)."
         },
         {
           "id": "full-command-of-tenses-and-aspects-a7",
-          "prompt": "As a teenager, I ___ (spend/would) hours reading in my room. (identify if \"would\" fits — rewrite if not)",
+          "prompt": "As a teenager, I ___ (spend/would) hours reading in my room.",
           "answers": [
             [
               "would spend"
@@ -162,24 +168,24 @@
         },
         {
           "id": "full-command-of-tenses-and-aspects-a9",
-          "prompt": "He ___ (constantly/change) his mind, which drives the whole team crazy.",
+          "prompt": "He's ___ (constantly/change) his mind, which drives the whole team crazy.",
           "answers": [
             [
-              "constantly changing",
-              "is constantly changing"
+              "constantly changing"
             ]
           ],
           "explanation": "Continuous + “constantly” frames the habit as irritating, not a neutral fact."
         },
         {
           "id": "full-command-of-tenses-and-aspects-a10",
-          "prompt": "Looking back now, I ___ (never/realize) how young we all were.",
+          "prompt": "Until I saw the old photos, I ___ (never/realize) how young we all were.",
           "answers": [
             [
-              "had never realized"
+              "had never realized",
+              "never realized"
             ]
           ],
-          "explanation": "Past perfect gives retrospective distance — looking back from a later point at an earlier lack of understanding."
+          "explanation": "The past perfect looks back from a past moment to the time before it. The simple past is also common here."
         }
       ]
     },
@@ -222,13 +228,18 @@
         },
         {
           "id": "full-command-of-tenses-and-aspects-b3",
-          "prompt": "The exam finishes at noon. (rewrite as a fixed arrangement for tomorrow, using present continuous)",
+          "prompt": "Your diary for tomorrow says “noon — meet the lawyer.” (write a sentence about this fixed arrangement, using present continuous)",
           "answer": [
-            "The exam is finishing at noon tomorrow.",
-            "Tomorrow the exam is finishing at noon.",
-            "The exam is finishing tomorrow at noon."
+            "I'm meeting the lawyer at noon tomorrow.",
+            "I'm meeting the lawyer tomorrow at noon.",
+            "Tomorrow I'm meeting the lawyer at noon.",
+            "Tomorrow at noon I'm meeting the lawyer.",
+            "I am meeting the lawyer at noon tomorrow.",
+            "I am meeting the lawyer tomorrow at noon.",
+            "Tomorrow I am meeting the lawyer at noon.",
+            "Tomorrow at noon I am meeting the lawyer."
           ],
-          "explanation": "Present continuous can express a fixed future arrangement, so the time stays and a future marker appears."
+          "explanation": "The present continuous presents a future plan as already arranged: I'm meeting the lawyer at noon tomorrow."
         },
         {
           "id": "full-command-of-tenses-and-aspects-b4",
@@ -274,12 +285,11 @@
         },
         {
           "id": "full-command-of-tenses-and-aspects-c3",
-          "incorrect": "Tomorrow at this time, I will finish the marathon.",
+          "incorrect": "Tomorrow at this time, I will be run the marathon.",
           "answer": [
-            "Tomorrow at this time, I will be finishing the marathon.",
-            "Tomorrow at this time, I will have finished the marathon."
+            "Tomorrow at this time, I will be running the marathon."
           ],
-          "explanation": "“Tomorrow at this time” needs an aspect that shows the marathon is still in progress or already done, not the simple future."
+          "explanation": "The future continuous is will be + -ing: it shows an action in progress at a future moment."
         },
         {
           "id": "full-command-of-tenses-and-aspects-c4",
@@ -291,18 +301,18 @@
         },
         {
           "id": "full-command-of-tenses-and-aspects-c5",
-          "incorrect": "By 2030, this company will produce twice as much as it does now, they predict. (identify tense issue and fix)",
+          "incorrect": "By the end of the decade, this company will has doubled its output, they predict.",
           "answer": [
-            "By 2030, this company will be producing twice as much as it does now, they predict.",
-            "By 2030, this company will produce twice as much as it does now, they predict."
+            "By the end of the decade, this company will have doubled its output, they predict."
           ],
-          "explanation": "A state still ongoing at a specific future point favors the future continuous over the simple future."
+          "explanation": "The future perfect is will have + past participle: it shows something completed by a future point."
         },
         {
           "id": "full-command-of-tenses-and-aspects-c6",
           "incorrect": "He's constantly forgets where he left his keys.",
           "answer": [
-            "He's constantly forgetting where he left his keys."
+            "He's constantly forgetting where he left his keys.",
+            "He constantly forgets where he left his keys."
           ],
           "explanation": "Continuous + “constantly” needs “is” + verb-ing, not the simple present “forgets.”"
         }

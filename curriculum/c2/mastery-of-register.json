@@ -178,48 +178,34 @@
     },
     {
       "id": "mastery-of-register-correction",
-      "type": "correction",
+      "type": "typing",
+      "instructions": "Rewrite each sentence in the register named in brackets, then compare yours with the model answer. More than one wording can be right.",
       "title": "Error Correction",
       "items": [
         {
           "id": "mastery-of-register-c1",
-          "incorrect": "(Legal contract) The Buyer will maybe pay within 30 days.",
-          "answer": [
-            "The Buyer shall pay within thirty (30) days."
-          ],
-          "explanation": "Legal register needs “shall,” not the hedged “will maybe,” for binding obligation."
+          "prompt": "(Legal contract) Rewrite: “The Buyer will maybe pay within 30 days.”",
+          "modelAnswer": "The Buyer shall pay within thirty (30) days. — Legal register needs “shall,” not the hedged “will maybe,” for binding obligation."
         },
         {
           "id": "mastery-of-register-c2",
-          "incorrect": "(Academic essay) I feel like the evidence is pretty convincing, honestly.",
-          "answer": [
-            "The evidence appears to be convincing."
-          ],
-          "explanation": "Academic register avoids first-person opinion markers (“I feel like”) and casual intensifiers (“pretty,” “honestly”)."
+          "prompt": "(Academic essay) Rewrite: “I feel like the evidence is pretty convincing, honestly.”",
+          "modelAnswer": "The evidence appears to be convincing. — Academic register avoids first-person opinion markers (“I feel like”) and casual intensifiers (“pretty,” “honestly”)."
         },
         {
           "id": "mastery-of-register-c3",
-          "incorrect": "(Technical manual) You might want to think about turning off the machine before cleaning it.",
-          "answer": [
-            "Turn off the machine before cleaning it."
-          ],
-          "explanation": "Technical/instructional register uses a direct imperative, not a hedged suggestion (“you might want to think about”)."
+          "prompt": "(Technical manual) Rewrite: “You might want to think about turning off the machine before cleaning it.”",
+          "modelAnswer": "Turn off the machine before cleaning it. — Technical/instructional register uses a direct imperative, not a hedged suggestion (“you might want to think about”)."
         },
         {
           "id": "mastery-of-register-c4",
-          "incorrect": "(Journalism) It is alleged, allegedly, according to some reports, that the CEO may have resigned.",
-          "answer": [
-            "The CEO is reported to have resigned, according to sources."
-          ],
-          "explanation": "Journalistic style avoids redundant hedging/attribution stacked together — attribute once, clearly."
+          "prompt": "(Journalism) Rewrite: “It is alleged, allegedly, according to some reports, that the CEO may have resigned.”",
+          "modelAnswer": "The CEO is reported to have resigned, according to sources. — Journalistic style avoids redundant hedging/attribution stacked together — attribute once, clearly."
         },
         {
           "id": "mastery-of-register-c5",
-          "incorrect": "(Casual text to a friend) I regret to inform you that I am running late.",
-          "answer": [
-            "Running late, sorry!"
-          ],
-          "explanation": "Casual register favors short, direct phrasing over an overly formal opener."
+          "prompt": "(Casual text to a friend) Rewrite: “I regret to inform you that I am running late.”",
+          "modelAnswer": "Running late, sorry! — Casual register favors short, direct phrasing over an overly formal opener."
         }
       ]
     },

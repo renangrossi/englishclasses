@@ -74,14 +74,15 @@
       "id": "high-level-clefts-and-inversions-gapfill",
       "type": "fill-blank",
       "title": "Gap-fill",
-      "instructions": "Gap-fill (complete with the correctly inverted form)",
+      "instructions": "Gap-fill (complete each inversion or cleft sentence with the correct form)",
       "items": [
         {
           "id": "high-level-clefts-and-inversions-a1",
           "prompt": "Gone ___ (be) the days when a college degree guaranteed a job.",
           "answers": [
             [
-              "are"
+              "are",
+              "were"
             ]
           ],
           "explanation": "“Gone” fronts the sentence, inverting to “are” + subject (the days)."
@@ -122,7 +123,8 @@
           "prompt": "Equally important ___ (be) the need for transparency in government.",
           "answers": [
             [
-              "is"
+              "is",
+              "was"
             ]
           ],
           "explanation": "A fronted “Equally important” inverts to “is” + subject."
@@ -132,7 +134,9 @@
           "prompt": "Never before ___ (the team / face) such intense scrutiny.",
           "answers": [
             [
-              "had the team faced"
+              "had the team faced",
+              "has the team faced",
+              "did the team face"
             ]
           ],
           "explanation": "“Never before” fronts the sentence, inverting to “had” + subject + past participle."
@@ -185,7 +189,8 @@
           "id": "high-level-clefts-and-inversions-b3",
           "prompt": "The protest was so intense that the government was forced to respond. (rewrite with \"Such was...\")",
           "answer": [
-            "Such was the intensity of the protest that the government was forced to respond."
+            "Such was the intensity of the protest that the government was forced to respond.",
+            "Such was the protest that the government was forced to respond."
           ],
           "explanation": "“Such was” inverts to put the subject (the intensity) after “was.”"
         },
@@ -194,7 +199,8 @@
           "prompt": "Not authority but empathy truly defines a leader. (rewrite as a pseudo-cleft with \"What...\")",
           "answer": [
             "What truly defines a leader is not authority, but empathy.",
-            "What truly defines a leader isn't authority, but empathy."
+            "What truly defines a leader isn't authority, but empathy.",
+            "What truly defines a leader is empathy, not authority."
           ],
           "explanation": "The pseudo-cleft “What truly defines a leader is…” moves the emphasized contrast to the end."
         },
@@ -239,11 +245,12 @@
         },
         {
           "id": "high-level-clefts-and-inversions-c4",
-          "incorrect": "Deep in the archive documents lay forgotten for decades.",
+          "incorrect": "Deep in the archive did documents lie forgotten for decades.",
           "answer": [
-            "Deep in the archive lay documents forgotten for decades."
+            "Deep in the archive lay documents forgotten for decades.",
+            "Deep in the archive, documents lay forgotten for decades."
           ],
-          "explanation": "After the fronted adverbial of place, the verb (“lay”) comes before the subject (“documents”), not embedded mid-phrase."
+          "explanation": "A fronted place phrase is followed by the main verb itself, never by \"do\": Deep in the archive lay documents... Leaving the subject first is also correct: Deep in the archive, documents lay..."
         },
         {
           "id": "high-level-clefts-and-inversions-c5",

@@ -167,7 +167,8 @@
           "id": "highly-complex-sentence-architecture-c1",
           "incorrect": "The proposal, that had taken months to draft, was rejected in minutes.",
           "answer": [
-            "The proposal, which had taken months to draft, was rejected in minutes."
+            "The proposal, which had taken months to draft, was rejected in minutes.",
+            "The proposal that had taken months to draft was rejected in minutes."
           ],
           "explanation": "Non-defining relative clauses (set off by commas) need “which” for things, never “that.”"
         },
@@ -175,7 +176,8 @@
           "id": "highly-complex-sentence-architecture-c2",
           "incorrect": "Although the evidence was strong, but the jury hesitated.",
           "answer": [
-            "Although the evidence was strong, the jury hesitated."
+            "Although the evidence was strong, the jury hesitated.",
+            "The evidence was strong, but the jury hesitated."
           ],
           "explanation": "“Although” already introduces the contrast — don't also add “but”; use one or the other, not both."
         },
@@ -191,7 +193,8 @@
           "id": "highly-complex-sentence-architecture-c4",
           "incorrect": "The decline, that experts had predicted for years, finally arrived.",
           "answer": [
-            "The decline, which experts had predicted for years, finally arrived."
+            "The decline, which experts had predicted for years, finally arrived.",
+            "The decline that experts had predicted for years finally arrived."
           ],
           "explanation": "Same rule as above: a comma-separated non-defining clause referring to a thing needs “which,” not “that.”"
         },

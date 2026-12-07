@@ -101,7 +101,8 @@
           "prompt": "___ I suggest we postpone the decision until next week? (very formal request)",
           "answers": [
             [
-              "Might"
+              "Might",
+              "May"
             ]
           ],
           "explanation": "Inverted “Might I…?” is the very formal/polite way to make a suggestion."
@@ -151,7 +152,8 @@
           "prompt": "She should, in theory, ___ (already/inform) of the changes.",
           "answers": [
             [
-              "have already been informed"
+              "have already been informed",
+              "already have been informed"
             ]
           ],
           "explanation": "The passive perfect (“have been informed”) shows the informing was done by someone else, by now."
@@ -223,7 +225,10 @@
           "id": "native-like-modality-and-attitude-c1",
           "incorrect": "It would seem the negotiations collapse.",
           "answer": [
-            "It would seem that the negotiations have collapsed."
+            "It would seem that the negotiations have collapsed.",
+            "It would seem the negotiations have collapsed.",
+            "It would seem that the negotiations collapsed.",
+            "It would seem the negotiations collapsed."
           ],
           "explanation": "This hedged structure needs “that” before the clause, with the verb tense matching the intended time frame."
         },
@@ -247,7 +252,8 @@
           "id": "native-like-modality-and-attitude-c4",
           "incorrect": "It cannot rule out the possibility of a delay.",
           "answer": [
-            "One cannot rule out the possibility of a delay."
+            "One cannot rule out the possibility of a delay.",
+            "We cannot rule out the possibility of a delay."
           ],
           "explanation": "The impersonal subject in this fixed epistemic phrase is “one,” not “it.”"
         },

@@ -75,14 +75,16 @@
       "id": "advanced-discourse-devices-gapfill",
       "type": "fill-blank",
       "title": "Gap-fill",
-      "instructions": "Gap-fill (notwithstanding, nevertheless, moreover, insofar as, conversely, that said)",
+      "instructions": "Gap-fill (notwithstanding, nevertheless, moreover, insofar as, conversely, that said, by the same token)",
       "items": [
         {
           "id": "advanced-discourse-devices-a1",
           "prompt": "The results were disappointing. ___, the team refused to give up.",
           "answers": [
             [
-              "Nevertheless"
+              "Nevertheless",
+              "Nonetheless",
+              "That said"
             ]
           ],
           "explanation": "“Nevertheless” introduces a point that holds despite what was just said."
@@ -122,7 +124,8 @@
           "prompt": "The design is elegant. ___, it is also remarkably functional.",
           "answers": [
             [
-              "Moreover"
+              "Moreover",
+              "Furthermore"
             ]
           ],
           "explanation": "“Moreover” adds a stronger supporting point."
@@ -132,7 +135,9 @@
           "prompt": "The plan has serious flaws. ___, it remains the best option on the table.",
           "answers": [
             [
-              "That said"
+              "That said",
+              "Nevertheless",
+              "Nonetheless"
             ]
           ],
           "explanation": "“That said” acknowledges the flaw before pivoting to a further point."
@@ -165,17 +170,19 @@
           "id": "advanced-discourse-devices-b3",
           "prompt": "There was strong opposition. The bill passed. (use \"notwithstanding,\" starting the sentence with it)",
           "answer": [
-            "Notwithstanding strong opposition, the bill passed."
+            "Notwithstanding strong opposition, the bill passed.",
+            "Notwithstanding the strong opposition, the bill passed."
           ],
           "explanation": "“Notwithstanding” + noun phrase replaces the whole first sentence when fronted."
         },
         {
           "id": "advanced-discourse-devices-b4",
-          "prompt": "The policy reduced unemployment. It only did so in urban areas. (use \"insofar as\")",
+          "prompt": "The policy succeeded in one respect only: it reduced unemployment in urban areas. (use \"only insofar as\")",
           "answer": [
-            "The policy reduced unemployment insofar as it did so in urban areas."
+            "The policy succeeded only insofar as it reduced unemployment in urban areas.",
+            "The policy only succeeded insofar as it reduced unemployment in urban areas."
           ],
-          "explanation": "“Insofar as” + clause qualifies the extent of the first claim."
+          "explanation": "\"Insofar as\" means \"to the extent that\": it limits a claim to the part that is true."
         },
         {
           "id": "advanced-discourse-devices-b5",
@@ -204,7 +211,8 @@
           "id": "advanced-discourse-devices-c2",
           "incorrect": "The plan is flawed, nevertheless we should still consider it.",
           "answer": [
-            "The plan is flawed; nevertheless, we should still consider it."
+            "The plan is flawed; nevertheless, we should still consider it.",
+            "The plan is flawed. Nevertheless, we should still consider it."
           ],
           "explanation": "“Nevertheless” is a discourse adverb, not a conjunction — it needs a period or semicolon before it."
         },
@@ -221,7 +229,11 @@
           "incorrect": "Moreover of these issues, there is the question of cost.",
           "answer": [
             "In addition to these issues, there is the question of cost.",
-            "Moreover, there is the question of cost."
+            "Moreover, there is the question of cost.",
+            "Besides these issues, there is the question of cost.",
+            "Apart from these issues, there is the question of cost.",
+            "Aside from these issues, there is the question of cost.",
+            "As well as these issues, there is the question of cost."
           ],
           "explanation": "“Moreover” doesn't take an object with “of” — it introduces a new independent point."
         },
@@ -229,7 +241,8 @@
           "id": "advanced-discourse-devices-c5",
           "incorrect": "That said however, the results were still impressive.",
           "answer": [
-            "That said, the results were still impressive."
+            "That said, the results were still impressive.",
+            "However, the results were still impressive."
           ],
           "explanation": "“That said” already signals a pivot — pairing it with “however” stacks two contrast markers."
         },
@@ -237,7 +250,8 @@
           "id": "advanced-discourse-devices-c6",
           "incorrect": "By the same token but, we must reconsider the whole approach.",
           "answer": [
-            "By the same token, we must reconsider the whole approach."
+            "By the same token, we must reconsider the whole approach.",
+            "But by the same token, we must reconsider the whole approach."
           ],
           "explanation": "“By the same token” extends the same logic; pairing it with “but” sends a contradictory signal."
         }

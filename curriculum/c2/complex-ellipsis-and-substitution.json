@@ -76,7 +76,7 @@
       "id": "complex-ellipsis-and-substitution-gapfill",
       "type": "fill-blank",
       "title": "Gap-fill",
-      "instructions": "Gap-fill (complete with the correct ellipsis/substitution or write \"—\" if a word should be omitted)",
+      "instructions": "Gap-fill (complete with the correct ellipsis or substitution; write \"—\" where a relative pronoun can be left out)",
       "items": [
         {
           "id": "complex-ellipsis-and-substitution-a1",
@@ -94,7 +94,8 @@
           "answers": [
             [
               "will",
-              "will have finished"
+              "will have finished",
+              "will have"
             ]
           ],
           "explanation": "The bare auxiliary “will” (or “will have finished”) stands in for the whole verb phrase, avoiding repetition."
@@ -104,7 +105,8 @@
           "prompt": "___ waiting for the results, they kept refreshing the page.",
           "answers": [
             [
-              "While"
+              "While",
+              "When"
             ]
           ],
           "explanation": "Omitting the subject and auxiliary after “while” (While [they were] waiting) is standard when the subject matches the main clause."
@@ -121,7 +123,7 @@
         },
         {
           "id": "complex-ellipsis-and-substitution-a5",
-          "prompt": "The plan worked in the first city; it ___ in the second.",
+          "prompt": "The plan worked in the first city; it ___ in the second as well.",
           "answers": [
             [
               "did",
@@ -135,7 +137,8 @@
           "prompt": "He told them to wait, and they ___.",
           "answers": [
             [
-              "did"
+              "did",
+              "did so"
             ]
           ],
           "explanation": "“Did” substitutes for the whole action (waited), already clear from context."
@@ -145,7 +148,8 @@
           "prompt": "Some people love spicy food; ___ can't stand it.",
           "answers": [
             [
-              "others"
+              "others",
+              "some"
             ]
           ],
           "explanation": "“Others” substitutes for “other people” in this contrastive parallel structure."
@@ -200,7 +204,10 @@
           "id": "complex-ellipsis-and-substitution-b4",
           "prompt": "The first experiment succeeded. The second experiment succeeded too.",
           "answer": [
-            "The first experiment succeeded, and so did the second."
+            "The first experiment succeeded, and so did the second.",
+            "The first experiment succeeded, and so did the second one.",
+            "The first experiment succeeded, and the second did too.",
+            "The first experiment succeeded, and the second one did too."
           ],
           "explanation": "“So did” substitutes for the repeated verb phrase “succeeded.”"
         },
@@ -216,7 +223,8 @@
           "id": "complex-ellipsis-and-substitution-b6",
           "prompt": "He told me to relax, and I relaxed.",
           "answer": [
-            "He told me to relax, and I did."
+            "He told me to relax, and I did.",
+            "He told me to relax, and I did so."
           ],
           "explanation": "“Did” substitutes for the whole action (relaxed), already clear from context."
         }
@@ -229,11 +237,13 @@
       "items": [
         {
           "id": "complex-ellipsis-and-substitution-c1",
-          "incorrect": "She likes hiking, and her friend does it too.",
+          "incorrect": "She likes hiking, and her friend likes too.",
           "answer": [
-            "She likes hiking, and her friend does too."
+            "She likes hiking, and her friend does too.",
+            "She likes hiking, and so does her friend.",
+            "She likes hiking, and her friend likes it too."
           ],
-          "explanation": "“Does too” already functions as the substitute verb phrase — adding “it” creates redundancy."
+          "explanation": "A transitive verb such as \"like\" or \"enjoy\" can't simply drop its object. Use the auxiliary instead (does too / so does) or keep the object (likes it too)."
         },
         {
           "id": "complex-ellipsis-and-substitution-c2",
@@ -248,32 +258,35 @@
           "id": "complex-ellipsis-and-substitution-c3",
           "incorrect": "He asked me to stop, and I did so it.",
           "answer": [
-            "He asked me to stop, and I did so."
+            "He asked me to stop, and I did so.",
+            "He asked me to stop, and I did."
           ],
           "explanation": "“Did so” already replaces the whole verb phrase — don't add another object (“it”) after it."
         },
         {
           "id": "complex-ellipsis-and-substitution-c4",
-          "incorrect": "If you need a towel, take the one from the shelf. (no towel mentioned before)",
+          "incorrect": "If you need a towel, take a one from the shelf.",
           "answer": [
             "If you need a towel, take one from the shelf."
           ],
-          "explanation": "“One” (indefinite substitution) is for an unspecified item; “the one” implies something already identified."
+          "explanation": "\"One\" stands in for \"a + noun\" on its own, with no article: take one (but: a clean one, the blue one)."
         },
         {
           "id": "complex-ellipsis-and-substitution-c5",
-          "incorrect": "He hasn't replied yet, but he will do it tomorrow.",
+          "incorrect": "He hasn't replied yet, but he will so tomorrow.",
           "answer": [
-            "He hasn't replied yet, but he will soon.",
-            "...but he will do so tomorrow."
+            "He hasn't replied yet, but he will do so tomorrow.",
+            "He hasn't replied yet, but he will tomorrow.",
+            "He hasn't replied yet, but he will reply tomorrow."
           ],
-          "explanation": "Use the bare auxiliary or “do so,” not “will do it,” which is redundant here."
+          "explanation": "\"So\" can't replace a verb on its own; it needs \"do\": she will do so tomorrow. Or keep just the auxiliary: she will tomorrow."
         },
         {
           "id": "complex-ellipsis-and-substitution-c6",
           "incorrect": "The first plan failed; the second plan did the same it.",
           "answer": [
-            "The first plan failed; the second did the same."
+            "The first plan failed; the second did the same.",
+            "The first plan failed; the second plan did the same."
           ],
           "explanation": "“Did the same” already replaces the whole action — don't add another object (“it”) after it."
         }

@@ -369,7 +369,9 @@ def toc(ids):
 # Commons. "Attribution" on its own reads as a word rather than a licence, and
 # "OGL 3" means nothing to somebody who has not met it; spell both out.
 LICENCE_LABEL = {
-    "Attribution": "free licence with attribution",
+    # Shown to readers, so it is spelled the site's way (license). The OGL keeps
+    # "Licence": that is the licence's own name, not a spelling choice.
+    "Attribution": "free license with attribution",
     "OGL 3": "Open Government Licence v3.0",
 }
 

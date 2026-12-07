@@ -1,0 +1,438 @@
+{
+  "id": "b1-reading-the-hard-drive-in-the-landfill",
+  "level": "B1",
+  "slug": "the-hard-drive-in-the-landfill",
+  "topic": "tech",
+  "title": "The Hard Drive in the Landfill",
+  "subtitle": "Somewhere under thousands of tons of garbage in Wales lies an old hard drive with the keys to about 8,000 bitcoins. Nobody has been allowed to look for it.",
+  "description": "A B1 reading and listening text about James Howells, the computer engineer whose old hard drive, with the keys to about 8,000 bitcoins, went to a landfill in Wales in 2013, and his long fight to search for it. The past perfect, the passive, reported speech and the second conditional, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site from public reporting on James Howells's lost hard drive and his case against Newport City Council, 2013–2025",
+  "provenance": "new",
+  "grammar": [
+    "passive",
+    "past-simple",
+    "modals",
+    "reported-speech"
+  ],
+  "passage": [
+    "Somewhere in a landfill in Newport, a city in Wales, there is an old computer hard drive. It holds the digital keys to around 8,000 bitcoins. At the start of 2025, those bitcoins were worth about 750 million dollars. Nobody has been allowed to look for it.",
+    "The drive belonged to James Howells, a computer engineer. In February 2009, when bitcoin was only a few weeks old, he started to “mine” it: his computer did the calculations that keep the bitcoin network running, and the network paid him in new coins. At the time, they were worth almost nothing.",
+    "Howells soon stopped mining. Years later, in the summer of 2013, he was clearing out his home. The old hard drive had been in a drawer for years. During the clear-out, it was put in a black garbage bag, and the bag was taken to the local landfill.",
+    "Near the end of 2013, the price of bitcoin suddenly jumped. Howells remembered the old drive and went to look for it, but it wasn't there. That was when he realized what had happened.",
+    "He went to the city council, which runs the landfill, and asked for permission to dig. The answer was no. The council said that a search would cost millions, harm the environment and put workers in danger, and that its permit did not allow it. Howells offered to pay for the search himself and to give the city a share of the money — at one point, a quarter of it. He put together a team of experts, with plans for scanners that used artificial intelligence and even robot dogs. The answer was still no.",
+    "In the end, he took the council to court. On January 9, 2025, a judge at the High Court dismissed the case, saying it had “no realistic prospect of succeeding.” Howells said he was very disappointed. In March 2025, his attempt to appeal failed too.",
+    "Then the council announced that the landfill would close for good, and that part of the site might become a solar farm. In 2025, Howells even offered to buy part of the landfill. Later that year, he said he was giving up the search.",
+    "Would the drive still work if somebody found it today? Some experts think the data could survive. Others say that after more than ten years in wet garbage, it would be a miracle. Nobody knows — and unless the rules change, nobody will find out.",
+    "The story has a simple lesson, and it has nothing to do with bitcoin: if something is valuable to you, don't keep it in only one place."
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 0,
+      "alt": "An open computer hard drive: a shiny silver disk with a metal arm resting over it",
+      "source": "commons:File:Open hard-drive.jpg",
+      "caption": "Inside a hard drive: the data is stored on the shiny disk and read by the arm above it. Howells's drive is like this one — but it has been under wet garbage since 2013.",
+      "relation": "analogue"
+    },
+    {
+      "src": "02.jpg",
+      "after": 2,
+      "alt": "Recycling containers and signs at the entrance of a landfill site, with a long hill of covered garbage behind them under a gray sky",
+      "source": "commons:File:Newport City Landfill Site - geograph.org.uk - 471790.jpg",
+      "licence": "CC BY-SA 2.0",
+      "author": "Robin Drayton",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Newport_City_Landfill_Site_-_geograph.org.uk_-_471790.jpg",
+      "caption": "The Newport landfill in 2007, six years before the hard drive arrived: recycling bins at the front and, behind them, the hill of buried garbage.",
+      "relation": "depicts"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "landfill",
+      "definition": "a place where a city buries its garbage"
+    },
+    {
+      "term": "hard drive",
+      "definition": "the part of a computer that stores files"
+    },
+    {
+      "term": "to mine",
+      "definition": "(with bitcoin) to use a computer to do calculations and get new coins as payment",
+      "match": "mine"
+    },
+    {
+      "term": "to clear out",
+      "definition": "to take everything you don't want out of a place",
+      "match": "clearing out"
+    },
+    {
+      "term": "to realize",
+      "definition": "to suddenly understand something — careful: it does not mean “realizar” (to do or carry out)",
+      "match": "realized"
+    },
+    {
+      "term": "council",
+      "definition": "the group of people who run a city or town"
+    },
+    {
+      "term": "to dig",
+      "definition": "to make a hole in the ground",
+      "match": "dig"
+    },
+    {
+      "term": "permit",
+      "definition": "an official document that allows you to do something"
+    },
+    {
+      "term": "share",
+      "definition": "one part of something that is divided between people"
+    },
+    {
+      "term": "to take someone to court",
+      "definition": "to start a legal case against someone",
+      "match": "took the council to court"
+    },
+    {
+      "term": "to dismiss",
+      "definition": "(in law) to end a case and decide against the person who started it",
+      "match": "dismissed"
+    },
+    {
+      "term": "appeal",
+      "definition": "a request to a higher court to change a decision"
+    },
+    {
+      "term": "for good",
+      "definition": "forever; permanently"
+    },
+    {
+      "term": "to give up",
+      "definition": "to stop trying",
+      "match": "giving up"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-drive-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "hd1",
+          "prompt": "What is on the hard drive in the landfill?",
+          "options": [
+            "The digital keys to around 8,000 bitcoins",
+            "Photos of Howells's family",
+            "A copy of the city's computer files"
+          ],
+          "answerIndex": 0,
+          "explanation": "“It holds the digital keys to around 8,000 bitcoins.”"
+        },
+        {
+          "id": "hd2",
+          "prompt": "When did Howells start mining bitcoin?",
+          "options": [
+            "In February 2009",
+            "In the summer of 2013",
+            "At the start of 2025"
+          ],
+          "answerIndex": 0,
+          "explanation": "“In February 2009, when bitcoin was only a few weeks old, he started to ‘mine’ it.”"
+        },
+        {
+          "id": "hd3",
+          "prompt": "What happened to the hard drive in 2013?",
+          "options": [
+            "It was stolen from his home",
+            "It was put in a garbage bag and taken to the landfill",
+            "It broke, so he threw it away on purpose"
+          ],
+          "answerIndex": 1,
+          "explanation": "“It was put in a black garbage bag, and the bag was taken to the local landfill.”"
+        },
+        {
+          "id": "hd4",
+          "prompt": "Why did Howells go looking for the drive near the end of 2013?",
+          "options": [
+            "The council asked him to",
+            "The price of bitcoin suddenly jumped",
+            "A friend found the bag"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Near the end of 2013, the price of bitcoin suddenly jumped. Howells remembered the old drive.”"
+        },
+        {
+          "id": "hd5",
+          "prompt": "Why did the council say no?",
+          "options": [
+            "A search would be expensive, harm the environment and put workers in danger, and its permit did not allow it",
+            "Howells did not offer any money",
+            "The drive was in a different landfill"
+          ],
+          "answerIndex": 0,
+          "explanation": "The council gave four reasons: cost, the environment, the workers' safety and its permit."
+        },
+        {
+          "id": "hd6",
+          "prompt": "What did Howells offer the city?",
+          "options": [
+            "A share of the money — at one point, a quarter",
+            "All the money from the bitcoins",
+            "A new landfill"
+          ],
+          "answerIndex": 0,
+          "explanation": "“To give the city a share of the money — at one point, a quarter of it.”"
+        },
+        {
+          "id": "hd7",
+          "prompt": "What happened on January 9, 2025?",
+          "options": [
+            "A judge dismissed his case",
+            "Howells found the drive",
+            "The landfill closed"
+          ],
+          "answerIndex": 0,
+          "explanation": "“A judge at the High Court dismissed the case.”"
+        },
+        {
+          "id": "hd8",
+          "prompt": "What is the lesson at the end of the text?",
+          "options": [
+            "Never use bitcoin",
+            "Don't keep something valuable in only one place",
+            "Always read the council's rules"
+          ],
+          "answerIndex": 1,
+          "explanation": "“If something is valuable to you, don't keep it in only one place.”"
+        }
+      ]
+    },
+    {
+      "id": "b1-drive-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "ht1",
+          "statement": "Howells bought his bitcoins in 2013.",
+          "answer": false,
+          "explanation": "False — he mined them in 2009."
+        },
+        {
+          "id": "ht2",
+          "statement": "The bag with the hard drive was taken to the local landfill.",
+          "answer": true,
+          "explanation": "True — “the bag was taken to the local landfill.”"
+        },
+        {
+          "id": "ht3",
+          "statement": "Howells realized what had happened before the price of bitcoin jumped.",
+          "answer": false,
+          "explanation": "False — the price jumped first; then he looked for the drive and realized what had happened."
+        },
+        {
+          "id": "ht4",
+          "statement": "The council allowed a small search in one part of the landfill.",
+          "answer": false,
+          "explanation": "False — the answer was always no."
+        },
+        {
+          "id": "ht5",
+          "statement": "Howells's team planned to use robot dogs.",
+          "answer": true,
+          "explanation": "True — “with plans for scanners that used artificial intelligence and even robot dogs.”"
+        },
+        {
+          "id": "ht6",
+          "statement": "Experts agree that the data on the drive is lost forever.",
+          "answer": false,
+          "explanation": "False — some experts think the data could survive; others don't. Nobody knows."
+        }
+      ]
+    },
+    {
+      "id": "b1-drive-vocab",
+      "type": "fill-blank",
+      "title": "Words in Context",
+      "instructions": "Complete each sentence with a word or phrase from the text.",
+      "items": [
+        {
+          "id": "hw1",
+          "prompt": "He went to the council and asked for ___ to dig.",
+          "answers": [
+            "permission"
+          ],
+          "options": [
+            "permission",
+            "permit",
+            "appeal"
+          ],
+          "explanation": "Asked for permission (no article). A permit is a document: you would need “a permit”."
+        },
+        {
+          "id": "hw2",
+          "prompt": "In the summer of 2013, he was ___ his home.",
+          "answers": [
+            "clearing out"
+          ],
+          "options": [
+            "giving up",
+            "clearing out",
+            "taking out"
+          ],
+          "explanation": "To clear out a place is to take out everything you don't want."
+        },
+        {
+          "id": "hw3",
+          "prompt": "That was when he ___ what had happened.",
+          "answers": [
+            "realized"
+          ],
+          "options": [
+            "dismissed",
+            "mined",
+            "realized"
+          ],
+          "explanation": "To realize is to suddenly understand — not to do or carry out something."
+        },
+        {
+          "id": "hw4",
+          "prompt": "The landfill is going to close for ___.",
+          "answers": [
+            "good"
+          ],
+          "options": [
+            "good",
+            "always",
+            "never"
+          ],
+          "explanation": "For good means forever, permanently."
+        },
+        {
+          "id": "hw5",
+          "prompt": "Later that year, he said he was ___ the search.",
+          "answers": [
+            "giving up"
+          ],
+          "options": [
+            "giving in",
+            "giving up",
+            "giving out"
+          ],
+          "explanation": "To give up is to stop trying."
+        },
+        {
+          "id": "hw6",
+          "prompt": "A judge ___ the case in January 2025.",
+          "answers": [
+            "dismissed"
+          ],
+          "options": [
+            "dismissed",
+            "realized",
+            "dug"
+          ],
+          "explanation": "In law, to dismiss a case is to end it and decide against the person who started it."
+        }
+      ]
+    },
+    {
+      "id": "b1-drive-grammar",
+      "type": "fill-blank",
+      "title": "Past Perfect, Passive and If",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "hg1",
+          "prompt": "When Howells looked for the drive, the bag ___ already been taken to the landfill.",
+          "answers": [
+            "had"
+          ],
+          "options": [
+            "has",
+            "had",
+            "was"
+          ],
+          "explanation": "The bag went to the landfill before he looked: the past perfect passive, had been taken."
+        },
+        {
+          "id": "hg2",
+          "prompt": "He ___ mining years before he lost the drive.",
+          "answers": [
+            "had stopped"
+          ],
+          "options": [
+            "had stopped",
+            "has stopped",
+            "stops"
+          ],
+          "explanation": "An action before another past action: the past perfect."
+        },
+        {
+          "id": "hg3",
+          "prompt": "The drive ___ in a black garbage bag.",
+          "answers": [
+            "was put"
+          ],
+          "options": [
+            "put",
+            "was put",
+            "was putted"
+          ],
+          "explanation": "The passive: was + past participle. Put is irregular: put → put → put."
+        },
+        {
+          "id": "hg4",
+          "prompt": "The judge said the case ___ no realistic prospect of succeeding.",
+          "answers": [
+            "had"
+          ],
+          "options": [
+            "had",
+            "have",
+            "having"
+          ],
+          "explanation": "Reported speech after said: has becomes had."
+        },
+        {
+          "id": "hg5",
+          "prompt": "If somebody ___ the drive today, would the data still be there?",
+          "answers": [
+            "found"
+          ],
+          "options": [
+            "finds",
+            "will find",
+            "found"
+          ],
+          "explanation": "An imaginary situation: the second conditional, if + past, would + verb."
+        },
+        {
+          "id": "hg6",
+          "prompt": "If I ___ James Howells, I would keep looking.",
+          "answers": [
+            "were"
+          ],
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "explanation": "The second conditional: if I were (was is also heard in informal speech)."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "If you were James Howells, would you keep fighting or give up? Why?",
+    "The council said a search was too expensive and too dangerous. Do you agree with its decision? Why or why not?",
+    "Have you ever thrown something away and then realized it was important? What happened?",
+    "Where do you keep copies of your important files and photos? Do you have more than one?",
+    "Write about 120 words: a short news story about something that was lost and found — or never found. Use the passive at least twice."
+  ],
+  "audio": {
+    "duration_label": "2:59"
+  }
+}

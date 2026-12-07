@@ -228,10 +228,10 @@
         },
         {
           "id": "tn2",
-          "prompt": "Why does the writer say the word *officially* in Watcher.Guru's post is doing nothing?",
+          "prompt": "Why does the writer say the word “officially” in Watcher.Guru's post is doing nothing?",
           "options": [
             "Because Tesla never confirmed the event",
-            "Because *unveil* already means to show in public",
+            "Because “unveil” already means to show in public",
             "Because the post was five minutes late"
           ],
           "answerIndex": 1,

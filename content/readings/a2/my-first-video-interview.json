@@ -1,0 +1,384 @@
+{
+  "id": "a2-reading-my-first-video-interview",
+  "level": "A2",
+  "slug": "my-first-video-interview",
+  "topic": "interviews",
+  "title": "My First Video Interview",
+  "subtitle": "The interview is tomorrow, on a screen. A friend who has done dozens has some advice — including one tip nobody expects.",
+  "description": "An A2 reading and listening text about getting ready for a first job interview on video: the light, the background, the phone number on paper and a friend's last piece of advice. Going to, the present perfect and if-sentences, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "male",
+  "grammar": [
+    "past-simple",
+    "future",
+    "present-continuous",
+    "conditionals",
+    "present-simple"
+  ],
+  "passage": [
+    "I have a job interview tomorrow. The company is in Denver, and I live in Atlanta, so the interview is going to be on video. It's at ten o'clock Denver time, which is twelve o'clock here. I've already checked that twice.",
+    "I've had three job interviews in my life, but I've never had one on a screen, and I'm a little nervous. So last night I called my friend Tasha. She works from home, and she has done a lot of video interviews.",
+    "“Don't worry,” she said. “If you prepare, it's easier than a normal interview. You don't even need to find the building!” Then she gave me some advice.",
+    "“First, light. If the window is behind you, the camera only sees a dark shape. Sit so you are facing the window. The light has to be on your face, not behind your head.”",
+    "“Second, look at what's behind you. If there's a pile of laundry on your bed, the interviewer will see it.”",
+    "“Third, write the interviewer's phone number on a piece of paper. If your internet stops working, you'll be able to call right away.”",
+    "“And practice. Record yourself on your phone, answer some questions and watch the video. You'll see things you don't like — that's normal.”",
+    "“Oh, and one more thing,” she said. “Wear nice pants.” I laughed. “Why? They're only going to see my shirt.” “That's what everybody thinks,” she said, “until they have to stand up.”",
+    "So tonight I'm going to clean my room, move my desk so I'm facing the window and practice my answers one more time. I've already chosen my shirt. And my pants. Wish me luck!"
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 3,
+      "alt": "An open laptop on a table showing a video call with two people, their faces blurred",
+      "source": "commons:File:Video Conference Using Laptop.jpg",
+      "licence": "CC BY-SA 4.0",
+      "author": "Project Kei",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Video_Conference_Using_Laptop.jpg",
+      "caption": "A video call on a laptop. Tasha's first tip is about light: it has to be on your face, not behind your head.",
+      "relation": "analogue"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "advice",
+      "definition": "words that help someone decide what to do — careful: advice has no plural; say “some advice”, not “an advice”"
+    },
+    {
+      "term": "to face",
+      "definition": "to look toward something; to have your front toward it",
+      "match": "facing"
+    },
+    {
+      "term": "shape",
+      "definition": "the form of something, like a circle or a square"
+    },
+    {
+      "term": "pile",
+      "definition": "a lot of things, one on top of another"
+    },
+    {
+      "term": "laundry",
+      "definition": "clothes that you need to wash, or that you have just washed"
+    },
+    {
+      "term": "right away",
+      "definition": "immediately; now, not later"
+    },
+    {
+      "term": "to record",
+      "definition": "to save sound or video so you can watch or listen to it later",
+      "match": "Record"
+    },
+    {
+      "term": "pants",
+      "definition": "in American English, clothes that cover your legs (in British English, trousers)"
+    },
+    {
+      "term": "Wish me luck!",
+      "definition": "what you say before something difficult, when you want people to hope it goes well"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-video-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "vi1",
+          "prompt": "Why is the interview going to be on video?",
+          "options": [
+            "The company is in Denver, and the narrator lives in Atlanta",
+            "The narrator doesn't have a car",
+            "Tasha told him to do it on video"
+          ],
+          "answerIndex": 0,
+          "explanation": "“The company is in Denver, and I live in Atlanta, so the interview is going to be on video.”"
+        },
+        {
+          "id": "vi2",
+          "prompt": "What time is the interview in Atlanta?",
+          "options": [
+            "Ten o'clock",
+            "Eleven o'clock",
+            "Twelve o'clock"
+          ],
+          "answerIndex": 2,
+          "explanation": "“It's at ten o'clock Denver time, which is twelve o'clock here.”"
+        },
+        {
+          "id": "vi3",
+          "prompt": "Why does the narrator call Tasha?",
+          "options": [
+            "She works for the company in Denver",
+            "She has done a lot of video interviews",
+            "She wants the same job"
+          ],
+          "answerIndex": 1,
+          "explanation": "“She has done a lot of video interviews.”"
+        },
+        {
+          "id": "vi4",
+          "prompt": "Where should the light be, according to Tasha?",
+          "options": [
+            "Behind his head",
+            "On his face",
+            "Under the desk"
+          ],
+          "answerIndex": 1,
+          "explanation": "“The light has to be on your face, not behind your head.”"
+        },
+        {
+          "id": "vi5",
+          "prompt": "Why should he write the interviewer's phone number on paper?",
+          "options": [
+            "So he can call right away if his internet stops working",
+            "So he can send a message after the interview",
+            "Because the interviewer asked him to"
+          ],
+          "answerIndex": 0,
+          "explanation": "“If your internet stops working, you'll be able to call right away.”"
+        },
+        {
+          "id": "vi6",
+          "prompt": "Why does Tasha tell him to wear nice pants?",
+          "options": [
+            "The interviewer always asks about clothes",
+            "He might have to stand up",
+            "Pants are more important than shirts"
+          ],
+          "answerIndex": 1,
+          "explanation": "“That's what everybody thinks … until they have to stand up.”"
+        },
+        {
+          "id": "vi7",
+          "prompt": "What is the narrator going to do tonight?",
+          "options": [
+            "Fly to Denver",
+            "Clean his room, move his desk and practice",
+            "Buy a new shirt"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Tonight I'm going to clean my room, move my desk … and practice my answers.”"
+        }
+      ]
+    },
+    {
+      "id": "a2-video-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "vt1",
+          "statement": "The narrator has never had a job interview before.",
+          "answer": false,
+          "explanation": "False — he has had three job interviews, but never one on a screen."
+        },
+        {
+          "id": "vt2",
+          "statement": "Tasha has done a lot of video interviews.",
+          "answer": true,
+          "explanation": "True — “she has done a lot of video interviews.”"
+        },
+        {
+          "id": "vt3",
+          "statement": "If the window is behind you, the camera sees your face clearly.",
+          "answer": false,
+          "explanation": "False — “the camera only sees a dark shape.”"
+        },
+        {
+          "id": "vt4",
+          "statement": "Tasha thinks it is a good idea to record yourself and watch the video.",
+          "answer": true,
+          "explanation": "True — “Record yourself on your phone, answer some questions and watch the video.”"
+        },
+        {
+          "id": "vt5",
+          "statement": "The narrator has already chosen his shirt.",
+          "answer": true,
+          "explanation": "True — “I've already chosen my shirt. And my pants.”"
+        },
+        {
+          "id": "vt6",
+          "statement": "The interview is going to be in the company's building in Denver.",
+          "answer": false,
+          "explanation": "False — it is going to be on video."
+        }
+      ]
+    },
+    {
+      "id": "a2-video-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "vw1",
+          "prompt": "Clothes that you need to wash are ___.",
+          "options": [
+            "advice",
+            "laundry",
+            "pants"
+          ],
+          "answerIndex": 1,
+          "explanation": "“If there's a pile of laundry on your bed, the interviewer will see it.”"
+        },
+        {
+          "id": "vw2",
+          "prompt": "Immediately, not later, is ___.",
+          "options": [
+            "right away",
+            "a pile",
+            "a shape"
+          ],
+          "answerIndex": 0,
+          "explanation": "“You'll be able to call right away.”"
+        },
+        {
+          "id": "vw3",
+          "prompt": "To get ready for something is to ___.",
+          "options": [
+            "record",
+            "face",
+            "prepare"
+          ],
+          "answerIndex": 2,
+          "explanation": "“If you prepare, it's easier than a normal interview.”"
+        },
+        {
+          "id": "vw4",
+          "prompt": "A lot of things, one on top of another, is a ___.",
+          "options": [
+            "pile",
+            "shape",
+            "light"
+          ],
+          "answerIndex": 0,
+          "explanation": "A pile of laundry."
+        },
+        {
+          "id": "vw5",
+          "prompt": "In American English, clothes that cover your legs are ___.",
+          "options": [
+            "shirts",
+            "pants",
+            "laundry"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Wear nice pants.” In British English: trousers."
+        },
+        {
+          "id": "vw6",
+          "prompt": "Words that help someone decide what to do are ___.",
+          "options": [
+            "laundry",
+            "luck",
+            "advice"
+          ],
+          "answerIndex": 2,
+          "explanation": "“Then she gave me some advice.” Advice has no plural."
+        }
+      ]
+    },
+    {
+      "id": "a2-video-grammar",
+      "type": "fill-blank",
+      "title": "Plans, Experiences and If",
+      "instructions": "Choose the right words.",
+      "items": [
+        {
+          "id": "vg1",
+          "prompt": "I've ___ had an interview on a screen.",
+          "answers": [
+            "never"
+          ],
+          "options": [
+            "ever",
+            "never",
+            "yet"
+          ],
+          "explanation": "The present perfect with never means not at any time in my life. Ever is for questions, and yet goes at the end."
+        },
+        {
+          "id": "vg2",
+          "prompt": "Tasha ___ a lot of video interviews.",
+          "answers": [
+            "has done"
+          ],
+          "options": [
+            "has done",
+            "have done",
+            "has did"
+          ],
+          "explanation": "She → has, and do → done (the past participle)."
+        },
+        {
+          "id": "vg3",
+          "prompt": "If there's laundry on your bed, the interviewer ___ it.",
+          "answers": [
+            "will see"
+          ],
+          "options": [
+            "would see",
+            "will see",
+            "saw"
+          ],
+          "explanation": "A real possibility in the future: if + present, will + verb."
+        },
+        {
+          "id": "vg4",
+          "prompt": "If your internet ___ working, you'll be able to call.",
+          "answers": [
+            "stops"
+          ],
+          "options": [
+            "will stop",
+            "stopped",
+            "stops"
+          ],
+          "explanation": "After if, use the present, even for the future: if it stops."
+        },
+        {
+          "id": "vg5",
+          "prompt": "Tonight I ___ clean my room.",
+          "answers": [
+            "am going to"
+          ],
+          "options": [
+            "am going to",
+            "going to",
+            "am go to"
+          ],
+          "explanation": "A plan: I am going to + verb."
+        },
+        {
+          "id": "vg6",
+          "prompt": "I've ___ checked the time twice.",
+          "answers": [
+            "already"
+          ],
+          "options": [
+            "yet",
+            "already",
+            "ever"
+          ],
+          "explanation": "Already means before now, sooner than you might think."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "Have you ever had a job interview on video? How was it different from a normal interview?",
+    "Which of Tasha's tips is the most useful, in your opinion? Why?",
+    "What other problems can happen in a video interview? What will you do if they happen?",
+    "Is it a good idea to practice by recording yourself? Why or why not?",
+    "Write about 80 words of advice for a friend who has a video interview tomorrow. Use “if” and “will” at least twice."
+  ],
+  "audio": {
+    "duration_label": "1:59"
+  }
+}

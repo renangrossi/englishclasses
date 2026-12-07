@@ -1,0 +1,408 @@
+{
+  "id": "b1-reading-how-we-used-to-find-things-out",
+  "level": "B1",
+  "slug": "how-we-used-to-find-things-out",
+  "topic": "society",
+  "title": "How We Used to Find Things Out",
+  "subtitle": "Before search engines and chatbots, every question took a little work. A grandfather remembers — and his father's advice turns out to be the useful part.",
+  "description": "A B1 reading and listening text in which a grandfather tells his fourteen-year-old granddaughter how people found things out before search engines: encyclopedias sold door to door, the library card catalog, the phone book and paper maps — and his father's advice, which still works. Used to, would and the past perfect, with comprehension, true-or-false and vocabulary exercises.",
+  "source": "authored for this site; no source document",
+  "provenance": "new",
+  "narrator": "male",
+  "grammar": [
+    "past-simple",
+    "modals",
+    "questions",
+    "present-simple"
+  ],
+  "passage": [
+    "My granddaughter Sofia is fourteen, and she asks her phone everything. Last Sunday at lunch, she asked it how far away the moon was, how to say “thank you” in Korean and whether cats could eat cheese. Each answer took about three seconds. Then she looked at me and asked, “Grandpa, what did you do before this?”",
+    "I had to think. “Well,” I said, “we used to have an encyclopedia.” She didn't know the word, so I explained. An encyclopedia was a set of big books — ours had more than twenty — with articles about everything from A to Z. Salesmen used to sell them door to door. My parents bought ours from a man in a gray suit who came to the house one evening, and they paid for it a little at a time, every month, for two years. Apart from the TV, it was the most expensive thing in our living room.",
+    "“But what if the answer wasn't in the encyclopedia?” Sofia asked.",
+    "“Then you went to the library,” I said. There was no search box. There was a big wooden cabinet full of small drawers, and each drawer was full of cards, one for each book, in alphabetical order. You would find the right card, write down a number and then look for the book on the shelves. If somebody else had borrowed it, you waited. Sometimes for weeks.",
+    "For phone numbers, we had the phone book, a thick book with the name, address and number of almost everyone in town. For directions, we had paper maps, which nobody could ever fold back the right way. And if all of that failed, we asked a person: a teacher, a librarian, the man at the gas station.",
+    "“That sounds so slow,” Sofia said.",
+    "“It was,” I said. “We didn't use to get answers in three seconds. But slow had one good thing about it. If an answer sounded strange, my father would say, ‘Check it somewhere else.’ So we did. We looked in a second book, or we asked a second person.”",
+    "Sofia thought about that. Then she picked up her phone and asked it again whether cats could eat cheese. It said a small piece was usually fine. She frowned, opened a second website, and then a third.",
+    "“What are you doing?” I asked.",
+    "“Checking it somewhere else,” she said. “We should do that, right?”",
+    "“We used to do it because we had to,” I said. “You should do it because you can.”"
+  ],
+  "images": [
+    {
+      "src": "01.jpg",
+      "after": 3,
+      "alt": "A wooden card catalog cabinet with many small drawers, each with a brass handle and a label holder",
+      "source": "commons:File:Card catalog at the Indiana State Library - cabinet exterior.jpg",
+      "licence": "CC BY-SA 4.0",
+      "author": "TBurmeister (WMF)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Card_catalog_at_the_Indiana_State_Library_-_cabinet_exterior.jpg",
+      "caption": "A card catalog at the Indiana State Library. Each small drawer held cards in alphabetical order, one for every book: the search box of the twentieth century.",
+      "relation": "depicts"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "encyclopedia",
+      "definition": "a book or set of books with information about many subjects, in alphabetical order"
+    },
+    {
+      "term": "set",
+      "definition": "a group of things that belong together"
+    },
+    {
+      "term": "door to door",
+      "definition": "going from one house to the next"
+    },
+    {
+      "term": "parents",
+      "definition": "your mother and father — careful: not “parentes” (that is relatives)"
+    },
+    {
+      "term": "a little at a time",
+      "definition": "in small parts, not all at once"
+    },
+    {
+      "term": "apart from",
+      "definition": "except"
+    },
+    {
+      "term": "library",
+      "definition": "a place where you can borrow books — careful: a library is not a bookstore (“livraria”)"
+    },
+    {
+      "term": "cabinet",
+      "definition": "a piece of furniture with doors or drawers, for keeping things in"
+    },
+    {
+      "term": "drawer",
+      "definition": "a box in a piece of furniture that you pull out to open",
+      "match": "drawers"
+    },
+    {
+      "term": "shelf",
+      "definition": "a long, flat board on a wall or in a cabinet, for books and other things",
+      "match": "shelves"
+    },
+    {
+      "term": "to borrow",
+      "definition": "to take something that you will give back later",
+      "match": "borrowed"
+    },
+    {
+      "term": "to fold",
+      "definition": "to bend paper or cloth so that one part lies on top of another",
+      "match": "fold"
+    },
+    {
+      "term": "librarian",
+      "definition": "a person who works in a library"
+    },
+    {
+      "term": "to frown",
+      "definition": "to make a face that shows you are worried, confused or not happy",
+      "match": "frowned"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-findout-comp",
+      "type": "reading-comprehension",
+      "title": "Understanding the Text",
+      "instructions": "Read again and choose the best answer.",
+      "items": [
+        {
+          "id": "hf1",
+          "prompt": "What did Sofia ask her phone at lunch?",
+          "options": [
+            "Three questions: about the moon, Korean and cats",
+            "Where the nearest library was",
+            "How to use an encyclopedia"
+          ],
+          "answerIndex": 0,
+          "explanation": "The moon, “thank you” in Korean, and whether cats could eat cheese."
+        },
+        {
+          "id": "hf2",
+          "prompt": "How did Grandpa's parents pay for their encyclopedia?",
+          "options": [
+            "In cash, all at once",
+            "A little at a time, every month, for two years",
+            "They didn't pay — it was a gift"
+          ],
+          "answerIndex": 1,
+          "explanation": "“They paid for it a little at a time, every month, for two years.”"
+        },
+        {
+          "id": "hf3",
+          "prompt": "What was in the drawers of the library cabinet?",
+          "options": [
+            "Books",
+            "Cards, one for each book",
+            "Maps"
+          ],
+          "answerIndex": 1,
+          "explanation": "“Each drawer was full of cards, one for each book, in alphabetical order.”"
+        },
+        {
+          "id": "hf4",
+          "prompt": "What happened if somebody else had borrowed the book you wanted?",
+          "options": [
+            "You bought it",
+            "You waited, sometimes for weeks",
+            "The librarian called the other person"
+          ],
+          "answerIndex": 1,
+          "explanation": "“If somebody else had borrowed it, you waited. Sometimes for weeks.”"
+        },
+        {
+          "id": "hf5",
+          "prompt": "What did Grandpa's father say when an answer sounded strange?",
+          "options": [
+            "“Ask your teacher.”",
+            "“Check it somewhere else.”",
+            "“Don't believe books.”"
+          ],
+          "answerIndex": 1,
+          "explanation": "“My father would say, ‘Check it somewhere else.’”"
+        },
+        {
+          "id": "hf6",
+          "prompt": "What did Sofia do after she frowned?",
+          "options": [
+            "She turned off her phone",
+            "She opened a second website, and then a third",
+            "She asked Grandpa for the encyclopedia"
+          ],
+          "answerIndex": 1,
+          "explanation": "“She frowned, opened a second website, and then a third.”"
+        },
+        {
+          "id": "hf7",
+          "prompt": "What does Grandpa mean at the end?",
+          "options": [
+            "People once checked because they had no choice; today it is easy, so you should do it",
+            "Phones are worse than books",
+            "Sofia should stop using her phone"
+          ],
+          "answerIndex": 0,
+          "explanation": "“We used to do it because we had to. You should do it because you can.”"
+        }
+      ]
+    },
+    {
+      "id": "b1-findout-tf",
+      "type": "true-false",
+      "title": "True or False?",
+      "instructions": "Decide whether each sentence is true or false.",
+      "items": [
+        {
+          "id": "hft1",
+          "statement": "Sofia knew the word encyclopedia.",
+          "answer": false,
+          "explanation": "False — “She didn't know the word, so I explained.”"
+        },
+        {
+          "id": "hft2",
+          "statement": "Grandpa's family encyclopedia had more than twenty books.",
+          "answer": true,
+          "explanation": "True — “ours had more than twenty.”"
+        },
+        {
+          "id": "hft3",
+          "statement": "The library had a computer with a search box.",
+          "answer": false,
+          "explanation": "False — “There was no search box.”"
+        },
+        {
+          "id": "hft4",
+          "statement": "Paper maps were easy to fold back the right way.",
+          "answer": false,
+          "explanation": "False — “nobody could ever fold back the right way.”"
+        },
+        {
+          "id": "hft5",
+          "statement": "When Grandpa was young, people got answers in three seconds.",
+          "answer": false,
+          "explanation": "False — “We didn't use to get answers in three seconds.”"
+        },
+        {
+          "id": "hft6",
+          "statement": "At the end, Sofia checks the answer on more than one website.",
+          "answer": true,
+          "explanation": "True — she opens a second website, and then a third."
+        }
+      ]
+    },
+    {
+      "id": "b1-findout-vocab",
+      "type": "vocabulary",
+      "title": "Words from the Text",
+      "instructions": "Choose the word that matches the meaning.",
+      "items": [
+        {
+          "id": "hv1",
+          "prompt": "A place where you can borrow books is a ___.",
+          "options": [
+            "bookstore",
+            "library",
+            "cabinet"
+          ],
+          "answerIndex": 1,
+          "explanation": "A library lends books. In a bookstore you buy them — and “livraria” means bookstore."
+        },
+        {
+          "id": "hv2",
+          "prompt": "To take something that you will give back later is to ___ it.",
+          "options": [
+            "lend",
+            "borrow",
+            "fold"
+          ],
+          "answerIndex": 1,
+          "explanation": "You borrow from someone; they lend to you."
+        },
+        {
+          "id": "hv3",
+          "prompt": "A person who works in a library is a ___.",
+          "options": [
+            "salesman",
+            "librarian",
+            "encyclopedia"
+          ],
+          "answerIndex": 1,
+          "explanation": "“We asked a person: a teacher, a librarian …”"
+        },
+        {
+          "id": "hv4",
+          "prompt": "In small parts, not all at once, is ___.",
+          "options": [
+            "a little at a time",
+            "door to door",
+            "apart from"
+          ],
+          "answerIndex": 0,
+          "explanation": "They paid for the encyclopedia a little at a time."
+        },
+        {
+          "id": "hv5",
+          "prompt": "Another way to say “except” is ___.",
+          "options": [
+            "a set",
+            "door to door",
+            "apart from"
+          ],
+          "answerIndex": 2,
+          "explanation": "“Apart from the TV, it was the most expensive thing in our living room.”"
+        },
+        {
+          "id": "hv6",
+          "prompt": "To make a face that shows you are worried or confused is to ___.",
+          "options": [
+            "fold",
+            "borrow",
+            "frown"
+          ],
+          "answerIndex": 2,
+          "explanation": "“She frowned, opened a second website …”"
+        }
+      ]
+    },
+    {
+      "id": "b1-findout-grammar",
+      "type": "fill-blank",
+      "title": "Used To, Would and Should",
+      "instructions": "Choose the right form.",
+      "items": [
+        {
+          "id": "hg1",
+          "prompt": "Salesmen ___ sell encyclopedias door to door.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "use to",
+            "were used to"
+          ],
+          "explanation": "A past habit that has stopped: used to + verb."
+        },
+        {
+          "id": "hg2",
+          "prompt": "We ___ get answers in three seconds.",
+          "answers": [
+            "didn't use to"
+          ],
+          "options": [
+            "not used to",
+            "didn't use to",
+            "didn't used to"
+          ],
+          "explanation": "In negatives, did carries the past, so the verb goes back to its base form: didn't use to."
+        },
+        {
+          "id": "hg3",
+          "prompt": "If an answer sounded strange, my father ___ say, ‘Check it somewhere else.’",
+          "answers": [
+            "would"
+          ],
+          "options": [
+            "will",
+            "would",
+            "is going to"
+          ],
+          "explanation": "Would + verb for something that happened again and again in the past."
+        },
+        {
+          "id": "hg4",
+          "prompt": "If somebody else ___ the book, you had to wait.",
+          "answers": [
+            "had borrowed"
+          ],
+          "options": [
+            "had borrowed",
+            "has borrowed",
+            "borrows"
+          ],
+          "explanation": "The borrowing happened before you arrived: the past perfect."
+        },
+        {
+          "id": "hg5",
+          "prompt": "“We ___ check it somewhere else, right?”",
+          "answers": [
+            "should"
+          ],
+          "options": [
+            "should to",
+            "ought",
+            "should"
+          ],
+          "explanation": "Should + verb, with no to. (Ought needs to: ought to check.)"
+        },
+        {
+          "id": "hg6",
+          "prompt": "Before the internet, my family ___ a phone book in the kitchen.",
+          "answers": [
+            "used to have"
+          ],
+          "options": [
+            "use to have",
+            "used to have",
+            "was used to have"
+          ],
+          "explanation": "A past situation that is no longer true: used to have."
+        }
+      ]
+    }
+  ],
+  "discussion": [
+    "How did your parents or grandparents find information when they were young? Ask them if you can.",
+    "What did you use to do as a child that children don't do now?",
+    "Do you check information somewhere else? When do you do it, and when don't you?",
+    "Is it a problem that answers come so fast today? Why or why not?",
+    "Write about 120 words about how people in your family used to do something — find a job, listen to music or keep in touch. Use “used to” and “would”."
+  ],
+  "audio": {
+    "duration_label": "2:53"
+  }
+}

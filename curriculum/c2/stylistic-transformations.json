@@ -102,7 +102,10 @@
           "prompt": "I think the results are wrong. → It ___ be argued that the results are flawed.",
           "answers": [
             [
-              "could"
+              "could",
+              "might",
+              "may",
+              "can"
             ]
           ],
           "explanation": "“It could be argued that” is the fixed hedging frame for a personal opinion."
@@ -122,7 +125,8 @@
           "prompt": "Everyone agrees this is a problem. → There is broad ___ that this is a problem.",
           "answers": [
             [
-              "consensus"
+              "consensus",
+              "agreement"
             ]
           ],
           "explanation": "“Broad consensus” nominalizes “everyone agrees” into a formal noun phrase."
@@ -203,7 +207,8 @@
           "incorrect": "There is broad consensus what needs to change.",
           "answer": [
             "There is broad consensus about what needs to change.",
-            "...on what needs to change."
+            "There is broad consensus on what needs to change.",
+            "There is broad consensus as to what needs to change."
           ],
           "explanation": "“Consensus” is followed by “about/on,” not directly by a “what” clause."
         },
@@ -227,7 +232,8 @@
           "id": "stylistic-transformations-c6",
           "incorrect": "The implementation delayed for months.",
           "answer": [
-            "The implementation was delayed for months."
+            "The implementation was delayed for months.",
+            "The implementation has been delayed for months."
           ],
           "explanation": "Nominalized subjects still need a full passive verb (“was delayed”), not just the past participle alone."
         }

@@ -218,7 +218,8 @@
           "id": "rare-or-literary-structures-c1",
           "incorrect": "It is essential that the report is finalized today.",
           "answer": [
-            "It is essential that the report be finalized today."
+            "It is essential that the report be finalized today.",
+            "It is essential that the report should be finalized today."
           ],
           "explanation": "After “it is essential that,” use the subjunctive “be,” not “is.”"
         },
@@ -226,7 +227,8 @@
           "id": "rare-or-literary-structures-c2",
           "incorrect": "The judge demanded that the witness tells the truth.",
           "answer": [
-            "The judge demanded that the witness tell the truth."
+            "The judge demanded that the witness tell the truth.",
+            "The judge demanded that the witness should tell the truth."
           ],
           "explanation": "The formal subjunctive after “demand that” uses the bare base form, not the third-person -s form."
         },

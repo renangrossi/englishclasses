@@ -81,7 +81,8 @@
           "prompt": "Errors ___ (make) during the audit, and the team is now reviewing the process. (deliberately vague)",
           "answers": [
             [
-              "were made"
+              "were made",
+              "have been made"
             ]
           ],
           "explanation": "Passive with no agent named keeps this deliberately vague about who made the errors."
@@ -91,14 +92,15 @@
           "prompt": "The intern ___ (fail) to file the documents on time. (precise, agent specified)",
           "answers": [
             [
-              "failed"
+              "failed",
+              "has failed"
             ]
           ],
           "explanation": "Naming “the intern” as the subject makes this precise and agent-specified, unlike the vague passive above."
         },
         {
           "id": "near-native-transformation-skills-a3",
-          "prompt": "There ___ (may/be) a misunderstanding about the schedule — worth checking.",
+          "prompt": "There ___ (may/be) a misunderstanding at yesterday's meeting — worth checking.",
           "answers": [
             [
               "may have been"
@@ -112,7 +114,8 @@
           "answers": [
             [
               "one thinks",
-              "one may think"
+              "one may think",
+              "one might think"
             ]
           ],
           "explanation": "“Whatever” + a generic subject (“one”) works with either the simple present or “may” + base verb."
@@ -171,9 +174,12 @@
           "id": "near-native-transformation-skills-c1",
           "incorrect": "Mistake was made and nobody know why.",
           "answer": [
-            "Mistakes were made, and nobody knows why."
+            "Mistakes were made, and nobody knows why.",
+            "A mistake was made, and nobody knows why.",
+            "Mistakes were made, and nobody knew why.",
+            "A mistake was made, and nobody knew why."
           ],
-          "explanation": "Subject-verb agreement: the plural subject “mistakes” needs “were,” not “was” — and “know” needs the third-person -s, “knows.”"
+          "explanation": "\"Mistake\" and \"error\" are countable: use \"a mistake\" or the plural \"mistakes,\" and make the verb agree."
         },
         {
           "id": "near-native-transformation-skills-c2",
@@ -193,11 +199,12 @@
         },
         {
           "id": "near-native-transformation-skills-c4",
-          "incorrect": "Flying planes is dangerous. (identify the ambiguity and offer a precise rewrite for \"the act of piloting is dangerous\")",
+          "incorrect": "Fly planes is dangerous.",
           "answer": [
-            "Piloting planes can be dangerous."
+            "Flying planes is dangerous.",
+            "Flying planes can be dangerous."
           ],
-          "explanation": "“Flying planes” is structurally ambiguous (planes that fly, or the act of piloting) — naming the action directly (“piloting”) removes it."
+          "explanation": "A verb used as the subject of a sentence takes the -ing form: Flying planes is dangerous."
         },
         {
           "id": "near-native-transformation-skills-c5",
@@ -209,11 +216,14 @@
         },
         {
           "id": "near-native-transformation-skills-c6",
-          "incorrect": "Sales dropped, we investigate now, no clear cause yet.",
+          "incorrect": "Sales have dropped, we are investigating now, though there is no clear cause yet.",
           "answer": [
-            "Sales have dropped; we are investigating now, though there is no clear cause yet."
+            "Sales have dropped; we are investigating now, though there is no clear cause yet.",
+            "Sales have dropped. We are investigating now, though there is no clear cause yet.",
+            "Sales have dropped, and we are investigating now, though there is no clear cause yet.",
+            "Sales have dropped, so we are investigating now, though there is no clear cause yet."
           ],
-          "explanation": "Comma splices (joining full clauses with only a comma) read as informal at C2 — use a semicolon, period, or connector like “though” instead."
+          "explanation": "Two complete clauses can't be joined by a comma alone (a comma splice). Use a semicolon, a period, or a conjunction such as \"and\" or \"so.\""
         }
       ]
     },

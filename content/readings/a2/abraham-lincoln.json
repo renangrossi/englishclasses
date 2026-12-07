@@ -1,12 +1,12 @@
 {
-  "id": "a1-reading-abraham-lincoln",
-  "level": "A1",
+  "id": "a2-reading-abraham-lincoln",
+  "level": "A2",
   "slug": "abraham-lincoln",
-  "order": 101,
+  "order": 107,
   "topic": "american-history",
   "title": "Abraham Lincoln",
   "subtitle": "A poor boy from a small wooden house, and the president who ended slavery.",
-  "description": "An A1 reading and listening text on Abraham Lincoln: his childhood, his books, the Civil War and the end of slavery in the United States.",
+  "description": "An A2 reading and listening text on Abraham Lincoln: his childhood, his books, the Civil War and the end of slavery in the United States.",
   "source": "authored for this site; no source document",
   "provenance": "new",
   "narrator": "male",
@@ -22,8 +22,8 @@
     "At that time, some states in the south had slavery. Black people there were not free. They worked for no money, and they were bought and sold.",
     "Eleven southern states did not want Lincoln as president. They left the country, and a terrible war started. We call it the Civil War. It was Americans against Americans.",
     "In 1863, in the middle of the war, Lincoln said that enslaved people in the southern states were free.",
-    "The war finished in April 1865. The United States was one country again. Later that year, a new law ended slavery everywhere in the country.",
-    "Five days later, a man shot Lincoln in a theater in Washington. The president died the next morning.",
+    "The war finished in April 1865, and the United States was one country again. Five days later, a man shot Lincoln in a theater in Washington. The president died the next morning.",
+    "Lincoln did not see the end of slavery. In December 1865, a new law ended it everywhere in the country.",
     "Today you can see Lincoln on the five-dollar bill, and in a big white building in Washington, D.C., where he sits in a chair and looks at the city."
   ],
   "images": [
@@ -183,9 +183,9 @@
         },
         {
           "id": "al-t5",
-          "statement": "Slavery continued after the war.",
+          "statement": "Lincoln was alive when slavery ended everywhere in the country.",
           "answer": false,
-          "explanation": "False — the country was one again, and later that year a new law ended slavery everywhere."
+          "explanation": "False — he died in April 1865. The new law that ended slavery everywhere came in December 1865."
         }
       ]
     },
@@ -332,6 +332,6 @@
     "Is there a person from your country's history that everybody knows? What did this person do?"
   ],
   "audio": {
-    "duration_label": "1:46"
+    "duration_label": "1:41"
   }
 }

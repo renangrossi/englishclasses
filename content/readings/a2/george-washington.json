@@ -1,12 +1,12 @@
 {
-  "id": "a1-reading-george-washington",
-  "level": "A1",
+  "id": "a2-reading-george-washington",
+  "level": "A2",
   "slug": "george-washington",
-  "order": 100,
+  "order": 102,
   "topic": "american-history",
   "title": "George Washington: The First President",
   "subtitle": "A farmer, a soldier, and the man who said no to being king.",
-  "description": "An A1 reading and listening text on George Washington: his farm in Virginia, the war, and why he went home after eight years as president.",
+  "description": "An A2 reading and listening text on George Washington: his farm in Virginia, the war, and why he went home after eight years as president.",
   "source": "authored for this site; no source document",
   "provenance": "new",
   "narrator": "male",
@@ -22,7 +22,7 @@
     "Some people wanted Washington to be a king. He said no. In 1789 he became the first president of the United States.",
     "He was president for eight years. Then he did something new: he went home. He went back to his farm in Virginia.",
     "Washington died in 1799. Today his face is on the American dollar, and the capital city has his name: Washington, D.C.",
-    "One more thing is true about Washington, and it is not comfortable. He had more than three hundred enslaved people on his farm. Many Americans at that time talked about freedom and were not free to everybody."
+    "One more thing is true about Washington, and it is not comfortable. He had more than three hundred enslaved people on his farm. Many Americans at that time talked about freedom, but they did not give it to everybody."
   ],
   "images": [
     {
@@ -289,6 +289,6 @@
     "Is there a city or a street with the name of a famous person near you?"
   ],
   "audio": {
-    "duration_label": "1:49"
+    "duration_label": "1:41"
   }
 }

@@ -13,9 +13,10 @@
   "narrator": "female",
   "audio": {
     "voice": "en-US-JennyNeural",
-    "duration_label": "1:08"
+    "duration_label": "1:11"
   },
   "grammar": [
+    "questions",
     "present-simple"
   ],
   "passage": [
@@ -24,8 +25,8 @@
     "The traffic is bad. Of course it is. We arrive at ten past five and we park the car.",
     "Inside, I look at the big screen. Flight 412 from Columbus: on time. We have fifty minutes, so we buy two coffees and we wait.",
     "At six o'clock the people start coming out. I see Kate with a small bag and a very tired face.",
-    "“How was the flight?”",
-    "“Long,” she says. “And the man next to me talked for two hours.”",
+    "“How are you? Are you tired?”",
+    "“Very,” she says. “The man next to me on the plane is very nice, but he talks a lot.”",
     "We walk to the car. Outside it is cold and dark, and it is good to have her here."
   ],
   "images": [
@@ -166,14 +167,14 @@
         },
         {
           "id": "p6",
-          "prompt": "Why was Kate's flight difficult?",
+          "prompt": "Why is Kate tired?",
           "options": [
-            "It was long and a man talked for two hours",
-            "The plane was late",
-            "She had no seat"
+            "The man next to her on the plane talks a lot",
+            "The plane is late",
+            "She has no seat"
           ],
           "answerIndex": 0,
-          "explanation": "“And the man next to me talked for two hours.”"
+          "explanation": "“The man next to me on the plane is very nice, but he talks a lot.”"
         }
       ]
     },
@@ -222,7 +223,7 @@
       "items": [
         {
           "id": "pf1",
-          "prompt": "The ___ was bad, so we were slow.",
+          "prompt": "The ___ is bad, so we are slow.",
           "answers": [
             "traffic"
           ],
@@ -282,14 +283,14 @@
         },
         {
           "id": "pf5",
-          "prompt": "We ___ for fifty minutes and drank coffee.",
+          "prompt": "We have fifty minutes, so we buy two coffees and we ___.",
           "answers": [
-            "waited"
+            "wait"
           ],
           "options": [
-            "waited",
-            "arrived",
-            "parked"
+            "wait",
+            "arrive",
+            "park"
           ],
           "explanation": "To wait is to stay until something happens."
         }

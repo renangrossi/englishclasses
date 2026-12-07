@@ -140,7 +140,7 @@
             "The quiet"
           ],
           "answerIndex": 0,
-          "explanation": "“He does not have a boss in the room… He likes that.”"
+          "explanation": "“He has no boss in the room, so nobody tells him what to do.”"
         },
         {
           "id": "h5",
@@ -151,7 +151,7 @@
             "His computer"
           ],
           "answerIndex": 0,
-          "explanation": "“I like the work. I don't like the quiet.”"
+          "explanation": "“I like the work,” he says. “I don't like the quiet.”"
         },
         {
           "id": "h6",
@@ -245,7 +245,7 @@
           "id": "ht2",
           "statement": "Jack has a boss in the room with him.",
           "answer": false,
-          "explanation": "False. “He does not have a boss in the room.”"
+          "explanation": "False. “He has no boss in the room.”"
         },
         {
           "id": "ht3",

@@ -231,7 +231,7 @@
         },
         {
           "id": "if5",
-          "prompt": "Yesterday I was bad. Today I am a little ___.",
+          "prompt": "In the morning I feel bad. In the evening I feel a little ___.",
           "answers": [
             "better"
           ],

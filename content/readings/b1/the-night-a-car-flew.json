@@ -10,7 +10,6 @@
   "provenance": "new",
   "narrator": "male",
   "grammar": [
-    "present-perfect",
     "passive",
     "past-simple"
   ],
@@ -305,7 +304,7 @@
           "id": "tt1",
           "statement": "The two biggest posts together have been watched more than a hundred million times.",
           "answer": true,
-          "explanation": "True — “the two biggest posts alone had been watched more than a hundred million times”."
+          "explanation": "True — “the two biggest posts have been watched more than a hundred million times between them”."
         },
         {
           "id": "tt2",

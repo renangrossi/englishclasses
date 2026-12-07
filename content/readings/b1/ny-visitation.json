@@ -121,7 +121,7 @@
     },
     {
       "term": "line",
-      "definition": "a line of people waiting one behind another"
+      "definition": "people waiting one behind another for their turn"
     },
     {
       "term": "rail",
@@ -297,7 +297,7 @@
           "id": "nyt5",
           "statement": "The view from the top was worth the wait.",
           "answer": true,
-          "explanation": "True — “the view was worth the queue”, though the wind surprised them."
+          "explanation": "True — “the view was worth the line”, though the wind surprised them."
         },
         {
           "id": "nyt6",
@@ -355,16 +355,16 @@
         },
         {
           "id": "nyf3",
-          "prompt": "There was a long ___ for the lift to the top.",
+          "prompt": "There was a long ___ for the elevator to the top.",
           "answers": [
-            "queue"
+            "line"
           ],
           "options": [
-            "queue",
+            "line",
             "slice",
             "rail"
           ],
-          "explanation": "A queue is a line of people waiting."
+          "explanation": "A line is a group of people waiting one behind another for their turn."
         },
         {
           "id": "nyf4",

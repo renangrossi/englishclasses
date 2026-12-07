@@ -9,9 +9,9 @@
   "source": "authored for this site; no source document",
   "provenance": "new",
   "grammar": [
-    "present-perfect",
     "modals",
     "questions",
+    "imperatives",
     "present-simple"
   ],
   "passage": [
@@ -330,6 +330,6 @@
     "Write a short dialogue (about eight lines) at a pharmacy where the medicine the doctor ordered is out of stock."
   ],
   "audio": {
-    "duration_label": "1:39"
+    "duration_label": "2:21"
   }
 }

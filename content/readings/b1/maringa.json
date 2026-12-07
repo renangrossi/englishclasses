@@ -9,7 +9,7 @@
   "source": "cefr/texts/maringá.docx",
   "provenance": "new",
   "audio": {
-    "duration_label": "3:26"
+    "duration_label": "3:17"
   },
   "grammar": [
     "past-simple",
@@ -168,8 +168,8 @@
           "id": "ci3",
           "prompt": "Why does the writer say modern architecture “effectively begins here”?",
           "options": [
-            "Because the city's architects invented the passenger lift",
-            "Because the fire of 1871 coincided with steel frames and lifts making tall buildings possible",
+            "Because the city's architects invented the passenger elevator",
+            "Because the fire of 1871 coincided with steel frames and elevators making tall buildings possible",
             "Because European architects moved there after 1871"
           ],
           "answerIndex": 1,
@@ -270,7 +270,7 @@
         },
         {
           "id": "cit6",
-          "statement": "Spring and autumn are described as short.",
+          "statement": "Spring and fall are described as short.",
           "answer": true,
           "explanation": "True — “short and excellent”, between a long winter and a hot summer."
         }

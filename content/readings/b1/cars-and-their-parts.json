@@ -248,7 +248,7 @@
         },
         {
           "id": "cat2",
-          "statement": "Electric cars have more moving parts than petrol engines.",
+          "statement": "Electric cars have more moving parts than gasoline cars.",
           "answer": false,
           "explanation": "False — “far fewer moving parts, and almost no noise”."
         },

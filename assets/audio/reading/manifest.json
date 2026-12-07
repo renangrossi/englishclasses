@@ -1,31 +1,19 @@
 {
- "a1/abraham-lincoln": {
-  "bytes": 641376,
-  "fingerprint": "4f7ea2089b2ffe01",
-  "rate": "-15%",
-  "voice": "en-US-GuyNeural"
- },
  "a1/at-the-store": {
   "bytes": 361296,
   "fingerprint": "275b6f312ef9b2d4",
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
- "a1/george-washington": {
-  "bytes": 657360,
-  "fingerprint": "258635b96ace3581",
-  "rate": "-15%",
-  "voice": "en-US-GuyNeural"
- },
  "a1/going-to-the-airport": {
-  "bytes": 410544,
-  "fingerprint": "2a9edfdf52a8f0d7",
+  "bytes": 430704,
+  "fingerprint": "2ca1bac5706de400",
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
  "a1/greetings-and-names": {
-  "bytes": 447552,
-  "fingerprint": "9873aefd0f16eff2",
+  "bytes": 460512,
+  "fingerprint": "4faf07533a3c9a1a",
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
@@ -95,29 +83,23 @@
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
- "a1/statue-of-liberty": {
-  "bytes": 638784,
-  "fingerprint": "b788437723ce24dc",
-  "rate": "-15%",
-  "voice": "en-US-JennyNeural"
- },
  "a1/taking-the-train": {
   "bytes": 365760,
   "fingerprint": "92526dd160fce14a",
   "rate": "-15%",
   "voice": "en-US-JennyNeural"
  },
- "a1/the-american-flag": {
-  "bytes": 624384,
-  "fingerprint": "af45c0ec4aedeb23",
-  "rate": "-15%",
-  "voice": "en-US-ChristopherNeural"
- },
  "a2/a-weekend-at-the-lake": {
   "bytes": 670752,
   "fingerprint": "345e5dac212cb7eb",
   "rate": "-8%",
   "voice": "en-US-MichelleNeural"
+ },
+ "a2/abraham-lincoln": {
+  "bytes": 611136,
+  "fingerprint": "a9098d98d3511004",
+  "rate": "-8%",
+  "voice": "en-US-GuyNeural"
  },
  "a2/at-the-doctors-office": {
   "bytes": 596160,
@@ -185,6 +167,12 @@
   "rate": "-8%",
   "voice": "en-US-GuyNeural"
  },
+ "a2/george-washington": {
+  "bytes": 610992,
+  "fingerprint": "c07dc4becf18c007",
+  "rate": "-8%",
+  "voice": "en-US-GuyNeural"
+ },
  "a2/grocery-shopping": {
   "bytes": 685872,
   "fingerprint": "36a86870260363b4",
@@ -239,9 +227,21 @@
   "rate": "-8%",
   "voice": "en-US-JennyNeural"
  },
+ "a2/statue-of-liberty": {
+  "bytes": 588960,
+  "fingerprint": "1b47f59a1d9bb4e6",
+  "rate": "-8%",
+  "voice": "en-US-JennyNeural"
+ },
  "a2/thanksgiving": {
   "bytes": 613728,
   "fingerprint": "1adbd3502d00dabc",
+  "rate": "-8%",
+  "voice": "en-US-ChristopherNeural"
+ },
+ "a2/the-american-flag": {
+  "bytes": 576864,
+  "fingerprint": "b5072646d954b83b",
   "rate": "-8%",
   "voice": "en-US-ChristopherNeural"
  },
@@ -300,8 +300,8 @@
   "voice": "en-US-BrianNeural"
  },
  "b1/arriving-in-johannesburg": {
-  "bytes": 1303632,
-  "fingerprint": "1ee04c6aa4330837",
+  "bytes": 1305936,
+  "fingerprint": "da85bf052d156487",
   "rate": "-8%",
   "voice": "en-US-AriaNeural"
  },
@@ -331,7 +331,7 @@
  },
  "b1/christmas-krampus-grinch": {
   "bytes": 1351584,
-  "fingerprint": "bde812f1d08cefb7",
+  "fingerprint": "639e35225efb5fa5",
   "rate": "-8%",
   "voice": "en-US-EricNeural"
  },
@@ -444,8 +444,8 @@
   "voice": "en-US-EmmaNeural"
  },
  "b1/my-day-in-vienna-to-by-for": {
-  "bytes": 766944,
-  "fingerprint": "8cf9789675d8a370",
+  "bytes": 767376,
+  "fingerprint": "f395f9e67e1bd8c4",
   "rate": "-8%",
   "voice": "en-US-MichelleNeural"
  },
@@ -546,8 +546,8 @@
   "voice": "en-US-BrianNeural"
  },
  "b1/usa-restaurants": {
-  "bytes": 1511136,
-  "fingerprint": "e79159010b204119",
+  "bytes": 1404432,
+  "fingerprint": "bd21d401de16139a",
   "rate": "-8%",
   "voice": "en-US-EmmaNeural"
  },
@@ -582,8 +582,8 @@
   "voice": "en-US-ChristopherNeural"
  },
  "b2/capetown": {
-  "bytes": 1304064,
-  "fingerprint": "cb554be7f1f9ce6e",
+  "bytes": 1304352,
+  "fingerprint": "02b177987678b7e4",
   "rate": "+0%",
   "voice": "en-US-AriaNeural"
  },
@@ -612,8 +612,8 @@
   "voice": "en-US-EricNeural"
  },
  "b2/fdr-new-deal": {
-  "bytes": 1304208,
-  "fingerprint": "0b3c930770897691",
+  "bytes": 1312272,
+  "fingerprint": "b7b5d7c8700add81",
   "rate": "+0%",
   "voice": "en-US-EricNeural"
  },
@@ -630,8 +630,8 @@
   "voice": "en-US-GuyNeural"
  },
  "b2/great-depression": {
-  "bytes": 1132992,
-  "fingerprint": "aa1eb9af76ae2008",
+  "bytes": 1133424,
+  "fingerprint": "6bb35136c21e46a4",
   "rate": "+0%",
   "voice": "en-US-GuyNeural"
  },
@@ -846,14 +846,14 @@
   "voice": "en-US-BrianNeural"
  },
  "c1/watergate": {
-  "bytes": 1558800,
-  "fingerprint": "30589f807800ec2c",
+  "bytes": 1560384,
+  "fingerprint": "e52f9c950d74c7d8",
   "rate": "+0%",
   "voice": "en-US-GuyNeural"
  },
  "c1/women-win-the-vote": {
   "bytes": 1517616,
-  "fingerprint": "da1b3525dbbd01a6",
+  "fingerprint": "750d2a0d301bed8b",
   "rate": "+0%",
   "voice": "en-US-EmmaNeural"
  },

@@ -42,7 +42,7 @@
     "Michael: Four-oh-five.",
     "Receptionist: Thank you. This happens occasionally — the cards deactivate if they've been near a phone or another card for too long. Let me reprogram it. It'll take a moment.",
     "Laura: No problem at all.",
-    "Receptionist: There you are. That should work now. If it doesn't, call down from the corridor phone rather than coming all the way back — there's one by the lifts on each floor.",
+    "Receptionist: There you are. That should work now. If it doesn't, call down from the corridor phone rather than coming all the way back — there's one by the elevators on each floor.",
     "Michael: That's useful to know. Thank you.",
     "The card works on the first attempt. Laura drops her bag on the nearest bed and observes that they have now been awake for twenty-six hours, and that the shuttle would still have been fine."
   ],
@@ -225,7 +225,7 @@
           "options": [
             "To collect a second key card as a spare",
             "To keep the card in its paper sleeve",
-            "To use the corridor phone by the lifts rather than walking back down"
+            "To use the corridor phone by the elevators rather than walking back down"
           ],
           "answerIndex": 2,
           "explanation": "Anticipating the problem recurring, and saving them the journey — good service is largely this."
